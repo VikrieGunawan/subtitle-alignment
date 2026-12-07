@@ -1,0 +1,1581 @@
+{
+  "tag": "E18(A)",
+  "mp4": "/run/media/vkrgnwn/New Volume/Film/TV Series/Non-Subtitle/Big City Greens/E18(A) - Coffee Quest.mp4",
+  "duration": 660.202,
+  "type": 1,
+  "opening_theme": [
+    {
+      "start": 1.2,
+      "end": 4.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "<i>♪ One, two, three, four! ♪</i>"
+    },
+    {
+      "start": 15.15,
+      "end": 19.0,
+      "text": "<i>♪ La la la la,\nla la la la ♪</i>"
+    },
+    {
+      "start": 22.3,
+      "end": 25.3,
+      "text": "<i>♪ La la la la ♪</i>"
+    },
+    {
+      "start": 25.35,
+      "end": 28.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    }
+  ],
+  "body_cues": [
+    {
+      "start": 31.0,
+      "end": 32.291,
+      "text": "[chicken squawks]"
+    },
+    {
+      "start": 35.004,
+      "end": 36.555,
+      "text": "Here you go, sir."
+    },
+    {
+      "start": 36.555,
+      "end": 38.848,
+      "text": "One coffee\nwith extra-fresh milk."
+    },
+    {
+      "start": 38.848,
+      "end": 40.099,
+      "text": "[moos]"
+    },
+    {
+      "start": 40.099,
+      "end": 41.891,
+      "text": "Cricket, what\nare you doing?"
+    },
+    {
+      "start": 41.891,
+      "end": 44.393,
+      "text": "This café is supposed\nto be a nice place,"
+    },
+    {
+      "start": 44.393,
+      "end": 45.685,
+      "text": "and your constant\nshenanigans"
+    },
+    {
+      "start": 45.685,
+      "end": 47.767,
+      "text": "are turning it\ninto a laughingstock."
+    },
+    {
+      "start": 47.767,
+      "end": 49.809,
+      "text": "[chuckles]\nOh, Gloria."
+    },
+    {
+      "start": 49.809,
+      "end": 51.901,
+      "text": "It's pronounced\n\"livestock.\""
+    },
+    {
+      "start": 51.901,
+      "end": 53.612,
+      "text": "Ugh! You are\nimpossible."
+    },
+    {
+      "start": 53.612,
+      "end": 55.654,
+      "text": "-[cow moos]\n-Go on, get out!"
+    },
+    {
+      "start": 55.654,
+      "end": 58.197,
+      "text": "Why on earth would you\nbring a cow in here?"
+    },
+    {
+      "start": 58.197,
+      "end": 59.949,
+      "text": "-[car horns honking]\n-Bringing farm animals\ninto the café"
+    },
+    {
+      "start": 59.949,
+      "end": 61.41,
+      "text": "is exactly\nwhat got you stuck"
+    },
+    {
+      "start": 61.41,
+      "end": 63.242,
+      "text": "working here\nin the first place."
+    },
+    {
+      "start": 63.242,
+      "end": 65.374,
+      "text": "The man wanted milk,\nso I gave him some milk."
+    },
+    {
+      "start": 65.374,
+      "end": 67.126,
+      "text": "Ugh! Cannot wait\nuntil you're done"
+    },
+    {
+      "start": 67.126,
+      "end": 69.378,
+      "text": "-working off those damages.\n-[Cricket groans]"
+    },
+    {
+      "start": 69.378,
+      "end": 71.42,
+      "text": "Hey, you think I like\nworking here with you"
+    },
+    {
+      "start": 71.42,
+      "end": 73.713,
+      "text": "always hanging over me\nand telling me\nnot to lick stuff?"
+    },
+    {
+      "start": 73.713,
+      "end": 75.134,
+      "text": "Ooh! Ahh..."
+    },
+    {
+      "start": 75.134,
+      "end": 76.635,
+      "text": "-Hey!\n-[Cricket straining]"
+    },
+    {
+      "start": 76.635,
+      "end": 78.507,
+      "text": "Get a clue. You live\nin Big City now,"
+    },
+    {
+      "start": 78.507,
+      "end": 80.429,
+      "text": "and it's time you start\nacting like it."
+    },
+    {
+      "start": 80.429,
+      "end": 81.761,
+      "text": "-[Cricket groans]\n-[door opens]"
+    },
+    {
+      "start": 81.761,
+      "end": 83.302,
+      "text": "Sorry, but\nwe're closing!"
+    },
+    {
+      "start": 83.302,
+      "end": 85.344,
+      "text": "[gasps] Ms. Cho!"
+    },
+    {
+      "start": 85.344,
+      "end": 87.847,
+      "text": "So, uh, what brings you\nin today, Ms. Cho?"
+    },
+    {
+      "start": 87.847,
+      "end": 89.729,
+      "text": "-[grunts]\n-A coffee emergency?"
+    },
+    {
+      "start": 89.729,
+      "end": 91.52,
+      "text": "-A what, now?\n-[grunts]"
+    },
+    {
+      "start": 91.52,
+      "end": 94.483,
+      "text": "\"There's a coffee bean\nshortage in Big City,"
+    },
+    {
+      "start": 94.483,
+      "end": 96.816,
+      "text": "but a fresh shipment\ncomes in tonight."
+    },
+    {
+      "start": 96.816,
+      "end": 98.357,
+      "text": "If you and Cricket\ncan acquire"
+    },
+    {
+      "start": 98.357,
+      "end": 100.529,
+      "text": "a sack of coffee beans\nfor Big Coffee,"
+    },
+    {
+      "start": 100.529,
+      "end": 102.531,
+      "text": "then Cricket's debt\nto the café will be..."
+    },
+    {
+      "start": 102.531,
+      "end": 104.824,
+      "text": "-[both gasp]\n-Cleared?!"
+    },
+    {
+      "start": 104.824,
+      "end": 107.126,
+      "text": "So, this means I won't\nhave to work here anymore?"
+    },
+    {
+      "start": 107.126,
+      "end": 109.328,
+      "text": "-[grunts]\n-Yee-haw!"
+    },
+    {
+      "start": 109.328,
+      "end": 111.29,
+      "text": "-Sounds good to me!\n-Not as good as\nit sounds to me."
+    },
+    {
+      "start": 111.29,
+      "end": 113.502,
+      "text": "Oh, really? And what's\nthat supposed to mean?"
+    },
+    {
+      "start": 113.502,
+      "end": 114.874,
+      "text": "-Would you please clarify?\n-When have you ever\nbeen a model employee?"
+    },
+    {
+      "start": 114.874,
+      "end": 116.375,
+      "text": "-[Ms. Cho grunts]\n-Yes, we're leaving."
+    },
+    {
+      "start": 116.375,
+      "end": 118.137,
+      "text": "-Okay, boss lady.\n-So sorry, Ms. Cho."
+    },
+    {
+      "start": 118.137,
+      "end": 120.84,
+      "text": "[Cricket]<i> ♪ Freedom\noh, baby, sweet freedom ♪</i>"
+    },
+    {
+      "start": 120.84,
+      "end": 122.972,
+      "text": "<i> ♪ I can almost taste\nthe freedom ♪</i>"
+    },
+    {
+      "start": 122.972,
+      "end": 124.093,
+      "text": "You ain't free\nyet, kid."
+    },
+    {
+      "start": 124.093,
+      "end": 126.095,
+      "text": "[choking, grunting]"
+    },
+    {
+      "start": 126.095,
+      "end": 128.938,
+      "text": "Don't celebrate until we\nactually have the beans."
+    },
+    {
+      "start": 128.938,
+      "end": 131.35,
+      "text": "Every coffee shop in town\nis going to be there."
+    },
+    {
+      "start": 131.35,
+      "end": 133.022,
+      "text": "It's gonna be a mad house."
+    },
+    {
+      "start": 133.022,
+      "end": 135.815,
+      "text": "Ooh! We should take\nthe Silverway Bridge!"
+    },
+    {
+      "start": 135.815,
+      "end": 138.567,
+      "text": "No way. It'll be\npacked with tourists."
+    },
+    {
+      "start": 138.567,
+      "end": 140.9,
+      "text": "Besides, only country rubes\ncare about it."
+    },
+    {
+      "start": 140.9,
+      "end": 142.401,
+      "text": "But I've always\nwanted to see it!"
+    },
+    {
+      "start": 142.401,
+      "end": 144.033,
+      "text": "I rest my case."
+    },
+    {
+      "start": 144.033,
+      "end": 145.614,
+      "text": "[Cricket groans]"
+    },
+    {
+      "start": 145.614,
+      "end": 148.788,
+      "text": "[crowd clamoring]"
+    },
+    {
+      "start": 148.788,
+      "end": 150.459,
+      "text": "<i> All right, everyone,\nlisten up!</i>"
+    },
+    {
+      "start": 150.459,
+      "end": 153.412,
+      "text": "<i> There's only a few bags\nof coffee beans left,</i>"
+    },
+    {
+      "start": 153.412,
+      "end": 156.415,
+      "text": "<i> but we've got a fair way\nof giving them out.</i>"
+    },
+    {
+      "start": 156.415,
+      "end": 159.128,
+      "text": "-Everyone for themselves!\n-[crowd clamors]"
+    },
+    {
+      "start": 159.128,
+      "end": 160.549,
+      "text": "It's absolute chaos!"
+    },
+    {
+      "start": 160.549,
+      "end": 161.881,
+      "text": "Chaos, huh?"
+    },
+    {
+      "start": 161.881,
+      "end": 164.553,
+      "text": "I eat, breathe,\nand drink chaos!"
+    },
+    {
+      "start": 164.553,
+      "end": 165.554,
+      "text": "Hi-yah!"
+    },
+    {
+      "start": 165.554,
+      "end": 166.926,
+      "text": "[Cricket grunting]"
+    },
+    {
+      "start": 166.926,
+      "end": 168.727,
+      "text": "Go, Cricket, go!"
+    },
+    {
+      "start": 168.727,
+      "end": 170.689,
+      "text": "Yah! [grunts]"
+    },
+    {
+      "start": 170.689,
+      "end": 172.391,
+      "text": "Gotcha!\nThe last bag!"
+    },
+    {
+      "start": 172.391,
+      "end": 173.813,
+      "text": "Hey, bruh,\nthose coffee beans"
+    },
+    {
+      "start": 173.813,
+      "end": 176.896,
+      "text": "are for my super hip,\nand thus overpriced café."
+    },
+    {
+      "start": 176.896,
+      "end": 178.697,
+      "text": "-Hand 'em over!\n-No way!"
+    },
+    {
+      "start": 178.697,
+      "end": 180.779,
+      "text": "These beans are\nmy ticket to freedom!"
+    },
+    {
+      "start": 180.779,
+      "end": 182.531,
+      "text": "-Think fast!\n-What?!"
+    },
+    {
+      "start": 182.531,
+      "end": 185.324,
+      "text": "Ha ha! Whoo-hoo!"
+    },
+    {
+      "start": 185.324,
+      "end": 186.705,
+      "text": "Aah! Oof!\nWhat the--"
+    },
+    {
+      "start": 186.705,
+      "end": 188.207,
+      "text": "Well, well, well."
+    },
+    {
+      "start": 188.207,
+      "end": 190.119,
+      "text": "If it isn't Cricket Green."
+    },
+    {
+      "start": 190.119,
+      "end": 193.002,
+      "text": "Well, well, well.\nIf it<i> is</i> Chip Whistler."
+    },
+    {
+      "start": 193.002,
+      "end": 195.214,
+      "text": "I see you've gotten\nyour tooth fixed again."
+    },
+    {
+      "start": 195.214,
+      "end": 198.377,
+      "text": "Yep! With an\nindestructible\nbonded polymer."
+    },
+    {
+      "start": 198.377,
+      "end": 201.46,
+      "text": "It's very toxic, but...\n[sing-song]<i> worth it!</i>"
+    },
+    {
+      "start": 201.46,
+      "end": 204.303,
+      "text": "Thanks for snagging these\nfor the Wholesome Foods\nin-house coffee bar."
+    },
+    {
+      "start": 204.303,
+      "end": 205.594,
+      "text": "Hey! Let go of my beans!"
+    },
+    {
+      "start": 205.594,
+      "end": 207.556,
+      "text": "-[both grunting]\n-[Gloria] Hey! Hey!"
+    },
+    {
+      "start": 207.556,
+      "end": 209.598,
+      "text": "That bag is property\nof Big Coffee!"
+    },
+    {
+      "start": 209.598,
+      "end": 213.522,
+      "text": "-Oh, hello there,\nPonytail.\n-Ponytail?!"
+    },
+    {
+      "start": 213.522,
+      "end": 214.894,
+      "text": "Cricket, aren't you\ngonna introduce me?"
+    },
+    {
+      "start": 214.894,
+      "end": 217.276,
+      "text": "-[Gloria grunts]\n-[Chip screams, grunts]"
+    },
+    {
+      "start": 217.276,
+      "end": 220.109,
+      "text": "The name's Gloria.\nIt's crummy to meet you."
+    },
+    {
+      "start": 220.109,
+      "end": 221.32,
+      "text": "Dang!"
+    },
+    {
+      "start": 221.32,
+      "end": 223.032,
+      "text": "Where'd you\nlearn that?"
+    },
+    {
+      "start": 223.032,
+      "end": 224.073,
+      "text": "Tae Kwon Do."
+    },
+    {
+      "start": 224.073,
+      "end": 225.364,
+      "text": "City girls\nhave to know"
+    },
+    {
+      "start": 225.364,
+      "end": 226.825,
+      "text": "how to take care\nof themselves."
+    },
+    {
+      "start": 226.825,
+      "end": 228.617,
+      "text": "[sinister music]"
+    },
+    {
+      "start": 228.617,
+      "end": 231.62,
+      "text": "I won't let you make a fool\nof me again, Cricket Green."
+    },
+    {
+      "start": 231.62,
+      "end": 233.492,
+      "text": "Wholesome Greg,\nWholesome Rose,"
+    },
+    {
+      "start": 233.492,
+      "end": 235.334,
+      "text": "upsies!"
+    },
+    {
+      "start": 235.334,
+      "end": 236.875,
+      "text": "We're going after\nCricket Green"
+    },
+    {
+      "start": 236.875,
+      "end": 238.587,
+      "text": "and that bag\nof beans."
+    },
+    {
+      "start": 238.587,
+      "end": 239.959,
+      "text": "Now, get to the chopper!"
+    },
+    {
+      "start": 239.959,
+      "end": 241.76,
+      "text": "Oh, we don't\nhave a chopper."
+    },
+    {
+      "start": 241.76,
+      "end": 243.092,
+      "text": "We're a small to mid-size\norganic supermarket--"
+    },
+    {
+      "start": 243.092,
+      "end": 245.554,
+      "text": "Fine, Greg.\nWe'll take the van."
+    },
+    {
+      "start": 245.554,
+      "end": 247.596,
+      "text": "-Oh, man, I can't believe\nwe actually did it.\n-[Gloria] That was so cool!"
+    },
+    {
+      "start": 247.596,
+      "end": 249.468,
+      "text": "All right! Whoo-hoo!"
+    },
+    {
+      "start": 249.468,
+      "end": 251.56,
+      "text": "We're home free, Gloria!\nI never have to work"
+    },
+    {
+      "start": 251.56,
+      "end": 253.352,
+      "text": "-at the café again!\n-Heck yeah!"
+    },
+    {
+      "start": 253.352,
+      "end": 254.974,
+      "text": "Ahh, looks like\nour troubles are--"
+    },
+    {
+      "start": 254.974,
+      "end": 256.815,
+      "text": "Huh?"
+    },
+    {
+      "start": 256.815,
+      "end": 258.517,
+      "text": "-Right behind us!\n-[screech, crunch]"
+    },
+    {
+      "start": 258.517,
+      "end": 260.359,
+      "text": "Those beans are mine!"
+    },
+    {
+      "start": 260.359,
+      "end": 261.73,
+      "text": "It's that creep again."
+    },
+    {
+      "start": 261.73,
+      "end": 263.482,
+      "text": "[tires squealing]"
+    },
+    {
+      "start": 263.482,
+      "end": 266.155,
+      "text": "-Take the sidewalk!\n-What? No!"
+    },
+    {
+      "start": 267.486,
+      "end": 269.488,
+      "text": "Cut through the plaza!"
+    },
+    {
+      "start": 269.488,
+      "end": 271.16,
+      "text": "Oh, you missed it!\nMake a J-turn!"
+    },
+    {
+      "start": 271.16,
+      "end": 272.371,
+      "text": "Ah, don't you know\nhow to drift?"
+    },
+    {
+      "start": 272.371,
+      "end": 273.622,
+      "text": "What? Should I crash"
+    },
+    {
+      "start": 273.622,
+      "end": 274.663,
+      "text": "through a fruit\nstand, too?"
+    },
+    {
+      "start": 274.663,
+      "end": 275.704,
+      "text": "Hey! Those farmers"
+    },
+    {
+      "start": 275.704,
+      "end": 277.206,
+      "text": "work hard to grow\nthat fruit!"
+    },
+    {
+      "start": 277.206,
+      "end": 278.837,
+      "text": "[tires screeching]"
+    },
+    {
+      "start": 278.837,
+      "end": 279.838,
+      "text": "I guess we lost 'em."
+    },
+    {
+      "start": 279.838,
+      "end": 281.13,
+      "text": "Looks like\nI know this city"
+    },
+    {
+      "start": 281.13,
+      "end": 282.501,
+      "text": "better than you,\nafter all."
+    },
+    {
+      "start": 285.504,
+      "end": 286.885,
+      "text": "Gotcha now, Cricket."
+    },
+    {
+      "start": 286.885,
+      "end": 288.047,
+      "text": "[both screaming]"
+    },
+    {
+      "start": 292.601,
+      "end": 295.014,
+      "text": "[screaming continues]"
+    },
+    {
+      "start": 295.014,
+      "end": 297.726,
+      "text": "-Aah!\n-We're gonna hit a cat!"
+    },
+    {
+      "start": 297.726,
+      "end": 299.058,
+      "text": "-Aah!\n-Aah! There's\neven more cats!"
+    },
+    {
+      "start": 299.058,
+      "end": 300.559,
+      "text": "[baby cooing]"
+    },
+    {
+      "start": 300.559,
+      "end": 302.061,
+      "text": "-Aah!\n-Why is there\na baby now?"
+    },
+    {
+      "start": 308.327,
+      "end": 310.329,
+      "text": "Not my fault you didn't\nstick the landing."
+    },
+    {
+      "start": 310.329,
+      "end": 312.201,
+      "text": "Come on, we gotta\nget out of here."
+    },
+    {
+      "start": 312.201,
+      "end": 313.412,
+      "text": "You said\nyou knew the city."
+    },
+    {
+      "start": 313.412,
+      "end": 314.623,
+      "text": "Don't lose your beans."
+    },
+    {
+      "start": 314.623,
+      "end": 315.874,
+      "text": "I know a place."
+    },
+    {
+      "start": 317.456,
+      "end": 318.787,
+      "text": "Oh, you won't\nget away that easy."
+    },
+    {
+      "start": 318.787,
+      "end": 320.379,
+      "text": "Yeah, they will.\nLook."
+    },
+    {
+      "start": 320.379,
+      "end": 323.132,
+      "text": "See? There they go.\nPretty easy."
+    },
+    {
+      "start": 323.132,
+      "end": 325.004,
+      "text": "Also, are we being paid\novertime for this?"
+    },
+    {
+      "start": 325.004,
+      "end": 326.505,
+      "text": "Not a good time, Greg!"
+    },
+    {
+      "start": 326.505,
+      "end": 328.717,
+      "text": "[keys jingle, parrot squawking]"
+    },
+    {
+      "start": 328.717,
+      "end": 330.139,
+      "text": "We'll be safe in here."
+    },
+    {
+      "start": 330.139,
+      "end": 331.22,
+      "text": "Whoa, what is this?"
+    },
+    {
+      "start": 331.22,
+      "end": 332.591,
+      "text": "Some sort of\nhipster hideout?"
+    },
+    {
+      "start": 332.591,
+      "end": 337.016,
+      "text": "No. This is my apartment."
+    },
+    {
+      "start": 337.016,
+      "end": 338.437,
+      "text": "-Huh.\n-What?"
+    },
+    {
+      "start": 338.437,
+      "end": 340.149,
+      "text": "It's a little small."
+    },
+    {
+      "start": 340.149,
+      "end": 341.56,
+      "text": "Well, a barista salary"
+    },
+    {
+      "start": 341.56,
+      "end": 343.102,
+      "text": "doesn't go very far\nin Big City."
+    },
+    {
+      "start": 343.102,
+      "end": 345.104,
+      "text": "No wonder it's taking me\nso long to work off my debt."
+    },
+    {
+      "start": 345.104,
+      "end": 346.565,
+      "text": "I gotta call\nmy auto insurance"
+    },
+    {
+      "start": 346.565,
+      "end": 349.448,
+      "text": "and see if I'm covered\nfor hillbilly hijinks."
+    },
+    {
+      "start": 349.448,
+      "end": 350.819,
+      "text": "Ooh, a parrot!"
+    },
+    {
+      "start": 350.819,
+      "end": 352.321,
+      "text": "I'm gonna teach you\nthat word"
+    },
+    {
+      "start": 352.321,
+      "end": 354.163,
+      "text": "that Gramma said\nthe other day."
+    },
+    {
+      "start": 354.163,
+      "end": 355.534,
+      "text": "-[inhales deeply]\n-[parrot squawks]"
+    },
+    {
+      "start": 355.534,
+      "end": 357.536,
+      "text": "I'm lonely!\nI miss home!"
+    },
+    {
+      "start": 357.536,
+      "end": 359.918,
+      "text": "[chuckles nervously]\nMust've gotten that"
+    },
+    {
+      "start": 359.918,
+      "end": 361.42,
+      "text": "from a movie\nor something."
+    },
+    {
+      "start": 361.42,
+      "end": 362.791,
+      "text": "Uh, oh, yeah.\nOf course."
+    },
+    {
+      "start": 362.791,
+      "end": 364.623,
+      "text": "Ugh! I'm on hold."
+    },
+    {
+      "start": 370.049,
+      "end": 371.47,
+      "text": "Hey, don't look at that!"
+    },
+    {
+      "start": 371.47,
+      "end": 374.013,
+      "text": "[Cricket reading]"
+    },
+    {
+      "start": 374.013,
+      "end": 375.684,
+      "text": "You're not\nfrom here?"
+    },
+    {
+      "start": 375.684,
+      "end": 377.266,
+      "text": "I thought you grew up\nin Big City."
+    },
+    {
+      "start": 377.266,
+      "end": 380.479,
+      "text": "[sighs] I didn't move here\nuntil after college."
+    },
+    {
+      "start": 380.479,
+      "end": 381.81,
+      "text": "I'm from Bedford Park."
+    },
+    {
+      "start": 381.81,
+      "end": 383.902,
+      "text": "-Where's that?\n-It's the suburbs."
+    },
+    {
+      "start": 383.902,
+      "end": 386.525,
+      "text": "Just some boring little place\nno one's ever heard of."
+    },
+    {
+      "start": 386.525,
+      "end": 388.197,
+      "text": "When I was growing up,\nI always wished"
+    },
+    {
+      "start": 388.197,
+      "end": 389.858,
+      "text": "I were from some place\nmore interesting"
+    },
+    {
+      "start": 389.858,
+      "end": 392.741,
+      "text": "like Big City, or Paris."
+    },
+    {
+      "start": 392.741,
+      "end": 395.364,
+      "text": "But the truth is,\nI'm not."
+    },
+    {
+      "start": 395.364,
+      "end": 398.037,
+      "text": "[parrot squawks]\nGotta buy more ice cream."
+    },
+    {
+      "start": 398.037,
+      "end": 401.29,
+      "text": "Can't believe I ate it\nin one sitting again."
+    },
+    {
+      "start": 401.29,
+      "end": 403.042,
+      "text": "-Good night!\n-I don't get it."
+    },
+    {
+      "start": 403.042,
+      "end": 404.663,
+      "text": "If you're not\nfrom around here,"
+    },
+    {
+      "start": 404.663,
+      "end": 405.834,
+      "text": "why are you always\ncoming down so hard on me"
+    },
+    {
+      "start": 405.834,
+      "end": 407.376,
+      "text": "for being from the country?"
+    },
+    {
+      "start": 407.376,
+      "end": 410.089,
+      "text": "I guess because...\nI work hard to fit in,"
+    },
+    {
+      "start": 410.089,
+      "end": 413.222,
+      "text": "but you don't, and yet,\nyou just fit in."
+    },
+    {
+      "start": 413.222,
+      "end": 415.594,
+      "text": "[sighs] Am I doing\nsomething wrong?"
+    },
+    {
+      "start": 415.594,
+      "end": 417.726,
+      "text": "Oh, Gloria, yeah, probably."
+    },
+    {
+      "start": 417.726,
+      "end": 419.057,
+      "text": "But hey, you had me fooled."
+    },
+    {
+      "start": 419.057,
+      "end": 420.979,
+      "text": "I thought for sure\nyou were from Big City."
+    },
+    {
+      "start": 420.979,
+      "end": 423.352,
+      "text": "-Thanks, Cricket.\n-[Chip] Cricket!"
+    },
+    {
+      "start": 423.352,
+      "end": 425.734,
+      "text": "We know you're\naround here!"
+    },
+    {
+      "start": 425.734,
+      "end": 427.566,
+      "text": "Bet you thought you could hide."
+    },
+    {
+      "start": 427.566,
+      "end": 429.238,
+      "text": "Too bad you left a bean trail"
+    },
+    {
+      "start": 429.238,
+      "end": 430.859,
+      "text": "that led me right to ya."
+    },
+    {
+      "start": 430.859,
+      "end": 433.692,
+      "text": "So why don't you just\nhand over the coffee beans?"
+    },
+    {
+      "start": 433.692,
+      "end": 435.954,
+      "text": "-Aah!\n-[Lloyd] Quiet! I got\nwork in the morning!"
+    },
+    {
+      "start": 435.954,
+      "end": 437.326,
+      "text": "We're gonna need\na new ride."
+    },
+    {
+      "start": 437.326,
+      "end": 438.327,
+      "text": "Quick, gimme your phone."
+    },
+    {
+      "start": 438.327,
+      "end": 439.578,
+      "text": "I know just\nwho to call."
+    },
+    {
+      "start": 439.578,
+      "end": 441.7,
+      "text": "Have you ever used\na cell phone before?"
+    },
+    {
+      "start": 441.7,
+      "end": 442.791,
+      "text": "Gloria, I know\nwhat I'm doing."
+    },
+    {
+      "start": 444.873,
+      "end": 446.125,
+      "text": "Make it do numbers."
+    },
+    {
+      "start": 446.125,
+      "end": 447.796,
+      "text": "[mysterious music]"
+    },
+    {
+      "start": 449.878,
+      "end": 451.88,
+      "text": "I came as soon as you called."
+    },
+    {
+      "start": 451.88,
+      "end": 453.922,
+      "text": "Thanks, Tilly. We're in\na bit of a tight spot."
+    },
+    {
+      "start": 453.922,
+      "end": 455.714,
+      "text": "Well, I got just the thing."
+    },
+    {
+      "start": 455.714,
+      "end": 456.845,
+      "text": "Here she is."
+    },
+    {
+      "start": 456.845,
+      "end": 458.477,
+      "text": "-Ta-da!\n-[bleats]"
+    },
+    {
+      "start": 458.477,
+      "end": 459.718,
+      "text": "-Whoa!\n-Whoa!"
+    },
+    {
+      "start": 459.718,
+      "end": 462.06,
+      "text": "One goat power,\none sheep power,"
+    },
+    {
+      "start": 462.06,
+      "end": 463.482,
+      "text": "and zero\nhorsepower."
+    },
+    {
+      "start": 463.482,
+      "end": 464.353,
+      "text": "You done good, Tilly."
+    },
+    {
+      "start": 466.225,
+      "end": 467.896,
+      "text": "Now it's my turn to drive."
+    },
+    {
+      "start": 467.896,
+      "end": 469.228,
+      "text": "Tilly! You coming?"
+    },
+    {
+      "start": 469.228,
+      "end": 471.69,
+      "text": "No. This is as far as I go."
+    },
+    {
+      "start": 471.69,
+      "end": 473.732,
+      "text": "Tilly, wait!\nChip and his goons\nare out there!"
+    },
+    {
+      "start": 473.732,
+      "end": 476.365,
+      "text": "Exactly. You're gonna\nneed a distraction."
+    },
+    {
+      "start": 476.365,
+      "end": 479.158,
+      "text": "-Oof! Tilly!\n-It's too dangerous!"
+    },
+    {
+      "start": 479.158,
+      "end": 480.699,
+      "text": "Don't worry about me!"
+    },
+    {
+      "start": 480.699,
+      "end": 482.871,
+      "text": "Just get those beans\nhome safe."
+    },
+    {
+      "start": 482.871,
+      "end": 484.243,
+      "text": "Come on out, Cricket!"
+    },
+    {
+      "start": 484.243,
+      "end": 485.454,
+      "text": "You can't hide forever!"
+    },
+    {
+      "start": 485.454,
+      "end": 491.92,
+      "text": "Tilly... Tornado!"
+    },
+    {
+      "start": 491.92,
+      "end": 494.012,
+      "text": "-[Tilly panting]\n-Uh, what is she doing?"
+    },
+    {
+      "start": 494.012,
+      "end": 495.804,
+      "text": "[Cricket grunts]\nHa ha!"
+    },
+    {
+      "start": 495.804,
+      "end": 498.717,
+      "text": "[Chip]\nThat was them!\nLet's go, people!"
+    },
+    {
+      "start": 498.717,
+      "end": 501.43,
+      "text": "Works every time-- Aah!"
+    },
+    {
+      "start": 501.43,
+      "end": 502.811,
+      "text": "Gloria, I've got a plan."
+    },
+    {
+      "start": 502.811,
+      "end": 504.353,
+      "text": "Which way to the\nSilverway Bridge?"
+    },
+    {
+      "start": 504.353,
+      "end": 506.225,
+      "text": "I told you,\nit's always gridlocked."
+    },
+    {
+      "start": 506.225,
+      "end": 508.227,
+      "text": "Gloria, give this\ncountry boy a chance."
+    },
+    {
+      "start": 508.227,
+      "end": 510.649,
+      "text": "Ugh! Fine!\nLeft at the light."
+    },
+    {
+      "start": 514.573,
+      "end": 515.824,
+      "text": "-[Chip] Surprise!\n-[both] Aah!"
+    },
+    {
+      "start": 515.824,
+      "end": 517.736,
+      "text": "I'll take those."
+    },
+    {
+      "start": 517.736,
+      "end": 519.238,
+      "text": "-[Gloria] Hey!\n-[both grunting]"
+    },
+    {
+      "start": 519.238,
+      "end": 520.329,
+      "text": "Gloria!"
+    },
+    {
+      "start": 520.329,
+      "end": 521.87,
+      "text": "What's a city girl like you"
+    },
+    {
+      "start": 521.87,
+      "end": 523.742,
+      "text": "doing with this\ncountry bumpkin, anyway?"
+    },
+    {
+      "start": 523.742,
+      "end": 525.914,
+      "text": "Actually, why don't\nyou come work for me"
+    },
+    {
+      "start": 525.914,
+      "end": 527.916,
+      "text": "-at Wholesome Foods?\n-Huh?"
+    },
+    {
+      "start": 527.916,
+      "end": 530.999,
+      "text": "-Watch out! Median!\n-[Chip, Gloria] Whoa!"
+    },
+    {
+      "start": 530.999,
+      "end": 533.922,
+      "text": "Come on! City people\nshould stick together."
+    },
+    {
+      "start": 533.922,
+      "end": 534.963,
+      "text": "We're almost to the bridge!"
+    },
+    {
+      "start": 534.963,
+      "end": 536.795,
+      "text": "So, what do you say,\nGloria?"
+    },
+    {
+      "start": 536.795,
+      "end": 538.927,
+      "text": "Sorry, Chip.\nI'm no city girl."
+    },
+    {
+      "start": 538.927,
+      "end": 540.349,
+      "text": "I'm from the suburbs."
+    },
+    {
+      "start": 540.349,
+      "end": 541.3,
+      "text": "Whoa!"
+    },
+    {
+      "start": 541.3,
+      "end": 543.222,
+      "text": "-[grunts]\n-Oof!"
+    },
+    {
+      "start": 543.222,
+      "end": 544.723,
+      "text": "[groaning]"
+    },
+    {
+      "start": 544.723,
+      "end": 547.226,
+      "text": "Aah! My tooth!"
+    },
+    {
+      "start": 547.226,
+      "end": 548.937,
+      "text": "My tooth!"
+    },
+    {
+      "start": 548.937,
+      "end": 550.189,
+      "text": "[laughs] Nice!"
+    },
+    {
+      "start": 550.189,
+      "end": 551.44,
+      "text": "Where'd you learn that?"
+    },
+    {
+      "start": 551.44,
+      "end": 552.901,
+      "text": "Youth soccer."
+    },
+    {
+      "start": 552.901,
+      "end": 553.942,
+      "text": "Cricket, the traffic!"
+    },
+    {
+      "start": 553.942,
+      "end": 555.444,
+      "text": "I know. Hyah!"
+    },
+    {
+      "start": 555.444,
+      "end": 556.865,
+      "text": "Quick, after them!"
+    },
+    {
+      "start": 558.026,
+      "end": 559.077,
+      "text": "We're not gonna make it!"
+    },
+    {
+      "start": 559.077,
+      "end": 560.409,
+      "text": "[Gloria]\nIt's too narrow!"
+    },
+    {
+      "start": 560.409,
+      "end": 562.821,
+      "text": "We're gonna make it!\nHyah!"
+    },
+    {
+      "start": 562.821,
+      "end": 565.284,
+      "text": "Yah! Yah! Ha ha!"
+    },
+    {
+      "start": 565.284,
+      "end": 566.495,
+      "text": "Woo-hoo!"
+    },
+    {
+      "start": 567.496,
+      "end": 569.538,
+      "text": "[drivers clamoring]"
+    },
+    {
+      "start": 569.538,
+      "end": 570.879,
+      "text": "Bingo bango."
+    },
+    {
+      "start": 570.879,
+      "end": 572.251,
+      "text": "We did it!"
+    },
+    {
+      "start": 572.251,
+      "end": 573.502,
+      "text": "[both]\nWhew!"
+    },
+    {
+      "start": 578.297,
+      "end": 579.928,
+      "text": "Pretty cool bridge."
+    },
+    {
+      "start": 579.928,
+      "end": 581.93,
+      "text": "Yeah, it ain't bad."
+    },
+    {
+      "start": 581.93,
+      "end": 584.052,
+      "text": "One of these days,\nCricket Green,"
+    },
+    {
+      "start": 584.052,
+      "end": 586.645,
+      "text": "I'm gonna run your family\nout of this town!"
+    },
+    {
+      "start": 586.645,
+      "end": 588.016,
+      "text": "Mark my words!"
+    },
+    {
+      "start": 588.016,
+      "end": 590.439,
+      "text": "Big City is no place\nfor the Greens!"
+    },
+    {
+      "start": 590.439,
+      "end": 591.98,
+      "text": "I don't think\nhe can hear you."
+    },
+    {
+      "start": 591.98,
+      "end": 594.062,
+      "text": "-Like, they're already gone.\n-Shut up, Greg!"
+    },
+    {
+      "start": 595.484,
+      "end": 596.945,
+      "text": "And then she kicked the bag\nout of his hands,"
+    },
+    {
+      "start": 596.945,
+      "end": 599.157,
+      "text": "and he was all like,\n\"Aah! My 'toof'!\""
+    },
+    {
+      "start": 599.157,
+      "end": 600.659,
+      "text": "And he starts\nweaving past cars"
+    },
+    {
+      "start": 600.659,
+      "end": 602.03,
+      "text": "like, \"Zoom,\nzoom, zoom!\""
+    },
+    {
+      "start": 602.03,
+      "end": 603.822,
+      "text": "She was like some kind of\nsuperhero or something!"
+    },
+    {
+      "start": 603.822,
+      "end": 605.033,
+      "text": "-[Ms. Cho grunts]\n-[Gloria] You were, too!"
+    },
+    {
+      "start": 605.033,
+      "end": 607.366,
+      "text": "-[grunts]\n-Huh? What's this?"
+    },
+    {
+      "start": 607.366,
+      "end": 608.537,
+      "text": "I paid off my debt?"
+    },
+    {
+      "start": 608.537,
+      "end": 609.828,
+      "text": "Oh, right."
+    },
+    {
+      "start": 609.828,
+      "end": 611.29,
+      "text": "I guess I don't\nwork here anymore."
+    },
+    {
+      "start": 611.29,
+      "end": 612.871,
+      "text": "[Ms. Cho]\nMm-hmm."
+    },
+    {
+      "start": 612.871,
+      "end": 616.044,
+      "text": "Cool. Well, I guess\nyou're free then."
+    },
+    {
+      "start": 616.044,
+      "end": 617.876,
+      "text": "Yeah... [chuckles]\nSo are you."
+    },
+    {
+      "start": 617.876,
+      "end": 620.589,
+      "text": "Great. We got what\nwe wanted. [chuckles]"
+    },
+    {
+      "start": 620.589,
+      "end": 623.181,
+      "text": "So, uh, I guess\nthis is goodbye."
+    },
+    {
+      "start": 625.514,
+      "end": 626.975,
+      "text": "-Huh?\n-[cup shatters]"
+    },
+    {
+      "start": 626.975,
+      "end": 629.017,
+      "text": "-Cricket!\n-What? That was you!"
+    },
+    {
+      "start": 629.017,
+      "end": 631.39,
+      "text": "-I didn't do--\n-Cricket, cut it out!"
+    },
+    {
+      "start": 631.39,
+      "end": 633.652,
+      "text": "Oh! I get it."
+    },
+    {
+      "start": 633.652,
+      "end": 634.983,
+      "text": "Hmm?"
+    },
+    {
+      "start": 634.983,
+      "end": 636.855,
+      "text": "-[items crashing]\n-[angry grunt]"
+    },
+    {
+      "start": 636.855,
+      "end": 640.659,
+      "text": "Whoopsies!\nDid I get a debt again?"
+    },
+    {
+      "start": 640.659,
+      "end": 642.491,
+      "text": "Ms. Cho, I tried\nto stop him!"
+    },
+    {
+      "start": 642.491,
+      "end": 643.992,
+      "text": "Destructive scamp!"
+    },
+    {
+      "start": 643.992,
+      "end": 645.574,
+      "text": "[angry grunt]"
+    },
+    {
+      "start": 645.574,
+      "end": 648.076,
+      "text": "Woo-hoo! The dream team\nis back together."
+    },
+    {
+      "start": 648.076,
+      "end": 649.828,
+      "text": "Aw, yeah!"
+    },
+    {
+      "start": 649.828,
+      "end": 651.62,
+      "text": "With that level\nof property damage,"
+    },
+    {
+      "start": 651.62,
+      "end": 653.001,
+      "text": "you're gonna work here forever."
+    },
+    {
+      "start": 653.001,
+      "end": 654.503,
+      "text": "Woo-hoo! Forever!"
+    },
+    {
+      "start": 654.503,
+      "end": 656.214,
+      "text": "[chuckles] Forever."
+    },
+    {
+      "start": 656.214,
+      "end": 658.917,
+      "text": "[chuckles] Wow."
+    },
+    {
+      "start": 658.917,
+      "end": 660.469,
+      "text": "[both chuckling nervously]"
+    },
+    {
+      "start": 660.469,
+      "end": 661.88,
+      "text": "[both sigh]"
+    }
+  ],
+  "ending_song": []
+}

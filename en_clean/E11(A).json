@@ -1,0 +1,1431 @@
+{
+  "tag": "E11(A)",
+  "mp4": "/run/media/vkrgnwn/New Volume/Film/TV Series/Non-Subtitle/Big City Greens/E11(A) - Gargoyle Gals.mp4",
+  "duration": 659.755,
+  "type": 1,
+  "opening_theme": [
+    {
+      "start": 1.2,
+      "end": 4.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "<i>♪ One, two, three, four! ♪</i>"
+    },
+    {
+      "start": 15.15,
+      "end": 19.0,
+      "text": "<i>♪ La la la la,\nla la la la ♪</i>"
+    },
+    {
+      "start": 22.3,
+      "end": 25.3,
+      "text": "<i>♪ La la la la ♪</i>"
+    },
+    {
+      "start": 25.35,
+      "end": 28.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    }
+  ],
+  "body_cues": [
+    {
+      "start": 31.0,
+      "end": 33.033,
+      "text": "And a-one, and a-two,"
+    },
+    {
+      "start": 33.068,
+      "end": 34.868,
+      "text": "and a-jump!"
+    },
+    {
+      "start": 34.904,
+      "end": 37.271,
+      "text": "When I say jump, you jump."
+    },
+    {
+      "start": 37.306,
+      "end": 39.139,
+      "text": "--Hey, Cricket!"
+    },
+    {
+      "start": 39.175,
+      "end": 41.041,
+      "text": "Over here!\nYou'll play with me, right?"
+    },
+    {
+      "start": 41.076,
+      "end": 43.977,
+      "text": "These guys aren't giving me\na whole lot to work with."
+    },
+    {
+      "start": 44.013,
+      "end": 45.145,
+      "text": "Ooh, no can do, Tilly."
+    },
+    {
+      "start": 45.181,
+      "end": 47.047,
+      "text": "I have a best-friend day\nplanned with Remy."
+    },
+    {
+      "start": 47.082,
+      "end": 48.882,
+      "text": "Oh, there he is now!"
+    },
+    {
+      "start": 48.918,
+      "end": 50.083,
+      "text": "Hey, Cricket!"
+    },
+    {
+      "start": 50.119,
+      "end": 51.919,
+      "text": "I bought us hot dogs!"
+    },
+    {
+      "start": 51.954,
+      "end": 53.987,
+      "text": "Oh! Uh! Oh, no!"
+    },
+    {
+      "start": 54.023,
+      "end": 55.055,
+      "text": "Aah!"
+    },
+    {
+      "start": 55.09,
+      "end": 56.089,
+      "text": "Bye, Tilly."
+    },
+    {
+      "start": 56.125,
+      "end": 58.058,
+      "text": "Okay, have fun."
+    },
+    {
+      "start": 58.093,
+      "end": 60.861,
+      "text": "It's nice that\nCricket found a friend\nso quickly in the city."
+    },
+    {
+      "start": 60.896,
+      "end": 63.163,
+      "text": "Makes me glad\nto have you, Saxon."
+    },
+    {
+      "start": 63.199,
+      "end": 65.199,
+      "text": "It's just you, me,\nand the creepy gargoyles"
+    },
+    {
+      "start": 65.234,
+      "end": 67.968,
+      "text": "on the building\nacross the street."
+    },
+    {
+      "start": 71.173,
+      "end": 74.842,
+      "text": "I suppose my pool of friends\n<i> is</i> a little shallow."
+    },
+    {
+      "start": 74.877,
+      "end": 77.878,
+      "text": "Well, that does it.\nI'm off to find\na person friend!"
+    },
+    {
+      "start": 77.913,
+      "end": 79.88,
+      "text": "Serendipity, take me away!"
+    },
+    {
+      "start": 81.016,
+      "end": 82.082,
+      "text": "Not a word, please."
+    },
+    {
+      "start": 86.255,
+      "end": 88.188,
+      "text": "All right...\na friend for Tilly."
+    },
+    {
+      "start": 88.224,
+      "end": 90.224,
+      "text": "Hmm, too jazzy."
+    },
+    {
+      "start": 90.259,
+      "end": 92.059,
+      "text": "- Too aggressive.\n-Huh huh huh huh huh!"
+    },
+    {
+      "start": 94.096,
+      "end": 95.229,
+      "text": "Maybe."
+    },
+    {
+      "start": 95.264,
+      "end": 97.297,
+      "text": "Innocent fools,\nthey have no idea"
+    },
+    {
+      "start": 97.333,
+      "end": 99.266,
+      "text": "their entire world\nis a lie."
+    },
+    {
+      "start": 99.301,
+      "end": 101.301,
+      "text": "Uh, hello there."
+    },
+    {
+      "start": 101.337,
+      "end": 102.336,
+      "text": "Aah!"
+    },
+    {
+      "start": 102.371,
+      "end": 103.337,
+      "text": "What are you doing?"
+    },
+    {
+      "start": 103.372,
+      "end": 104.938,
+      "text": "How dare you spy on me"
+    },
+    {
+      "start": 104.974,
+      "end": 106.173,
+      "text": "while I'm spying\non other people!"
+    },
+    {
+      "start": 106.208,
+      "end": 108.208,
+      "text": "Hi. My name\nis Tilly Green."
+    },
+    {
+      "start": 108.244,
+      "end": 110.944,
+      "text": "Tilly Green you say."
+    },
+    {
+      "start": 110.98,
+      "end": 113.213,
+      "text": "Green like a lizard person?!"
+    },
+    {
+      "start": 113.249,
+      "end": 116.216,
+      "text": "Are you part of the secret\nlizard person society?"
+    },
+    {
+      "start": 116.252,
+      "end": 117.951,
+      "text": "Can a lizard do this?"
+    },
+    {
+      "start": 117.987,
+      "end": 119.987,
+      "text": "Yeah!"
+    },
+    {
+      "start": 120.022,
+      "end": 122.99,
+      "text": "Hmm, well there's nothing\nin here about smooth moves."
+    },
+    {
+      "start": 123.025,
+      "end": 125.993,
+      "text": "You sure got a suspicious mind\nin that head of yours."
+    },
+    {
+      "start": 126.028,
+      "end": 127.094,
+      "text": "What's your name?"
+    },
+    {
+      "start": 127.129,
+      "end": 128.262,
+      "text": "My name is-- um..."
+    },
+    {
+      "start": 130.866,
+      "end": 132.9,
+      "text": "Andromeda? Oh."
+    },
+    {
+      "start": 132.935,
+      "end": 134.935,
+      "text": "Is that your real name?"
+    },
+    {
+      "start": 134.97,
+      "end": 136.103,
+      "text": "Yes!"
+    },
+    {
+      "start": 136.138,
+      "end": 139.172,
+      "text": "Listen, Tilly,\npod people, wolfmen, aliens."
+    },
+    {
+      "start": 139.208,
+      "end": 141.141,
+      "text": "They're all listening\nall the time,"
+    },
+    {
+      "start": 141.176,
+      "end": 142.843,
+      "text": "and only I know the truth."
+    },
+    {
+      "start": 142.878,
+      "end": 144.845,
+      "text": "Now, what do you\nthink about that?!"
+    },
+    {
+      "start": 144.88,
+      "end": 146.28,
+      "text": "Let's be friends."
+    },
+    {
+      "start": 146.315,
+      "end": 149.016,
+      "text": "Sorry, Tilly.\nI ride alone."
+    },
+    {
+      "start": 151.887,
+      "end": 154.021,
+      "text": "Wait! I know some truths!"
+    },
+    {
+      "start": 154.056,
+      "end": 156.857,
+      "text": "Some shocking,\nrevealing truths."
+    },
+    {
+      "start": 156.892,
+      "end": 158.158,
+      "text": "You do?"
+    },
+    {
+      "start": 158.193,
+      "end": 161.128,
+      "text": "Yes. Uh, the-the truth is..."
+    },
+    {
+      "start": 161.163,
+      "end": 162.963,
+      "text": "trees, they're alive!"
+    },
+    {
+      "start": 162.998,
+      "end": 165.232,
+      "text": "<i> -And they eat humans!</i>"
+    },
+    {
+      "start": 165.267,
+      "end": 167.2,
+      "text": "I feel like I would\nhave heard about that."
+    },
+    {
+      "start": 167.236,
+      "end": 169.102,
+      "text": "Right. Uh... Oh! Oh!"
+    },
+    {
+      "start": 169.138,
+      "end": 172.139,
+      "text": "There's an entire underground\nsociety of little men"
+    },
+    {
+      "start": 172.174,
+      "end": 175.008,
+      "text": "<i> that, uh... uh... that, uh...</i>"
+    },
+    {
+      "start": 175.044,
+      "end": 176.209,
+      "text": "I don't know."
+    },
+    {
+      "start": 176.245,
+      "end": 178.211,
+      "text": "Listen, Tilly,\nI-I'd like to hang,"
+    },
+    {
+      "start": 178.247,
+      "end": 180.981,
+      "text": "but I just got too much\ngoin' on."
+    },
+    {
+      "start": 181.016,
+      "end": 183.116,
+      "text": "Think, Tilly!\nYou're losin' her!"
+    },
+    {
+      "start": 183.152,
+      "end": 185.185,
+      "text": "The gargoyles!"
+    },
+    {
+      "start": 185.22,
+      "end": 186.853,
+      "text": "- <i> -They come alive at night,</i>"
+    },
+    {
+      "start": 186.889,
+      "end": 188.956,
+      "text": "<i> and are super scary!</i>"
+    },
+    {
+      "start": 191.16,
+      "end": 194.094,
+      "text": "- I saw it!\n-Whoa! You saw it?"
+    },
+    {
+      "start": 194.129,
+      "end": 195.862,
+      "text": "All questions\nwill be answered\nat my house!"
+    },
+    {
+      "start": 195.898,
+      "end": 196.964,
+      "text": "- Let's go!\n-Aah!"
+    },
+    {
+      "start": 196.999,
+      "end": 199.032,
+      "text": "So what you're saying is"
+    },
+    {
+      "start": 199.068,
+      "end": 201.969,
+      "text": "the gargoyle statues\nhave magic ruby hearts"
+    },
+    {
+      "start": 202.004,
+      "end": 203.303,
+      "text": "that allow them\nto come to life at night"
+    },
+    {
+      "start": 203.339,
+      "end": 206.139,
+      "text": "and run the government?!"
+    },
+    {
+      "start": 206.175,
+      "end": 208.875,
+      "text": "Huh? Uh, yep."
+    },
+    {
+      "start": 208.911,
+      "end": 211.111,
+      "text": "That is exactly\nwhat I saw."
+    },
+    {
+      "start": 211.146,
+      "end": 213.947,
+      "text": "Whatcha doin' down there?\nUncoverin' more secrets?"
+    },
+    {
+      "start": 213.983,
+      "end": 215.082,
+      "text": "Oh, uh..."
+    },
+    {
+      "start": 215.117,
+      "end": 217.884,
+      "text": "just workin'\non a different mystery."
+    },
+    {
+      "start": 217.92,
+      "end": 219.886,
+      "text": "The world's gonna freak\nonce they learn the truth."
+    },
+    {
+      "start": 219.922,
+      "end": 221.154,
+      "text": "Thanks for sharing it\nwith me, Tilly."
+    },
+    {
+      "start": 221.19,
+      "end": 223.256,
+      "text": "Ha! Well,\nyeah, you know me."
+    },
+    {
+      "start": 223.292,
+      "end": 225.926,
+      "text": "Seeker of truth."
+    },
+    {
+      "start": 225.961,
+      "end": 228.962,
+      "text": "Ah! Nothin' like comin'\nhome and rippin' off\nall your clothes."
+    },
+    {
+      "start": 228.998,
+      "end": 231.198,
+      "text": "I see we have company."
+    },
+    {
+      "start": 231.233,
+      "end": 232.299,
+      "text": "And who might you be?"
+    },
+    {
+      "start": 232.334,
+      "end": 234.134,
+      "text": "Cricket,\nthis is my frie--"
+    },
+    {
+      "start": 234.169,
+      "end": 236.103,
+      "text": "Paranormal\ninvestigation partner."
+    },
+    {
+      "start": 236.138,
+      "end": 240.107,
+      "text": "Tilly and I are uncovering\na little gargoyle problem."
+    },
+    {
+      "start": 240.142,
+      "end": 241.108,
+      "text": "Say what now?"
+    },
+    {
+      "start": 241.143,
+      "end": 242.275,
+      "text": "Yeah, well, uh..."
+    },
+    {
+      "start": 242.311,
+      "end": 244.044,
+      "text": "As it turns out, uh,"
+    },
+    {
+      "start": 244.079,
+      "end": 246.213,
+      "text": "gargoyles are alive\nand rule us all."
+    },
+    {
+      "start": 248.117,
+      "end": 249.983,
+      "text": "Tilly, what's gotten\ninto you?"
+    },
+    {
+      "start": 250.019,
+      "end": 251.251,
+      "text": "Did this girl\nbrainwash you?"
+    },
+    {
+      "start": 251.286,
+      "end": 253.887,
+      "text": "Blink twice if you\nwant me to call the police."
+    },
+    {
+      "start": 253.922,
+      "end": 257.224,
+      "text": "Well, I suppose all this\nis a little silly."
+    },
+    {
+      "start": 257.259,
+      "end": 260.994,
+      "text": "Oh, well. Let's\nforget all about it\nand go watch a movie."
+    },
+    {
+      "start": 261.03,
+      "end": 262.929,
+      "text": "No! Your brother thinks\nyou're spouting lies."
+    },
+    {
+      "start": 262.965,
+      "end": 266.133,
+      "text": "We gotta get proof\nto show him and\neveryone the truth!"
+    },
+    {
+      "start": 266.168,
+      "end": 268.969,
+      "text": "La la la la la!"
+    },
+    {
+      "start": 270.339,
+      "end": 273.24,
+      "text": "We've got\nour eyes on you."
+    },
+    {
+      "start": 273.275,
+      "end": 275.275,
+      "text": "Ya hear that, ugly?!"
+    },
+    {
+      "start": 275.31,
+      "end": 277.31,
+      "text": "Oh, a stakeout!\nThis'll be fun!"
+    },
+    {
+      "start": 277.346,
+      "end": 280.147,
+      "text": "We'll hang out, tell stories."
+    },
+    {
+      "start": 280.182,
+      "end": 282.149,
+      "text": "And wait for the gargoyles\nto come to life!"
+    },
+    {
+      "start": 282.184,
+      "end": 284.084,
+      "text": "Then you'll snap the photo\nfor proof, right, Tilly?"
+    },
+    {
+      "start": 284.119,
+      "end": 285.285,
+      "text": "Say cheese!"
+    },
+    {
+      "start": 285.32,
+      "end": 286.987,
+      "text": "Aah!"
+    },
+    {
+      "start": 287.022,
+      "end": 289.256,
+      "text": "Oh, I also brought\nsome stakeout snacks."
+    },
+    {
+      "start": 289.291,
+      "end": 292.159,
+      "text": "What do you, uh,\nthink of the message?"
+    },
+    {
+      "start": 292.194,
+      "end": 293.994,
+      "text": "I'll just set them here."
+    },
+    {
+      "start": 294.029,
+      "end": 296.029,
+      "text": "- Oh."
+    },
+    {
+      "start": 296.065,
+      "end": 298.098,
+      "text": "You're wasting your time.\nStatues of things"
+    },
+    {
+      "start": 298.133,
+      "end": 299.866,
+      "text": "- don't just\nmagically come to life!"
+    },
+    {
+      "start": 299.902,
+      "end": 301.268,
+      "text": "If they did,\nI'd be hangin' out"
+    },
+    {
+      "start": 301.303,
+      "end": 303.303,
+      "text": "with that funny burger clown\nright now."
+    },
+    {
+      "start": 303.338,
+      "end": 307.808,
+      "text": "I bwought you\nanother offering."
+    },
+    {
+      "start": 307.843,
+      "end": 312.012,
+      "text": "Oh, man, if he were alive,\nhe'd make me laugh\nand laugh!"
+    },
+    {
+      "start": 312.047,
+      "end": 313.98,
+      "text": "But just like the gargoyles,\nit's not gonna happen!"
+    },
+    {
+      "start": 314.016,
+      "end": 315.115,
+      "text": "Aah!"
+    },
+    {
+      "start": 315.15,
+      "end": 317.984,
+      "text": "Uh... let me\ngo talk to him."
+    },
+    {
+      "start": 318.02,
+      "end": 321.922,
+      "text": "Cricket! I don't believe\nin this gargoyle stuff."
+    },
+    {
+      "start": 321.957,
+      "end": 324.958,
+      "text": "I just made it up\nso Andromeda would\nbe my friend."
+    },
+    {
+      "start": 324.993,
+      "end": 327.928,
+      "text": "Wow. You know this is\nall gonna blow up\nin your face, right?"
+    },
+    {
+      "start": 327.963,
+      "end": 329.162,
+      "text": "I know it's bad I lied,"
+    },
+    {
+      "start": 329.198,
+      "end": 331.264,
+      "text": "but we have\nso much in common."
+    },
+    {
+      "start": 331.3,
+      "end": 334.067,
+      "text": "She even likes\nwhen I do this."
+    },
+    {
+      "start": 334.103,
+      "end": 336.303,
+      "text": "Aah! Stop it, Tilly!\nYou know I hate that noise!"
+    },
+    {
+      "start": 336.338,
+      "end": 338.839,
+      "text": "--Oh, love that sound, Tilly!"
+    },
+    {
+      "start": 338.874,
+      "end": 340.173,
+      "text": "Keep it up!"
+    },
+    {
+      "start": 340.209,
+      "end": 343.009,
+      "text": "Ugh. Maybe you two\n<i> are</i> good for each other."
+    },
+    {
+      "start": 343.045,
+      "end": 344.044,
+      "text": "All right, I'm in."
+    },
+    {
+      "start": 344.079,
+      "end": 345.278,
+      "text": "Is there any way\nI can help out?"
+    },
+    {
+      "start": 345.314,
+      "end": 348.248,
+      "text": "Actually, there is\nsomething you can do."
+    },
+    {
+      "start": 348.283,
+      "end": 351.118,
+      "text": "Well, now that\nit's just the two of us,"
+    },
+    {
+      "start": 351.153,
+      "end": 353.954,
+      "text": "perhaps\nour luck will change."
+    },
+    {
+      "start": 353.989,
+      "end": 355.956,
+      "text": "Hey, Tilly, I know\nwe're saving the world"
+    },
+    {
+      "start": 355.991,
+      "end": 357.124,
+      "text": "and it's super serious,"
+    },
+    {
+      "start": 357.159,
+      "end": 359.192,
+      "text": "but I'm actually\nhavin' a lot of fun."
+    },
+    {
+      "start": 359.228,
+      "end": 361.094,
+      "text": "I usually do\nthis kind of stuff alone."
+    },
+    {
+      "start": 361.13,
+      "end": 363.029,
+      "text": "It's a lot more fun\nwith a..."
+    },
+    {
+      "start": 363.065,
+      "end": 364.231,
+      "text": "<i> Friend!</i>"
+    },
+    {
+      "start": 364.266,
+      "end": 367.0,
+      "text": "With a... person\nwith common interests."
+    },
+    {
+      "start": 367.035,
+      "end": 368.168,
+      "text": "Hmm."
+    },
+    {
+      "start": 368.203,
+      "end": 369.836,
+      "text": "Also, I snagged us\nsome cookies."
+    },
+    {
+      "start": 369.872,
+      "end": 371.104,
+      "text": "I had to fight off\nsome ants, though."
+    },
+    {
+      "start": 371.14,
+      "end": 372.239,
+      "text": "What?"
+    },
+    {
+      "start": 374.843,
+      "end": 375.842,
+      "text": "--What the... ?"
+    },
+    {
+      "start": 375.878,
+      "end": 377.844,
+      "text": "A gargoyle!"
+    },
+    {
+      "start": 377.88,
+      "end": 380.147,
+      "text": "Tilly!\nGet your camera ready!"
+    },
+    {
+      "start": 381.316,
+      "end": 384.017,
+      "text": "I'm a magic gargoyle,"
+    },
+    {
+      "start": 384.052,
+      "end": 385.952,
+      "text": "- and I've come to-- Ooh!\n-Aaah!"
+    },
+    {
+      "start": 385.988,
+      "end": 386.953,
+      "text": "Oh, my gosh."
+    },
+    {
+      "start": 386.989,
+      "end": 387.954,
+      "text": "- Die, gargoyle!\n-Andromeda!"
+    },
+    {
+      "start": 387.99,
+      "end": 389.856,
+      "text": "Wait a second."
+    },
+    {
+      "start": 389.892,
+      "end": 390.924,
+      "text": "This isn't a gargoyle."
+    },
+    {
+      "start": 390.959,
+      "end": 392.025,
+      "text": "It's just\nyour little brother."
+    },
+    {
+      "start": 392.06,
+      "end": 393.226,
+      "text": "Hi."
+    },
+    {
+      "start": 393.262,
+      "end": 396.096,
+      "text": "Well, Tilly, it was\nfun while it lasted."
+    },
+    {
+      "start": 396.131,
+      "end": 397.164,
+      "text": "I'm goin' home."
+    },
+    {
+      "start": 397.199,
+      "end": 399.199,
+      "text": "Wait!\nWhat about the stakeout?"
+    },
+    {
+      "start": 399.234,
+      "end": 401.201,
+      "text": "What's the point?"
+    },
+    {
+      "start": 401.236,
+      "end": 404.004,
+      "text": "It's not like\nwe're gonna see\nany real gargoyles."
+    },
+    {
+      "start": 404.039,
+      "end": 405.172,
+      "text": "But you can't go!"
+    },
+    {
+      "start": 405.207,
+      "end": 406.873,
+      "text": "'Cause... Uh, 'cause..."
+    },
+    {
+      "start": 406.909,
+      "end": 408.008,
+      "text": "we're gonna climb up\nto the roof"
+    },
+    {
+      "start": 408.043,
+      "end": 409.209,
+      "text": "of that creepy old tower"
+    },
+    {
+      "start": 409.244,
+      "end": 411.178,
+      "text": "and wake up\nthose gargoyles!"
+    },
+    {
+      "start": 411.213,
+      "end": 413.213,
+      "text": "Really? How?"
+    },
+    {
+      "start": 413.248,
+      "end": 415.081,
+      "text": "With, uh...."
+    },
+    {
+      "start": 415.117,
+      "end": 417.15,
+      "text": "With this magic hammer!"
+    },
+    {
+      "start": 417.186,
+      "end": 419.052,
+      "text": "Ha ha! Now you're talkin'!"
+    },
+    {
+      "start": 419.087,
+      "end": 420.854,
+      "text": "Catch 'em at the scene\nof the action."
+    },
+    {
+      "start": 420.889,
+      "end": 423.056,
+      "text": "Great idea, Tilly!\nLet's go!"
+    },
+    {
+      "start": 423.091,
+      "end": 425.926,
+      "text": "Uh, bad idea, Tilly.\nThat's way too dangerous!"
+    },
+    {
+      "start": 425.961,
+      "end": 427.928,
+      "text": "It should be telling\nthat I'm the one sayin' that."
+    },
+    {
+      "start": 427.963,
+      "end": 429.229,
+      "text": "Don't you think I know that?"
+    },
+    {
+      "start": 429.264,
+      "end": 431.932,
+      "text": "I can't turn back now.\nI'm in too deep!"
+    },
+    {
+      "start": 431.967,
+      "end": 432.966,
+      "text": "What's that, Tilly?"
+    },
+    {
+      "start": 433.001,
+      "end": 434.067,
+      "text": "I mean, uh, uh..."
+    },
+    {
+      "start": 434.102,
+      "end": 436.069,
+      "text": "stay out of our way!"
+    },
+    {
+      "start": 436.104,
+      "end": 437.07,
+      "text": "Help me, Cricket!"
+    },
+    {
+      "start": 437.105,
+      "end": 438.104,
+      "text": "Huh?"
+    },
+    {
+      "start": 438.14,
+      "end": 440.006,
+      "text": "Don't try and help me!"
+    },
+    {
+      "start": 440.042,
+      "end": 442.008,
+      "text": "- Okay.\n-Please help me."
+    },
+    {
+      "start": 442.044,
+      "end": 443.877,
+      "text": "Wait! Help you\nor don't help you?"
+    },
+    {
+      "start": 443.912,
+      "end": 444.978,
+      "text": "Which is it?"
+    },
+    {
+      "start": 445.013,
+      "end": 446.112,
+      "text": "Which is it?!"
+    },
+    {
+      "start": 449.184,
+      "end": 451.918,
+      "text": "All right, Tilly,\nthis is it."
+    },
+    {
+      "start": 451.954,
+      "end": 453.286,
+      "text": "May I help you girls?"
+    },
+    {
+      "start": 453.322,
+      "end": 456.89,
+      "text": "Good evenin', officer."
+    },
+    {
+      "start": 456.925,
+      "end": 459.826,
+      "text": "You're probably wonderin'\nwhy two kids like us"
+    },
+    {
+      "start": 459.862,
+      "end": 463.163,
+      "text": "are out so late\nand not safe at home."
+    },
+    {
+      "start": 463.198,
+      "end": 465.932,
+      "text": "That's exactly\nwhat I was wondering."
+    },
+    {
+      "start": 465.968,
+      "end": 468.835,
+      "text": "But then I realized I should\nmind my own business."
+    },
+    {
+      "start": 468.871,
+      "end": 470.837,
+      "text": "You two have fun now\nwith whatever you're doing."
+    },
+    {
+      "start": 470.873,
+      "end": 471.938,
+      "text": "Bye now!"
+    },
+    {
+      "start": 471.974,
+      "end": 473.139,
+      "text": "Hoo! That was close!"
+    },
+    {
+      "start": 473.175,
+      "end": 474.307,
+      "text": "So close."
+    },
+    {
+      "start": 474.343,
+      "end": 476.276,
+      "text": "Huh-- Ooh!"
+    },
+    {
+      "start": 479.948,
+      "end": 482.916,
+      "text": "Boy, Tilly, I had no idea\nyou were such a thrill-seeker."
+    },
+    {
+      "start": 482.951,
+      "end": 485.051,
+      "text": "Yeah. Heh heh...\nme, neither."
+    },
+    {
+      "start": 485.087,
+      "end": 487.254,
+      "text": "Sorta wish someone\nwould stop me."
+    },
+    {
+      "start": 487.289,
+      "end": 490.023,
+      "text": "Tilly, you gotta stop!\nStop!"
+    },
+    {
+      "start": 492.961,
+      "end": 495.862,
+      "text": "Oh, Tilly,\nwhat are you doin'?"
+    },
+    {
+      "start": 495.898,
+      "end": 498.164,
+      "text": "We're wakin'\nthe gargoyles!"
+    },
+    {
+      "start": 498.2,
+      "end": 501.935,
+      "text": "Right, right.\nHow could I forget?"
+    },
+    {
+      "start": 501.97,
+      "end": 504.905,
+      "text": "Okay. Maybe this gargoyle\nwill wake up."
+    },
+    {
+      "start": 504.94,
+      "end": 506.106,
+      "text": "Then all my problems\nwill be solved,"
+    },
+    {
+      "start": 506.141,
+      "end": 507.908,
+      "text": "and Andromeda and I\nwill be friends,"
+    },
+    {
+      "start": 507.943,
+      "end": 509.276,
+      "text": "and everything will be perfect."
+    },
+    {
+      "start": 511.947,
+      "end": 513.013,
+      "text": "I'm dead."
+    },
+    {
+      "start": 513.048,
+      "end": 514.114,
+      "text": "What's the holdup?"
+    },
+    {
+      "start": 514.149,
+      "end": 515.916,
+      "text": "We're so close!"
+    },
+    {
+      "start": 515.951,
+      "end": 519.152,
+      "text": "Uh, Andromeda, even if\nthe gargoyles don't wake up,"
+    },
+    {
+      "start": 519.187,
+      "end": 520.287,
+      "text": "we could still\nhang out, ri--"
+    },
+    {
+      "start": 520.322,
+      "end": 522.923,
+      "text": "Oh! What are you doin?!"
+    },
+    {
+      "start": 522.958,
+      "end": 525.926,
+      "text": "Oh, it's time\nto wake up, buddy!"
+    },
+    {
+      "start": 525.961,
+      "end": 527.928,
+      "text": "Tilly, get the camera!"
+    },
+    {
+      "start": 527.963,
+      "end": 529.296,
+      "text": "Ooo... okay."
+    },
+    {
+      "start": 531.099,
+      "end": 534.167,
+      "text": "I just climbed a million stairs\nto save your butt!"
+    },
+    {
+      "start": 534.202,
+      "end": 535.969,
+      "text": "Oh, my gosh!\nWhat's she doin'?!"
+    },
+    {
+      "start": 538.874,
+      "end": 540.14,
+      "text": "Tilly, you gotta come clean!"
+    },
+    {
+      "start": 540.175,
+      "end": 542.776,
+      "text": "But I don't want to\nlose my friend!"
+    },
+    {
+      "start": 542.811,
+      "end": 543.843,
+      "text": "Well, you're gonna\nlose her anyway"
+    },
+    {
+      "start": 543.879,
+      "end": 545.812,
+      "text": "when she falls\noff the building!"
+    },
+    {
+      "start": 545.847,
+      "end": 547.847,
+      "text": "Andromeda, climb back!"
+    },
+    {
+      "start": 547.883,
+      "end": 549.883,
+      "text": "He's not going to wake up!"
+    },
+    {
+      "start": 549.918,
+      "end": 551.251,
+      "text": "No, no, no,\nI think it's working."
+    },
+    {
+      "start": 551.286,
+      "end": 554.12,
+      "text": "Whoa! Oh, no!\nThe magic hammer!"
+    },
+    {
+      "start": 554.156,
+      "end": 556.156,
+      "text": "Andromeda, listen!"
+    },
+    {
+      "start": 556.191,
+      "end": 559.025,
+      "text": "I lied.\nI made the whole thing up."
+    },
+    {
+      "start": 559.061,
+      "end": 560.794,
+      "text": "The gargoyles aren't magic."
+    },
+    {
+      "start": 560.829,
+      "end": 562.028,
+      "text": "They're just ugly statues."
+    },
+    {
+      "start": 562.064,
+      "end": 564.864,
+      "text": "Now please\nget off the ledge!"
+    },
+    {
+      "start": 564.9,
+      "end": 567.968,
+      "text": "What?\nTilly, you lied to me?"
+    },
+    {
+      "start": 568.003,
+      "end": 569.903,
+      "text": "Don't stand up! Don't stand up!"
+    },
+    {
+      "start": 569.938,
+      "end": 571.938,
+      "text": "Oh, and I guess\nthe magic hammer"
+    },
+    {
+      "start": 571.974,
+      "end": 574.074,
+      "text": "isn't really magic, either!"
+    },
+    {
+      "start": 574.109,
+      "end": 575.809,
+      "text": "Well, if you believe it is--"
+    },
+    {
+      "start": 575.844,
+      "end": 577.911,
+      "text": "No, that was a lie, too."
+    },
+    {
+      "start": 577.946,
+      "end": 580.08,
+      "text": "I thought you were\na truth-teller like me,"
+    },
+    {
+      "start": 580.115,
+      "end": 582.983,
+      "text": "but now I can see you're\njust a teller of lies!"
+    },
+    {
+      "start": 583.018,
+      "end": 584.25,
+      "text": "Whoa-oh! Ohh!"
+    },
+    {
+      "start": 584.286,
+      "end": 585.251,
+      "text": "Andromeda!"
+    },
+    {
+      "start": 585.287,
+      "end": 586.953,
+      "text": "Whoa! Ohh!"
+    },
+    {
+      "start": 588.156,
+      "end": 590.123,
+      "text": "I'm sorry. I just--\nI don't know."
+    },
+    {
+      "start": 590.158,
+      "end": 592.993,
+      "text": "I just wanted\nto be friends with you."
+    },
+    {
+      "start": 593.028,
+      "end": 594.194,
+      "text": "What? Really?"
+    },
+    {
+      "start": 594.229,
+      "end": 595.862,
+      "text": "Yeah!"
+    },
+    {
+      "start": 595.897,
+      "end": 597.13,
+      "text": "Aw, this is really sweet\nand everything,"
+    },
+    {
+      "start": 597.165,
+      "end": 599.032,
+      "text": "but let's get off this roof\nbefore we all die!"
+    },
+    {
+      "start": 599.067,
+      "end": 600.233,
+      "text": "Oh!"
+    },
+    {
+      "start": 600.268,
+      "end": 602.836,
+      "text": "So, uh, we're--\nwe're cool, right?"
+    },
+    {
+      "start": 602.871,
+      "end": 605.205,
+      "text": "Do you wanna maybe\nhang out tomorrow?"
+    },
+    {
+      "start": 605.24,
+      "end": 608.975,
+      "text": "Uh, I got\na lot of conspiracies\nto catch up on."
+    },
+    {
+      "start": 609.011,
+      "end": 610.243,
+      "text": "I gotta go."
+    },
+    {
+      "start": 610.278,
+      "end": 612.312,
+      "text": "Ohh!"
+    },
+    {
+      "start": 612.347,
+      "end": 614.848,
+      "text": "Oh, Tilly, Tilly, Tilly."
+    },
+    {
+      "start": 614.883,
+      "end": 617.984,
+      "text": "Let's go. I'm freezin'."
+    },
+    {
+      "start": 618.02,
+      "end": 619.986,
+      "text": "- I'm chasin' ya!\nI'm chasin' ya!"
+    },
+    {
+      "start": 620.022,
+      "end": 622.188,
+      "text": "Okay, you chase me!\nRemy, chase me!"
+    },
+    {
+      "start": 623.959,
+      "end": 626.259,
+      "text": "I almost had\na best friend once,"
+    },
+    {
+      "start": 626.294,
+      "end": 628.094,
+      "text": "but I had to go\nand chase her away"
+    },
+    {
+      "start": 628.13,
+      "end": 631.297,
+      "text": "with my tall tales\nand deceits."
+    },
+    {
+      "start": 631.333,
+      "end": 633.867,
+      "text": "--Hmm?"
+    },
+    {
+      "start": 633.902,
+      "end": 635.902,
+      "text": "Hello?"
+    },
+    {
+      "start": 635.937,
+      "end": 637.337,
+      "text": "What's this?"
+    },
+    {
+      "start": 637.372,
+      "end": 641.007,
+      "text": "\"Tilly, sorry I had\nto ditch you last night."
+    },
+    {
+      "start": 641.043,
+      "end": 642.308,
+      "text": "<i> Too many witnesses!</i>"
+    },
+    {
+      "start": 642.344,
+      "end": 644.177,
+      "text": "<i> Meet me at the park--</i>\n<i> got a new lead.</i>"
+    },
+    {
+      "start": 644.212,
+      "end": 646.312,
+      "text": "<i> Officer Keys is an alien?</i>"
+    },
+    {
+      "start": 646.348,
+      "end": 648.048,
+      "text": "<i> Think about it.</i>"
+    },
+    {
+      "start": 648.083,
+      "end": 649.349,
+      "text": "<i> Your friend, Andromeda.</i>"
+    },
+    {
+      "start": 649.384,
+      "end": 651.317,
+      "text": "<i> P.S. Destroy this letter.\"</i>"
+    }
+  ],
+  "ending_song": []
+}

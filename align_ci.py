@@ -266,26 +266,28 @@ def align_episode(ep_data: dict, asr_data: dict, rms_db: np.ndarray):
 
     ending_cues = list(ep_data["ending_song"])
     if ending_cues:
-        song_cands = [
-            w for w in asr_words
-            if 615.0 <= w["start"] <= 645.0 and any(k in w["norm"] for k in ("sweat", "eyes", "bet", "flies", "tree", "branch", "knees"))
+        base_end0 = ending_cues[0]["start"]
+        win_lo = max(580.0, ep_data["duration"] - 125.0)
+        win_hi = max(win_lo + 40.0, ep_data["duration"] - 60.0)
+        end_offsets = {
+            "sweat": 1.0, "eyes": 2.0, "hundred": 4.2, "flies": 5.0,
+            "tree": 7.5, "branch": 9.3, "knees": 10.6, "chased": 12.2,
+            "dogs": 13.0, "dog": 13.0, "frogs": 15.0, "frog": 15.0,
+            "rash": 17.0, "dozen": 19.0, "eggs": 19.8,
+            "splinters": 21.5, "splitters": 21.5, "tomorrow": 24.5,
+        }
+        ests = []
+        for w in asr_words:
+            if win_lo <= w["start"] <= win_hi and w["norm"] in end_offsets:
+                ests.append(w["start"] - end_offsets[w["norm"]])
+        song_start = float(np.median(ests)) if ests else base_end0
+        if final_times:
+            song_start = max(song_start, final_times[-1][1] + 0.15)
+        delta = song_start - base_end0
+        ending_cues = [
+            {"start": round(c["start"] + delta, 3), "end": round(c["end"] + delta, 3), "text": c["text"]}
+            for c in ending_cues
         ]
-        if song_cands:
-            w0 = song_cands[0]
-            ref_offset = 628.0
-            if "sweat" in w0["norm"] or "eyes" in w0["norm"]:
-                ref_offset = w0["start"] - 1.2
-            elif "bet" in w0["norm"] or "flies" in w0["norm"]:
-                ref_offset = w0["start"] - 3.0
-            elif "tree" in w0["norm"]:
-                ref_offset = w0["start"] - 7.5
-            delta = ref_offset - 628.0
-            ending_cues = [
-                {"start": round(c["start"] + delta, 3), "end": round(c["end"] + delta, 3), "text": c["text"]}
-                for c in ending_cues
-            ]
-        if final_times and ending_cues and final_times[-1][1] > ending_cues[0]["start"] - 0.1:
-            final_times[-1][1] = round(max(final_times[-1][0] + 0.5, ending_cues[0]["start"] - 0.1), 3)
 
     full_cues = []
     idx = 1
@@ -335,11 +337,11 @@ def align_episode(ep_data: dict, asr_data: dict, rms_db: np.ndarray):
 
 
 BATCHES = {
-    "b1": ["E1(A)", "E1(B)", "E2(A)", "E2(B)"],
-    "b2": ["E3(A)", "E3(B)", "E4(A)", "E4(B)"],
-    "b3": ["E5(A)", "E5(B)", "E6(A)", "E6(B)"],
-    "b4": ["E7(A)", "E7(B)", "E8(A)", "E8(B)"],
-    "b5": ["E9(A)", "E9(B)", "E10(A)", "E10(B)"],
+    "b1": ["E11(A)", "E11(B)", "E12(A)", "E12(B)"],
+    "b2": ["E13(A)", "E13(B)", "E14(A)", "E14(B)"],
+    "b3": ["E15(A)", "E15(B)", "E16(A)", "E16(B)"],
+    "b4": ["E17(A)", "E17(B)", "E18(A)", "E18(B)"],
+    "b5": ["E19", "E20(A)", "E20(B)"],
 }
 
 

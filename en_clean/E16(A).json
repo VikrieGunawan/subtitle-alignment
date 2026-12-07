@@ -1,0 +1,1541 @@
+{
+  "tag": "E16(A)",
+  "mp4": "/run/media/vkrgnwn/New Volume/Film/TV Series/Non-Subtitle/Big City Greens/E16(A) - Breaking News.mp4",
+  "duration": 662.291,
+  "type": 1,
+  "opening_theme": [
+    {
+      "start": 1.2,
+      "end": 4.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "<i>♪ One, two, three, four! ♪</i>"
+    },
+    {
+      "start": 15.15,
+      "end": 19.0,
+      "text": "<i>♪ La la la la,\nla la la la ♪</i>"
+    },
+    {
+      "start": 22.3,
+      "end": 25.3,
+      "text": "<i>♪ La la la la ♪</i>"
+    },
+    {
+      "start": 25.35,
+      "end": 28.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    }
+  ],
+  "body_cues": [
+    {
+      "start": 31.0,
+      "end": 32.542,
+      "text": "[chicken squawks]"
+    },
+    {
+      "start": 35.134,
+      "end": 38.007,
+      "text": "Remy, over here!\nPoint that camera at me!"
+    },
+    {
+      "start": 38.007,
+      "end": 39.178,
+      "text": "All right, here goes!"
+    },
+    {
+      "start": 39.178,
+      "end": 40.81,
+      "text": "First boy to ever juggle\na dozen eggs!"
+    },
+    {
+      "start": 40.81,
+      "end": 42.432,
+      "text": "This one's\nfor the record books,"
+    },
+    {
+      "start": 42.432,
+      "end": 43.763,
+      "text": "so do not miss it this time."
+    },
+    {
+      "start": 43.763,
+      "end": 45.435,
+      "text": "I am runnin'\noutta eggs."
+    },
+    {
+      "start": 45.435,
+      "end": 47.016,
+      "text": "Okay, I'm ready!"
+    },
+    {
+      "start": 47.016,
+      "end": 48.017,
+      "text": "Jugglin' egg one!"
+    },
+    {
+      "start": 48.017,
+      "end": 49.769,
+      "text": "Jugglin' two eggs!"
+    },
+    {
+      "start": 49.769,
+      "end": 52.191,
+      "text": "I'm goin' for three!\nCan I do it?!"
+    },
+    {
+      "start": 52.191,
+      "end": 54.153,
+      "text": "-Oh, hello, little guy!\n-Three eggs! Remy!"
+    },
+    {
+      "start": 54.153,
+      "end": 55.735,
+      "text": "-Four!\n-You need something?"
+    },
+    {
+      "start": 55.735,
+      "end": 57.116,
+      "text": "-Hey! Are you catching this?\n-Oh, I love you, too!"
+    },
+    {
+      "start": 57.116,
+      "end": 58.327,
+      "text": "Remy! Aaah!"
+    },
+    {
+      "start": 58.327,
+      "end": 60.199,
+      "text": "[Remy]\nOh. Sorry, Cricket."
+    },
+    {
+      "start": 60.199,
+      "end": 61.37,
+      "text": "I got distracted again."
+    },
+    {
+      "start": 61.37,
+      "end": 63.873,
+      "text": "At least Tilly saw it.\nRight, Tilly?"
+    },
+    {
+      "start": 63.873,
+      "end": 67.416,
+      "text": "Huh? Oh, sorry.\nI was lookin' at a cloud."
+    },
+    {
+      "start": 67.416,
+      "end": 68.918,
+      "text": "And he was lookin' at me."
+    },
+    {
+      "start": 68.918,
+      "end": 71.08,
+      "text": "[ominous music playing]"
+    },
+    {
+      "start": 71.08,
+      "end": 73.172,
+      "text": "What's the point\nof doing somethin' cool\nif no one sees it?"
+    },
+    {
+      "start": 73.172,
+      "end": 76.425,
+      "text": "Well, sometimes it's not\nall about you, Cricket."
+    },
+    {
+      "start": 76.425,
+      "end": 79.639,
+      "text": "Sometimes it's about\na dang creepy cloud"
+    },
+    {
+      "start": 79.639,
+      "end": 82.091,
+      "text": "watchin' your every move."
+    },
+    {
+      "start": 82.091,
+      "end": 83.302,
+      "text": "Is it really so hard\nfor a guy to get"
+    },
+    {
+      "start": 83.302,
+      "end": 85.264,
+      "text": "a little bit\nof attention around here?"
+    },
+    {
+      "start": 85.264,
+      "end": 87.647,
+      "text": "[Bill] Kids, come here!\nI got somethin'\nexcitin' to show ya!"
+    },
+    {
+      "start": 87.647,
+      "end": 89.438,
+      "text": "What's goin' on, Dad?"
+    },
+    {
+      "start": 89.438,
+      "end": 91.06,
+      "text": "Is that pig doin' that weird\nthing again, or--? [gasps]"
+    },
+    {
+      "start": 91.06,
+      "end": 93.813,
+      "text": "[chuckles] That's\nthe size of a winner."
+    },
+    {
+      "start": 93.813,
+      "end": 95.314,
+      "text": "-Wow!\n-Oh, my gosh!\n-Mr. Green!"
+    },
+    {
+      "start": 95.314,
+      "end": 96.526,
+      "text": "Pretty impressive, huh?"
+    },
+    {
+      "start": 96.526,
+      "end": 98.447,
+      "text": "-Wooowwwww!\n-Incredible!"
+    },
+    {
+      "start": 98.447,
+      "end": 99.529,
+      "text": "Where'd you get it?"
+    },
+    {
+      "start": 99.529,
+      "end": 101.32,
+      "text": "I didn't get it.\nI grew it!"
+    },
+    {
+      "start": 101.32,
+      "end": 102.912,
+      "text": "With dirt and water"
+    },
+    {
+      "start": 102.912,
+      "end": 104.704,
+      "text": "and my heart."
+    },
+    {
+      "start": 104.704,
+      "end": 105.705,
+      "text": "[kids] Awww!"
+    },
+    {
+      "start": 105.705,
+      "end": 106.876,
+      "text": "Dad's heart melon!"
+    },
+    {
+      "start": 106.876,
+      "end": 108.918,
+      "text": "I can almost\nhear it beatin'."
+    },
+    {
+      "start": 108.918,
+      "end": 110.249,
+      "text": "This year, I'm goin'"
+    },
+    {
+      "start": 110.249,
+      "end": 112.291,
+      "text": "for the giant watermelon prize\nat the county fair."
+    },
+    {
+      "start": 112.291,
+      "end": 114.083,
+      "text": "A county fair\nis a farmer's one chance"
+    },
+    {
+      "start": 114.083,
+      "end": 115.835,
+      "text": "to spotlight\nhis accomplishments."
+    },
+    {
+      "start": 115.835,
+      "end": 118.257,
+      "text": "It sure would be\na dream to win."
+    },
+    {
+      "start": 118.257,
+      "end": 119.679,
+      "text": "-All right, Dad!\n-Way to go, Papa!"
+    },
+    {
+      "start": 119.679,
+      "end": 121.22,
+      "text": "Mr. Green,\nthat's a great dream,"
+    },
+    {
+      "start": 121.22,
+      "end": 123.182,
+      "text": "and you'll be able\nto dream it forever,"
+    },
+    {
+      "start": 123.182,
+      "end": 126.185,
+      "text": "because there<i> is\n</i>no county fair in Big City!"
+    },
+    {
+      "start": 126.185,
+      "end": 128.227,
+      "text": "What?"
+    },
+    {
+      "start": 128.227,
+      "end": 132.101,
+      "text": "I said there<i> is\n</i>no county fair in Big Cit...y."
+    },
+    {
+      "start": 132.101,
+      "end": 133.693,
+      "text": "Oh, gosh,\nyou didn't know!"
+    },
+    {
+      "start": 133.693,
+      "end": 135.905,
+      "text": "I'm so sorry.\nI thought everyone knew that!"
+    },
+    {
+      "start": 135.905,
+      "end": 138.317,
+      "text": "No, everyone\ndid not know that."
+    },
+    {
+      "start": 138.317,
+      "end": 140.109,
+      "text": "All that work for nothin'."
+    },
+    {
+      "start": 140.109,
+      "end": 141.2,
+      "text": "Guess I'll just have\nto take her"
+    },
+    {
+      "start": 141.2,
+      "end": 143.322,
+      "text": "behind the shed\nand smash her."
+    },
+    {
+      "start": 143.322,
+      "end": 144.704,
+      "text": "Poor Papa."
+    },
+    {
+      "start": 144.704,
+      "end": 147.286,
+      "text": "It ain't right.\nDad works hard."
+    },
+    {
+      "start": 147.286,
+      "end": 150.039,
+      "text": "And he deserves to be recognized\nfor the fruits of his labor!"
+    },
+    {
+      "start": 150.039,
+      "end": 151.961,
+      "text": "It's literally\nthe fruit of his labor!"
+    },
+    {
+      "start": 151.961,
+      "end": 155.164,
+      "text": "How can we get everyone\nto see this melon?"
+    },
+    {
+      "start": 155.164,
+      "end": 158.087,
+      "text": "Behold!\nMy dad's watermelon!"
+    },
+    {
+      "start": 158.087,
+      "end": 160.089,
+      "text": "[grunting]"
+    },
+    {
+      "start": 160.089,
+      "end": 163.302,
+      "text": "[triumphant march playing]"
+    },
+    {
+      "start": 163.302,
+      "end": 166.475,
+      "text": "Or we could\njust call the news."
+    },
+    {
+      "start": 166.475,
+      "end": 168.768,
+      "text": "Oh, yeah.\nThat's a much better idea."
+    },
+    {
+      "start": 169.769,
+      "end": 171.23,
+      "text": "Didja check the radiator?"
+    },
+    {
+      "start": 171.23,
+      "end": 172.181,
+      "text": "Yes, Ma."
+    },
+    {
+      "start": 172.181,
+      "end": 174.313,
+      "text": "How 'bout the engine?"
+    },
+    {
+      "start": 174.313,
+      "end": 176.275,
+      "text": "Remember, that's\nthe big vroom vroom\nthat makes the car go?"
+    },
+    {
+      "start": 176.275,
+      "end": 178.317,
+      "text": "-Why are you out here again?\n-For funsies!"
+    },
+    {
+      "start": 178.317,
+      "end": 179.689,
+      "text": "[car horn honks]"
+    },
+    {
+      "start": 179.689,
+      "end": 181.07,
+      "text": "[action music playing]"
+    },
+    {
+      "start": 183.242,
+      "end": 186.365,
+      "text": "Channel 11 News\nreporting for duty!"
+    },
+    {
+      "start": 186.365,
+      "end": 189.749,
+      "text": "And that duty is reporting."
+    },
+    {
+      "start": 189.749,
+      "end": 191.661,
+      "text": "All right, everyone set up."
+    },
+    {
+      "start": 191.661,
+      "end": 193.583,
+      "text": "And don't be afraid to move or\nbreak something to get the shot!"
+    },
+    {
+      "start": 193.583,
+      "end": 196.165,
+      "text": "What the--?!\nGet the heck off my lawn!"
+    },
+    {
+      "start": 196.165,
+      "end": 198.087,
+      "text": "I don't know\nwho you think you are, but..."
+    },
+    {
+      "start": 198.087,
+      "end": 201.17,
+      "text": "Hmm. Can we get\na friendlier grandma? No?"
+    },
+    {
+      "start": 201.17,
+      "end": 202.421,
+      "text": "Let's just get her\nout of here."
+    },
+    {
+      "start": 202.421,
+      "end": 205.675,
+      "text": "Stay back now!\nDon't you manhandle me!"
+    },
+    {
+      "start": 205.675,
+      "end": 207.346,
+      "text": "-I will bite!\n-What is goin' on?!"
+    },
+    {
+      "start": 207.346,
+      "end": 210.019,
+      "text": "I'm Maria Media\nwith Channel 11 News."
+    },
+    {
+      "start": 210.019,
+      "end": 212.101,
+      "text": "We got a hot tip\nabout a big fruit."
+    },
+    {
+      "start": 212.101,
+      "end": 214.223,
+      "text": "You heard\nabout the watermelon?"
+    },
+    {
+      "start": 214.223,
+      "end": 217.186,
+      "text": "We pride ourselves\non always knowing\nthe hottest news stories!"
+    },
+    {
+      "start": 217.186,
+      "end": 218.397,
+      "text": "I just robbed a bank!"
+    },
+    {
+      "start": 218.397,
+      "end": 219.989,
+      "text": "-Ha ha ha!\n-[siren]"
+    },
+    {
+      "start": 219.989,
+      "end": 221.61,
+      "text": "That's fantastic!"
+    },
+    {
+      "start": 221.61,
+      "end": 223.653,
+      "text": "Though I don't know\nwho told you about all this."
+    },
+    {
+      "start": 223.653,
+      "end": 227.196,
+      "text": "[Cricket] I did!\nIntroducing the mega-melon!"
+    },
+    {
+      "start": 227.196,
+      "end": 229.829,
+      "text": "Grown by my dad, Bill Green!"
+    },
+    {
+      "start": 229.829,
+      "end": 231.951,
+      "text": "-Oh, son.\n-Wow!"
+    },
+    {
+      "start": 231.951,
+      "end": 233.242,
+      "text": "Pretty impressive, huh?"
+    },
+    {
+      "start": 233.242,
+      "end": 236.545,
+      "text": "I can see it now:\nBig man, bigger melon."
+    },
+    {
+      "start": 236.545,
+      "end": 237.957,
+      "text": "Hey."
+    },
+    {
+      "start": 237.957,
+      "end": 239.088,
+      "text": "Well, let's\nget this started."
+    },
+    {
+      "start": 239.088,
+      "end": 240.249,
+      "text": "Everyone set up."
+    },
+    {
+      "start": 240.249,
+      "end": 241.671,
+      "text": "This is\nyour big chance, Dad."
+    },
+    {
+      "start": 241.671,
+      "end": 243.252,
+      "text": "You've worked hard."
+    },
+    {
+      "start": 243.252,
+      "end": 244.553,
+      "text": "Now it's time to bask\nin the spotlight."
+    },
+    {
+      "start": 244.553,
+      "end": 245.634,
+      "text": "Thanks, son."
+    },
+    {
+      "start": 245.634,
+      "end": 246.886,
+      "text": "Show 'em what ya got, Dad."
+    },
+    {
+      "start": 246.886,
+      "end": 248.678,
+      "text": "We did a good thing."
+    },
+    {
+      "start": 248.678,
+      "end": 250.389,
+      "text": "I'm here\nin downtown Big City"
+    },
+    {
+      "start": 250.389,
+      "end": 253.352,
+      "text": "where I found something\ngrowing out of control."
+    },
+    {
+      "start": 253.352,
+      "end": 255.935,
+      "text": "Uh... Oh, boy."
+    },
+    {
+      "start": 255.935,
+      "end": 257.436,
+      "text": "What drove\nthis daredevil farmer"
+    },
+    {
+      "start": 257.436,
+      "end": 259.268,
+      "text": "to prove his dominance\nover nature?"
+    },
+    {
+      "start": 259.268,
+      "end": 261.691,
+      "text": "Bill Green,\nwhy did you do it?"
+    },
+    {
+      "start": 261.691,
+      "end": 264.443,
+      "text": "Is this... bein'...\nrecorded?"
+    },
+    {
+      "start": 264.443,
+      "end": 266.275,
+      "text": "It sure is."
+    },
+    {
+      "start": 266.275,
+      "end": 267.947,
+      "text": "What's he doin'\nwith his arms?"
+    },
+    {
+      "start": 267.947,
+      "end": 270.329,
+      "text": "Well, how did you\ngrow it so big?"
+    },
+    {
+      "start": 270.329,
+      "end": 272.621,
+      "text": "I... put a seed..."
+    },
+    {
+      "start": 272.621,
+      "end": 273.913,
+      "text": "in the dirt, and..."
+    },
+    {
+      "start": 273.913,
+      "end": 275.915,
+      "text": "[too close to microphone]\nwatered it."
+    },
+    {
+      "start": 275.915,
+      "end": 277.416,
+      "text": "Oh, no, he's freezin' up!"
+    },
+    {
+      "start": 277.416,
+      "end": 279.919,
+      "text": "Made sure\nit got sunshine,"
+    },
+    {
+      "start": 279.919,
+      "end": 282.251,
+      "text": "but not too much...\nsunshine."
+    },
+    {
+      "start": 282.251,
+      "end": 285.054,
+      "text": "Just kept doin' that."
+    },
+    {
+      "start": 285.054,
+      "end": 287.296,
+      "text": "That... that's about it."
+    },
+    {
+      "start": 287.296,
+      "end": 288.637,
+      "text": "Are you sure\nthere isn't a cat"
+    },
+    {
+      "start": 288.637,
+      "end": 290.509,
+      "text": "stuck in a tree somewhere\nthat we can cover?"
+    },
+    {
+      "start": 290.509,
+      "end": 292.471,
+      "text": "He's losin' 'em!\nI gotta help him!"
+    },
+    {
+      "start": 292.471,
+      "end": 294.513,
+      "text": "R-Rain is good.\nSaves water."
+    },
+    {
+      "start": 294.513,
+      "end": 296.686,
+      "text": "Whoo-hoooo!\nOh, my gosh!"
+    },
+    {
+      "start": 296.686,
+      "end": 298.437,
+      "text": "Wouldya\nlook at this watermelon!"
+    },
+    {
+      "start": 298.437,
+      "end": 300.109,
+      "text": "It's so big."
+    },
+    {
+      "start": 300.109,
+      "end": 301.811,
+      "text": "Have you ever seen\na watermelon this big?"
+    },
+    {
+      "start": 301.811,
+      "end": 303.773,
+      "text": "I bet not.\nIt's so amazing,"
+    },
+    {
+      "start": 303.773,
+      "end": 306.405,
+      "text": "I just wanna... dance!"
+    },
+    {
+      "start": 306.405,
+      "end": 308.407,
+      "text": "♪ Watermelon!\nWatermelon! ♪"
+    },
+    {
+      "start": 308.407,
+      "end": 309.989,
+      "text": "Cricket!\nWhat are you doing?!"
+    },
+    {
+      "start": 309.989,
+      "end": 311.741,
+      "text": "I'm spicin' it up\na little!"
+    },
+    {
+      "start": 311.741,
+      "end": 313.242,
+      "text": "I got your back, Dad."
+    },
+    {
+      "start": 313.242,
+      "end": 315.454,
+      "text": "And, uh,\nand fertilizer!"
+    },
+    {
+      "start": 315.454,
+      "end": 317.246,
+      "text": "That's a melon's\nbest friend."
+    },
+    {
+      "start": 317.246,
+      "end": 319.999,
+      "text": "♪ Fertilizer\nis a melon's friend! ♪"
+    },
+    {
+      "start": 319.999,
+      "end": 321.33,
+      "text": "[gasps]\nI take back what I said."
+    },
+    {
+      "start": 321.33,
+      "end": 322.591,
+      "text": "Keep rolling."
+    },
+    {
+      "start": 324.884,
+      "end": 327.967,
+      "text": "To keep it\nfrom growin' lumps,\nya gotta turn it."
+    },
+    {
+      "start": 327.967,
+      "end": 329.598,
+      "text": "I keep a schedule,\nya see?"
+    },
+    {
+      "start": 329.598,
+      "end": 330.8,
+      "text": "Tuesdays and Fridays..."
+    },
+    {
+      "start": 330.8,
+      "end": 332.391,
+      "text": "Huh?"
+    },
+    {
+      "start": 332.391,
+      "end": 334.553,
+      "text": "Eeeee!"
+    },
+    {
+      "start": 335.975,
+      "end": 337.476,
+      "text": "I can't wait\nto see Dad's interview!"
+    },
+    {
+      "start": 337.476,
+      "end": 339.558,
+      "text": "I wonder if anything\nI did made the cut?"
+    },
+    {
+      "start": 339.558,
+      "end": 342.021,
+      "text": "Maybe they'll use one\nof your watermelon jokes."
+    },
+    {
+      "start": 342.021,
+      "end": 343.152,
+      "text": "They were funny."
+    },
+    {
+      "start": 343.152,
+      "end": 344.483,
+      "text": "[gasps]\nWell, bless your heart!"
+    },
+    {
+      "start": 344.483,
+      "end": 346.485,
+      "text": "Mr. Green, you're\ngoing to be famous!"
+    },
+    {
+      "start": 346.485,
+      "end": 349.318,
+      "text": "Heh heh!,\nOh, I--<i> I</i> won't be famous."
+    },
+    {
+      "start": 349.318,
+      "end": 351.03,
+      "text": "The watermelon will!"
+    },
+    {
+      "start": 351.03,
+      "end": 354.363,
+      "text": "[gasps] I've been pinned\nunder this thing\nfor 20 minutes!"
+    },
+    {
+      "start": 354.363,
+      "end": 358.367,
+      "text": "Wow. Your old man's\nproudest accomplishment, on TV."
+    },
+    {
+      "start": 358.367,
+      "end": 360.709,
+      "text": "I gotta admit,\nI'm a little nervous."
+    },
+    {
+      "start": 360.709,
+      "end": 362.211,
+      "text": "It'll be great!"
+    },
+    {
+      "start": 362.211,
+      "end": 363.462,
+      "text": "With a little touch\nof Cricket spice,"
+    },
+    {
+      "start": 363.462,
+      "end": 365.174,
+      "text": "you got nothin'\nto worry about."
+    },
+    {
+      "start": 365.174,
+      "end": 366.545,
+      "text": "<i> -[news theme playing]\n</i> -It's startin'!"
+    },
+    {
+      "start": 366.545,
+      "end": 368.177,
+      "text": "[announcer]\n<i> Live from downtown Big City,</i>"
+    },
+    {
+      "start": 368.177,
+      "end": 370.429,
+      "text": "<i> it's Channel 11 News at 6!</i>"
+    },
+    {
+      "start": 370.429,
+      "end": 372.381,
+      "text": "<i> Good evening.\nI'm Maria Media.</i>"
+    },
+    {
+      "start": 372.381,
+      "end": 374.303,
+      "text": "<i> Our first story\ntakes us downtown</i>"
+    },
+    {
+      "start": 374.303,
+      "end": 377.016,
+      "text": "<i> where I found something\ngrowing out of control.</i>"
+    },
+    {
+      "start": 377.016,
+      "end": 378.187,
+      "text": "Here we go!"
+    },
+    {
+      "start": 379.438,
+      "end": 382.601,
+      "text": "<i> And what I found was...\nthis little boy!</i>"
+    },
+    {
+      "start": 382.601,
+      "end": 384.653,
+      "text": "-[gasp]\n-Wha... ?\n-Huh?"
+    },
+    {
+      "start": 384.653,
+      "end": 385.654,
+      "text": "[Maria]\n<i> When we showed up to film</i>"
+    },
+    {
+      "start": 385.654,
+      "end": 387.106,
+      "text": "<i> some other boring thing,</i>"
+    },
+    {
+      "start": 387.106,
+      "end": 388.988,
+      "text": "<i> local funny-boy\nCricket Green</i>"
+    },
+    {
+      "start": 388.988,
+      "end": 391.45,
+      "text": "<i> showed us the true\nmeaning of wacky!</i>"
+    },
+    {
+      "start": 391.45,
+      "end": 393.072,
+      "text": "<i> Aaah! My finger's broken!</i>"
+    },
+    {
+      "start": 393.072,
+      "end": 394.453,
+      "text": "<i> Just kiddin'.\nI tricked ya, huh?</i>"
+    },
+    {
+      "start": 394.453,
+      "end": 395.744,
+      "text": "[Maria]\n<i> This little boy showed us</i>"
+    },
+    {
+      "start": 395.744,
+      "end": 398.037,
+      "text": "<i> how to unleash\nour inner Cricket.</i>"
+    },
+    {
+      "start": 398.037,
+      "end": 399.869,
+      "text": "<i>I'm a talkin' dog!</i>"
+    },
+    {
+      "start": 399.869,
+      "end": 401.62,
+      "text": "<i> [fart noises]</i>"
+    },
+    {
+      "start": 401.62,
+      "end": 403.622,
+      "text": "<i> It's the back of my knees!</i>"
+    },
+    {
+      "start": 403.622,
+      "end": 405.464,
+      "text": "Ohhh, I made it too spicy."
+    },
+    {
+      "start": 405.464,
+      "end": 407.296,
+      "text": "<i> Is there anything\nyou'd like to say\nto Big City?</i>"
+    },
+    {
+      "start": 407.296,
+      "end": 409.378,
+      "text": "<i>I'm Cricket Green,\nand I'm number one!</i>"
+    },
+    {
+      "start": 409.378,
+      "end": 410.8,
+      "text": "No! They cut me off!"
+    },
+    {
+      "start": 410.8,
+      "end": 412.261,
+      "text": "I was gonna say,\n\"I'm number one"
+    },
+    {
+      "start": 412.261,
+      "end": 414.593,
+      "text": "at appreciating\nthis watermelon!\""
+    },
+    {
+      "start": 414.593,
+      "end": 416.305,
+      "text": "<i> On to our next story...</i>"
+    },
+    {
+      "start": 416.305,
+      "end": 418.387,
+      "text": "Did anyone even see\nthe watermelon?"
+    },
+    {
+      "start": 418.387,
+      "end": 420.98,
+      "text": "I did! It was\nin my way the whole time!"
+    },
+    {
+      "start": 420.98,
+      "end": 422.982,
+      "text": "You kinda took over,\nCricket."
+    },
+    {
+      "start": 422.982,
+      "end": 424.353,
+      "text": "I... I don't know\nwhat happened!"
+    },
+    {
+      "start": 424.353,
+      "end": 425.694,
+      "text": "It was all a blur!"
+    },
+    {
+      "start": 425.694,
+      "end": 428.527,
+      "text": "I saw the camera lens\non me, and, well..."
+    },
+    {
+      "start": 428.527,
+      "end": 430.029,
+      "text": "-Ha ha ha ha!\n-[claps] Cricket!"
+    },
+    {
+      "start": 430.029,
+      "end": 431.82,
+      "text": "Ah! Whoa. Okay, I'm sorry,"
+    },
+    {
+      "start": 431.82,
+      "end": 433.282,
+      "text": "but, I mean,\nya gotta admit,"
+    },
+    {
+      "start": 433.282,
+      "end": 434.743,
+      "text": "I gave them\nsome really good material,"
+    },
+    {
+      "start": 434.743,
+      "end": 436.035,
+      "text": "and they used it!"
+    },
+    {
+      "start": 436.035,
+      "end": 438.077,
+      "text": "You can't blame me for that."
+    },
+    {
+      "start": 438.077,
+      "end": 439.708,
+      "text": "[Bill]\nAh, you're right, son."
+    },
+    {
+      "start": 439.708,
+      "end": 442.451,
+      "text": "You make\nfor pretty good television."
+    },
+    {
+      "start": 442.451,
+      "end": 445.454,
+      "text": "Hm! Dang it, Cricket,\nit's not always about you!"
+    },
+    {
+      "start": 445.454,
+      "end": 447.716,
+      "text": "Remy, Tilly!\nHelp me with this!"
+    },
+    {
+      "start": 447.716,
+      "end": 448.958,
+      "text": "Cricket,\nwhat are you doin'?"
+    },
+    {
+      "start": 448.958,
+      "end": 449.959,
+      "text": "Don't touch that remote!"
+    },
+    {
+      "start": 449.959,
+      "end": 451.3,
+      "text": "I'm gonna make things right!"
+    },
+    {
+      "start": 451.3,
+      "end": 452.341,
+      "text": "Cricket, you can't just--"
+    },
+    {
+      "start": 452.341,
+      "end": 453.632,
+      "text": "We're not going anywhere!"
+    },
+    {
+      "start": 453.632,
+      "end": 455.304,
+      "text": "I wanna see\nthe next story."
+    },
+    {
+      "start": 455.304,
+      "end": 459.348,
+      "text": "[Maria]<i> Next up,\ncan paper kill?</i>"
+    },
+    {
+      "start": 459.348,
+      "end": 462.021,
+      "text": "If it can, I'll be ready."
+    },
+    {
+      "start": 463.142,
+      "end": 464.853,
+      "text": "[grunting and panting]"
+    },
+    {
+      "start": 464.853,
+      "end": 466.735,
+      "text": "It wasn't easy,\nbut we got her here."
+    },
+    {
+      "start": 466.735,
+      "end": 468.437,
+      "text": "I don't know\nif this is gonna work,"
+    },
+    {
+      "start": 468.437,
+      "end": 470.279,
+      "text": "but dang it,\nit's the only plan I've got!"
+    },
+    {
+      "start": 470.279,
+      "end": 473.322,
+      "text": "<i>And now you know\nthe shocking truth about paper.</i>"
+    },
+    {
+      "start": 473.322,
+      "end": 476.115,
+      "text": "<i> I know I'll think\ntwice about makin'\na paper airplane.</i>"
+    },
+    {
+      "start": 476.115,
+      "end": 477.486,
+      "text": "<i>Maria, this isn't funny.</i>"
+    },
+    {
+      "start": 477.486,
+      "end": 479.538,
+      "text": "Well, he's got that right.\n[laughing]"
+    },
+    {
+      "start": 479.538,
+      "end": 481.33,
+      "text": "-Look out!\n-Huh? Aah!"
+    },
+    {
+      "start": 485.374,
+      "end": 487.296,
+      "text": "Honey, there's\na gosh dang watermelon on TV!"
+    },
+    {
+      "start": 487.296,
+      "end": 489.378,
+      "text": "[woman] Zip it, Ed!"
+    },
+    {
+      "start": 489.378,
+      "end": 492.591,
+      "text": "Well, melons\nare coming to take\nwhat's rightfully theirs."
+    },
+    {
+      "start": 492.591,
+      "end": 494.463,
+      "text": "Make way for mega-melon!"
+    },
+    {
+      "start": 494.463,
+      "end": 497.466,
+      "text": "Unh! Attention,\ncitizens of Big City!"
+    },
+    {
+      "start": 497.466,
+      "end": 500.099,
+      "text": "Do not attempt\nto adjust your televisions!"
+    },
+    {
+      "start": 500.099,
+      "end": 501.81,
+      "text": "-[gasps]\n-Cut to commercial!"
+    },
+    {
+      "start": 501.81,
+      "end": 503.892,
+      "text": "-[snap]\n-I wouldn't do that\nif I were you."
+    },
+    {
+      "start": 503.892,
+      "end": 505.684,
+      "text": "We're\nyour worst nightmare!"
+    },
+    {
+      "start": 505.684,
+      "end": 507.816,
+      "text": "Aah ya ya ya ya!"
+    },
+    {
+      "start": 507.816,
+      "end": 509.018,
+      "text": "Too much."
+    },
+    {
+      "start": 509.018,
+      "end": 510.689,
+      "text": "Y'all better listen up,"
+    },
+    {
+      "start": 510.689,
+      "end": 512.611,
+      "text": "'cause I got somethin'\nreal important to say!"
+    },
+    {
+      "start": 512.611,
+      "end": 514.944,
+      "text": "Oh, my gosh! That's\nthat weird funny kid\nfrom earlier!"
+    },
+    {
+      "start": 514.944,
+      "end": 516.575,
+      "text": "Yes, yes, that was me."
+    },
+    {
+      "start": 516.575,
+      "end": 517.906,
+      "text": "Oh! Can you do\nyour little dance?"
+    },
+    {
+      "start": 517.906,
+      "end": 519.448,
+      "text": "It was so funny!"
+    },
+    {
+      "start": 519.448,
+      "end": 520.829,
+      "text": "-Yeah!\n-Keep it up, kid!"
+    },
+    {
+      "start": 520.829,
+      "end": 522.411,
+      "text": "No, no, no!\nYou don't understand!"
+    },
+    {
+      "start": 522.411,
+      "end": 524.033,
+      "text": "I'm not here for me!"
+    },
+    {
+      "start": 524.033,
+      "end": 525.834,
+      "text": "Dance,\nlittle doomsday boy!"
+    },
+    {
+      "start": 525.834,
+      "end": 527.626,
+      "text": "Dance! Dance! Dance!"
+    },
+    {
+      "start": 527.626,
+      "end": 530.459,
+      "text": "The camera loves ya, kid!\nDo it again!"
+    },
+    {
+      "start": 530.459,
+      "end": 532.962,
+      "text": "Aah! Stay back!\nThis isn't about me!"
+    },
+    {
+      "start": 534.593,
+      "end": 537.386,
+      "text": "Aah! No!\nMy body's betrayin' me!"
+    },
+    {
+      "start": 537.386,
+      "end": 539.808,
+      "text": "This boy was made\nfor the spotlight!"
+    },
+    {
+      "start": 539.808,
+      "end": 541.39,
+      "text": "He's givin' in!"
+    },
+    {
+      "start": 541.39,
+      "end": 543.602,
+      "text": "I... came here to do..."
+    },
+    {
+      "start": 543.602,
+      "end": 545.514,
+      "text": "somethin'... but..."
+    },
+    {
+      "start": 545.514,
+      "end": 547.646,
+      "text": "I can't remember."
+    },
+    {
+      "start": 547.646,
+      "end": 549.728,
+      "text": "All I see is me..."
+    },
+    {
+      "start": 549.728,
+      "end": 552.861,
+      "text": "and they love me!"
+    },
+    {
+      "start": 552.861,
+      "end": 554.613,
+      "text": "[man]\nYou're so talented!"
+    },
+    {
+      "start": 554.613,
+      "end": 556.195,
+      "text": "[woman]\nYou're a star!"
+    },
+    {
+      "start": 556.195,
+      "end": 557.196,
+      "text": "[man] Dance for us!"
+    },
+    {
+      "start": 557.196,
+      "end": 559.198,
+      "text": "We love you, Cricket!"
+    },
+    {
+      "start": 559.198,
+      "end": 560.449,
+      "text": "-[moaning]\n-Huh?"
+    },
+    {
+      "start": 560.449,
+      "end": 563.242,
+      "text": "-[moaning]\n-Huh? Who is that?"
+    },
+    {
+      "start": 565.664,
+      "end": 568.037,
+      "text": "Son? [coughs]"
+    },
+    {
+      "start": 568.037,
+      "end": 569.748,
+      "text": "Dad! What's wrong?"
+    },
+    {
+      "start": 569.748,
+      "end": 572.251,
+      "text": "I-- I need light."
+    },
+    {
+      "start": 572.251,
+      "end": 574.633,
+      "text": "Light? But that's my light."
+    },
+    {
+      "start": 574.633,
+      "end": 576.795,
+      "text": "-Come back, Cricket!\n-You're the star!"
+    },
+    {
+      "start": 576.795,
+      "end": 580.219,
+      "text": "Ooh, ya sure\nya don't need, like,\nwater or anything else?"
+    },
+    {
+      "start": 580.219,
+      "end": 582.641,
+      "text": "No. Light."
+    },
+    {
+      "start": 583.642,
+      "end": 584.803,
+      "text": "Hmm!"
+    },
+    {
+      "start": 584.803,
+      "end": 587.186,
+      "text": "Yes!"
+    },
+    {
+      "start": 587.186,
+      "end": 589.898,
+      "text": "Take the spotlight, Dad!\nYou deserve it!"
+    },
+    {
+      "start": 589.898,
+      "end": 592.271,
+      "text": "I'm growing."
+    },
+    {
+      "start": 592.271,
+      "end": 595.774,
+      "text": "I feel... aliive!"
+    },
+    {
+      "start": 595.774,
+      "end": 598.067,
+      "text": "Grow, Dad! Grow!"
+    },
+    {
+      "start": 598.067,
+      "end": 599.488,
+      "text": "[crew applauding]"
+    },
+    {
+      "start": 599.488,
+      "end": 600.869,
+      "text": "[man] That's a funny kid\nright there!"
+    },
+    {
+      "start": 600.869,
+      "end": 602.611,
+      "text": "Kid, you're\nratings gold!"
+    },
+    {
+      "start": 602.611,
+      "end": 606.665,
+      "text": "No! Listen up! I'm here\non a selfless mission!"
+    },
+    {
+      "start": 606.665,
+      "end": 608.537,
+      "text": "I'm such\na dang charismatic fool,"
+    },
+    {
+      "start": 608.537,
+      "end": 609.999,
+      "text": "I had to go and steal\nthe spotlight"
+    },
+    {
+      "start": 609.999,
+      "end": 612.711,
+      "text": "when it should\nhave been on my dad,\nBill Green,"
+    },
+    {
+      "start": 612.711,
+      "end": 614.833,
+      "text": "<i> and his amazing watermelon!</i>"
+    },
+    {
+      "start": 614.833,
+      "end": 616.085,
+      "text": "Son."
+    },
+    {
+      "start": 616.085,
+      "end": 618.677,
+      "text": "He worked so hard\nand asked for no kudos."
+    },
+    {
+      "start": 618.677,
+      "end": 620.509,
+      "text": "<i> But the man deserves\nhis kudos.</i>"
+    },
+    {
+      "start": 620.509,
+      "end": 622.181,
+      "text": "<i> So admire this melon.</i>"
+    },
+    {
+      "start": 622.181,
+      "end": 625.264,
+      "text": "<i> I want all of Big City\nto bask in its glory!</i>"
+    },
+    {
+      "start": 625.264,
+      "end": 626.845,
+      "text": "<i> Bask!</i>"
+    },
+    {
+      "start": 626.845,
+      "end": 629.188,
+      "text": "Wow! That Bill Green sure\nknows how to grow a watermelon!"
+    },
+    {
+      "start": 629.188,
+      "end": 630.639,
+      "text": "That's a prize watermelon\nright there."
+    },
+    {
+      "start": 630.639,
+      "end": 632.271,
+      "text": "[woman]\nZip it, Ed!"
+    },
+    {
+      "start": 632.271,
+      "end": 635.644,
+      "text": "<i> My dad grew it with dirt,\nwater, and love!</i>"
+    },
+    {
+      "start": 635.644,
+      "end": 636.815,
+      "text": "I did!"
+    },
+    {
+      "start": 636.815,
+      "end": 638.737,
+      "text": "-Awwww!\n-He did it!"
+    },
+    {
+      "start": 638.737,
+      "end": 640.569,
+      "text": "<i> Now if everyone\nwould do me the favor</i>"
+    },
+    {
+      "start": 640.569,
+      "end": 642.741,
+      "text": "<i> of placing their lips\non the TV screens.</i>"
+    },
+    {
+      "start": 642.741,
+      "end": 645.864,
+      "text": "Let's all give\nthe melon a biiiig kiss!"
+    },
+    {
+      "start": 645.864,
+      "end": 647.246,
+      "text": "Oh!"
+    },
+    {
+      "start": 647.246,
+      "end": 648.287,
+      "text": "Aah!"
+    },
+    {
+      "start": 657.426,
+      "end": 659.718,
+      "text": "I can't believe it."
+    },
+    {
+      "start": 659.718,
+      "end": 662.511,
+      "text": "My watermelon was on TV!"
+    }
+  ],
+  "ending_song": []
+}

@@ -1,0 +1,1366 @@
+{
+  "tag": "E15(A)",
+  "mp4": "/run/media/vkrgnwn/New Volume/Film/TV Series/Non-Subtitle/Big City Greens/E15(A) - Cricket's Shoes.mp4",
+  "duration": 661.5,
+  "type": 1,
+  "opening_theme": [
+    {
+      "start": 1.2,
+      "end": 4.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "<i>♪ One, two, three, four! ♪</i>"
+    },
+    {
+      "start": 15.15,
+      "end": 19.0,
+      "text": "<i>♪ La la la la,\nla la la la ♪</i>"
+    },
+    {
+      "start": 22.3,
+      "end": 25.3,
+      "text": "<i>♪ La la la la ♪</i>"
+    },
+    {
+      "start": 25.35,
+      "end": 28.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    }
+  ],
+  "body_cues": [
+    {
+      "start": 31.0,
+      "end": 32.567,
+      "text": "Hmm, ahh!"
+    },
+    {
+      "start": 32.602,
+      "end": 33.701,
+      "text": "You got a fever all right."
+    },
+    {
+      "start": 33.737,
+      "end": 34.936,
+      "text": "That's what happens"
+    },
+    {
+      "start": 34.971,
+      "end": 36.671,
+      "text": "when you share your\npopsicle with the dog."
+    },
+    {
+      "start": 36.706,
+      "end": 38.606,
+      "text": "How dare you, Dad."
+    },
+    {
+      "start": 38.641,
+      "end": 40.842,
+      "text": "Phoenix is our steadfast\nprotector."
+    },
+    {
+      "start": 40.877,
+      "end": 42.643,
+      "text": "She deserves a treat\nnow and then."
+    },
+    {
+      "start": 42.679,
+      "end": 44.045,
+      "text": "Hmmm."
+    },
+    {
+      "start": 45.815,
+      "end": 49.584,
+      "text": "-Family, you heeded my call.\n-We're here, brother."
+    },
+    {
+      "start": 49.619,
+      "end": 50.785,
+      "text": "Quick, tell us\nwhat you want"
+    },
+    {
+      "start": 50.82,
+      "end": 51.886,
+      "text": "before you give us\nthe plague."
+    },
+    {
+      "start": 51.921,
+      "end": 54.722,
+      "text": "Family, as you know,"
+    },
+    {
+      "start": 54.758,
+      "end": 57.592,
+      "text": "today I am unable to perform\nmy normal duties"
+    },
+    {
+      "start": 57.627,
+      "end": 59.594,
+      "text": "due to this accursed sickness."
+    },
+    {
+      "start": 59.629,
+      "end": 61.596,
+      "text": "You must go in my stead."
+    },
+    {
+      "start": 61.631,
+      "end": 63.965,
+      "text": "-Well of course, son.\n-We'd do anything to help."
+    },
+    {
+      "start": 64.0,
+      "end": 67.668,
+      "text": "Tilly, I need you to work\nmy shift at the café."
+    },
+    {
+      "start": 67.704,
+      "end": 69.637,
+      "text": "I'll be the best Cricket\nI can be."
+    },
+    {
+      "start": 69.672,
+      "end": 71.639,
+      "text": "Good luck, sweet sister."
+    },
+    {
+      "start": 71.674,
+      "end": 73.674,
+      "text": "Now, Gramma,\nI beckon you."
+    },
+    {
+      "start": 73.71,
+      "end": 75.71,
+      "text": "You must hang out\nwith Remy."
+    },
+    {
+      "start": 75.745,
+      "end": 77.745,
+      "text": "Remy?!\nWho's that?"
+    },
+    {
+      "start": 77.781,
+      "end": 78.946,
+      "text": "He's my best friend."
+    },
+    {
+      "start": 78.982,
+      "end": 80.748,
+      "text": "You know, glasses,\nwears a sweater vest."
+    },
+    {
+      "start": 80.784,
+      "end": 81.949,
+      "text": "He's standing\nright behind you."
+    },
+    {
+      "start": 81.985,
+      "end": 83.951,
+      "text": "Hi, Mrs. Green!"
+    },
+    {
+      "start": 83.987,
+      "end": 86.587,
+      "text": "Aww him?!\nThat boy's no fun!"
+    },
+    {
+      "start": 86.623,
+      "end": 88.623,
+      "text": "He's softer\nthan creamed corn."
+    },
+    {
+      "start": 88.658,
+      "end": 90.691,
+      "text": "Hey!\nI love creamed corn!"
+    },
+    {
+      "start": 90.727,
+      "end": 91.959,
+      "text": "Today's going to be\nso much fun!"
+    },
+    {
+      "start": 91.995,
+      "end": 94.829,
+      "text": "We're going to spend\nthe whole day together."
+    },
+    {
+      "start": 94.864,
+      "end": 95.93,
+      "text": "Oh, joy."
+    },
+    {
+      "start": 95.965,
+      "end": 97.632,
+      "text": "Dad, come closer."
+    },
+    {
+      "start": 97.667,
+      "end": 98.866,
+      "text": "What is it, my boy?"
+    },
+    {
+      "start": 98.902,
+      "end": 101.602,
+      "text": "I saved the most\nimportant task for you."
+    },
+    {
+      "start": 101.638,
+      "end": 104.605,
+      "text": "I promised a bunch of kids"
+    },
+    {
+      "start": 104.641,
+      "end": 105.706,
+      "text": "I would go\nto the dog park..."
+    },
+    {
+      "start": 105.742,
+      "end": 107.608,
+      "text": "Yes, yes."
+    },
+    {
+      "start": 107.644,
+      "end": 110.011,
+      "text": "And run around with my pants\nfull of hotdogs and baloney."
+    },
+    {
+      "start": 110.046,
+      "end": 111.879,
+      "text": "-Bleh!\n-What?!"
+    },
+    {
+      "start": 111.915,
+      "end": 113.781,
+      "text": "But then the dogs\nwould try to bite you."
+    },
+    {
+      "start": 113.817,
+      "end": 114.982,
+      "text": "Exactly. Bleh!"
+    },
+    {
+      "start": 115.018,
+      "end": 117.752,
+      "text": "Why on earth would\nyou promise to do that?"
+    },
+    {
+      "start": 117.787,
+      "end": 120.588,
+      "text": "Because...\nI don't know."
+    },
+    {
+      "start": 120.623,
+      "end": 122.857,
+      "text": "--This is ridiculous!"
+    },
+    {
+      "start": 122.892,
+      "end": 124.625,
+      "text": "I'm not doing it, Cricket."
+    },
+    {
+      "start": 124.661,
+      "end": 125.927,
+      "text": "But Dad you have to go."
+    },
+    {
+      "start": 125.962,
+      "end": 127.595,
+      "text": "I promised!"
+    },
+    {
+      "start": 127.63,
+      "end": 128.93,
+      "text": "Fine."
+    },
+    {
+      "start": 128.965,
+      "end": 131.632,
+      "text": "I'll go to the dog park,\nbut only to tell those kids"
+    },
+    {
+      "start": 131.668,
+      "end": 133.768,
+      "text": "not to encourage\nsuch weird behavior."
+    },
+    {
+      "start": 135.572,
+      "end": 139.607,
+      "text": "I am definitely not shoving\nhotdogs in my pants, hm?"
+    },
+    {
+      "start": 139.642,
+      "end": 141.609,
+      "text": "Hmmm."
+    },
+    {
+      "start": 141.644,
+      "end": 142.877,
+      "text": "Atta girl!"
+    },
+    {
+      "start": 144.614,
+      "end": 145.78,
+      "text": "Hello, gorgeous."
+    },
+    {
+      "start": 145.815,
+      "end": 147.682,
+      "text": "Keep rockin' that smile."
+    },
+    {
+      "start": 147.717,
+      "end": 148.783,
+      "text": "Good morning, Gloria."
+    },
+    {
+      "start": 148.818,
+      "end": 149.984,
+      "text": "Tilly?\nWhere's Cricket?"
+    },
+    {
+      "start": 150.019,
+      "end": 151.552,
+      "text": "I am Cricket!"
+    },
+    {
+      "start": 151.588,
+      "end": 153.654,
+      "text": "And there's no way\nto prove otherwise."
+    },
+    {
+      "start": 153.69,
+      "end": 155.556,
+      "text": "Well that sounds\nlike a minefield."
+    },
+    {
+      "start": 155.592,
+      "end": 158.025,
+      "text": "Anyway, Ms. Cho, the owner,\nis giving employee evaluations."
+    },
+    {
+      "start": 158.061,
+      "end": 160.595,
+      "text": "And she is really\nheard to please."
+    },
+    {
+      "start": 163.7,
+      "end": 165.833,
+      "text": "Despite that, she's made me\nemployee of the month"
+    },
+    {
+      "start": 165.869,
+      "end": 166.934,
+      "text": "for two months straight."
+    },
+    {
+      "start": 166.97,
+      "end": 169.003,
+      "text": "And now I'm gunning\nfor three."
+    },
+    {
+      "start": 169.038,
+      "end": 171.639,
+      "text": "Nothing like a little\ncorporate validation"
+    },
+    {
+      "start": 171.674,
+      "end": 173.841,
+      "text": "to keep you going.\nHa-ha!"
+    },
+    {
+      "start": 173.877,
+      "end": 175.843,
+      "text": "So far, it looks like\nI got this in the bag."
+    },
+    {
+      "start": 175.879,
+      "end": 177.678,
+      "text": "So don't mess this\nup for me."
+    },
+    {
+      "start": 177.714,
+      "end": 178.846,
+      "text": "Don't worry, Gloria."
+    },
+    {
+      "start": 178.882,
+      "end": 181.649,
+      "text": "I'll be a better Cricket\nthan even Cricket can be!"
+    },
+    {
+      "start": 181.684,
+      "end": 183.584,
+      "text": "Well, here we are..."
+    },
+    {
+      "start": 183.62,
+      "end": 185.82,
+      "text": "Trampoline Zone!"
+    },
+    {
+      "start": 185.855,
+      "end": 188.556,
+      "text": "Wheeeee!"
+    },
+    {
+      "start": 188.591,
+      "end": 189.724,
+      "text": "I've always wanted\nto come here."
+    },
+    {
+      "start": 189.759,
+      "end": 190.892,
+      "text": "Well, why didn't you?"
+    },
+    {
+      "start": 190.927,
+      "end": 192.693,
+      "text": "I guess I was\na little intimidated,"
+    },
+    {
+      "start": 192.729,
+      "end": 194.795,
+      "text": "but Cricket said\nhe'd help me through it."
+    },
+    {
+      "start": 194.831,
+      "end": 196.831,
+      "text": "Eh, spoonfeeding you\nisn't exactly"
+    },
+    {
+      "start": 196.866,
+      "end": 199.567,
+      "text": "my idea of a good time."
+    },
+    {
+      "start": 199.602,
+      "end": 200.902,
+      "text": "Go one, creamed corn,\nyou'll be fine."
+    },
+    {
+      "start": 200.937,
+      "end": 202.637,
+      "text": "-Ha-ha-ha-ha!\n-Ow!"
+    },
+    {
+      "start": 202.672,
+      "end": 204.805,
+      "text": "Ummm..."
+    },
+    {
+      "start": 204.841,
+      "end": 206.874,
+      "text": "I could really use\na jumping buddy."
+    },
+    {
+      "start": 206.91,
+      "end": 208.609,
+      "text": "-Would you want to--\n-Nah."
+    },
+    {
+      "start": 208.645,
+      "end": 210.745,
+      "text": "You know,\nin a situation like this,"
+    },
+    {
+      "start": 210.78,
+      "end": 214.649,
+      "text": "Cricket usually helps push me\nout of my comfort zone."
+    },
+    {
+      "start": 214.684,
+      "end": 216.651,
+      "text": "Oh, you need\na little push?"
+    },
+    {
+      "start": 216.686,
+      "end": 218.586,
+      "text": "-Yeah!\n-Here ya go!"
+    },
+    {
+      "start": 218.621,
+      "end": 219.72,
+      "text": "Ahhhh!"
+    },
+    {
+      "start": 219.756,
+      "end": 221.689,
+      "text": "Oh-- Oh no!"
+    },
+    {
+      "start": 221.724,
+      "end": 223.824,
+      "text": "Have fun now.\nOr whatever."
+    },
+    {
+      "start": 223.86,
+      "end": 226.627,
+      "text": "Go fetal, Remy.\nProtect your core."
+    },
+    {
+      "start": 227.73,
+      "end": 229.03,
+      "text": "I don't see him anywhere."
+    },
+    {
+      "start": 229.065,
+      "end": 232.667,
+      "text": "I knew he'd chicken out.\nWhat a wimp."
+    },
+    {
+      "start": 232.702,
+      "end": 233.801,
+      "text": "Uh, excuse me kids."
+    },
+    {
+      "start": 233.836,
+      "end": 234.936,
+      "text": "Oh hey,\nit's Cricket's dad!"
+    },
+    {
+      "start": 234.971,
+      "end": 236.837,
+      "text": "Mr. Green,\nhave you seen Cricket?"
+    },
+    {
+      "start": 236.873,
+      "end": 238.839,
+      "text": "He's home sick.\nAnd that run he promised"
+    },
+    {
+      "start": 238.875,
+      "end": 242.643,
+      "text": "isn't happening today,\ntomorrow, or ever."
+    },
+    {
+      "start": 242.679,
+      "end": 243.778,
+      "text": "What a letdown."
+    },
+    {
+      "start": 243.813,
+      "end": 245.746,
+      "text": "I was gonna film it on\nmy phone and everything!"
+    },
+    {
+      "start": 245.782,
+      "end": 248.583,
+      "text": "Kawaii neko no denwa! Meow!"
+    },
+    {
+      "start": 248.618,
+      "end": 250.751,
+      "text": "What? I'm sorry kids\nbut I'm just not"
+    },
+    {
+      "start": 250.787,
+      "end": 251.953,
+      "text": "a supporter of shenanigans."
+    },
+    {
+      "start": 251.988,
+      "end": 253.921,
+      "text": "Which one of you\nput Cricket up to this anyway?"
+    },
+    {
+      "start": 253.957,
+      "end": 256.757,
+      "text": "None of us.\nHe wanted to do it."
+    },
+    {
+      "start": 256.793,
+      "end": 259.527,
+      "text": "He did?\nWhy would he wanna do that?"
+    },
+    {
+      "start": 259.562,
+      "end": 261.796,
+      "text": "Ha-ha-ha-ha-ha!\nThat's what it is."
+    },
+    {
+      "start": 261.831,
+      "end": 263.664,
+      "text": "That's not even an answer."
+    },
+    {
+      "start": 263.7,
+      "end": 265.766,
+      "text": "Look, the run isn't happening."
+    },
+    {
+      "start": 265.802,
+      "end": 266.767,
+      "text": "Yes it is!"
+    },
+    {
+      "start": 266.803,
+      "end": 269.57,
+      "text": "I am Cricket Green!"
+    },
+    {
+      "start": 269.606,
+      "end": 272.873,
+      "text": "And sick or not,\nI'm gonna do that run!"
+    },
+    {
+      "start": 272.909,
+      "end": 275.009,
+      "text": "--There it is."
+    },
+    {
+      "start": 275.044,
+      "end": 276.844,
+      "text": "Hello, Ms. Cho."
+    },
+    {
+      "start": 276.879,
+      "end": 278.679,
+      "text": "I brought you\nyour favorite tea,"
+    },
+    {
+      "start": 278.715,
+      "end": 280.881,
+      "text": "which I hope you'll keep in\nmind when making your decision."
+    },
+    {
+      "start": 280.917,
+      "end": 283.684,
+      "text": "Anyway, which headshot\ndo you think I should use"
+    },
+    {
+      "start": 283.72,
+      "end": 285.62,
+      "text": "for my employee-of-the-month\nphoto?"
+    },
+    {
+      "start": 285.655,
+      "end": 287.688,
+      "text": "Flirty?\nOr patriotic?"
+    },
+    {
+      "start": 289.659,
+      "end": 291.692,
+      "text": "Mike? Your order's ready!"
+    },
+    {
+      "start": 291.728,
+      "end": 295.563,
+      "text": "I've got your 3D latte foam\ncaricature right here."
+    },
+    {
+      "start": 295.598,
+      "end": 298.566,
+      "text": "Wow!\nIt looks just like me!"
+    },
+    {
+      "start": 298.601,
+      "end": 301.535,
+      "text": "Have a nice day!\nOh hey, Gloria!"
+    },
+    {
+      "start": 301.571,
+      "end": 302.87,
+      "text": "I finished all the chores\non your list."
+    },
+    {
+      "start": 302.939,
+      "end": 306.941,
+      "text": "What should I do now?"
+    },
+    {
+      "start": 306.976,
+      "end": 308.676,
+      "text": "I dunno, just do everything\nto these headshots."
+    },
+    {
+      "start": 308.711,
+      "end": 310.711,
+      "text": "Is this one too flirty?"
+    },
+    {
+      "start": 310.747,
+      "end": 311.712,
+      "text": "Is that even possible?"
+    },
+    {
+      "start": 314.717,
+      "end": 316.684,
+      "text": "Hi!"
+    },
+    {
+      "start": 322.959,
+      "end": 326.56,
+      "text": "Uh... I hope this\ndoesn't cause problems."
+    },
+    {
+      "start": 326.596,
+      "end": 328.696,
+      "text": "Ughhhhhh..."
+    },
+    {
+      "start": 328.731,
+      "end": 330.531,
+      "text": "I can't believe it."
+    },
+    {
+      "start": 330.566,
+      "end": 331.866,
+      "text": "I've won that award\nevery month"
+    },
+    {
+      "start": 331.901,
+      "end": 333.901,
+      "text": "since the real Cricket\nstarted working here."
+    },
+    {
+      "start": 333.936,
+      "end": 336.003,
+      "text": "I was a winner for once."
+    },
+    {
+      "start": 336.039,
+      "end": 338.572,
+      "text": "It's kind of all I had."
+    },
+    {
+      "start": 338.608,
+      "end": 339.907,
+      "text": "Poor Gloria."
+    },
+    {
+      "start": 339.942,
+      "end": 342.91,
+      "text": "I guess I haven't been\nthe best Cricket I can be."
+    },
+    {
+      "start": 342.945,
+      "end": 345.813,
+      "text": "Wait! I know just how\nto fix this!"
+    },
+    {
+      "start": 347.05,
+      "end": 350.584,
+      "text": "Guh, even the bathroom's\ngot trampolines in it."
+    },
+    {
+      "start": 351.754,
+      "end": 353.988,
+      "text": "Mrs. Green, help!"
+    },
+    {
+      "start": 354.023,
+      "end": 356.59,
+      "text": "Remy, what're you\ndoin' up there?"
+    },
+    {
+      "start": 356.626,
+      "end": 358.726,
+      "text": "I can't do\nthis without Cricket!"
+    },
+    {
+      "start": 358.761,
+      "end": 362.663,
+      "text": "Ugh! I don't know what Cricket\nsees in this kid."
+    },
+    {
+      "start": 362.699,
+      "end": 364.665,
+      "text": "Hang on, creamed corn!"
+    },
+    {
+      "start": 364.701,
+      "end": 368.502,
+      "text": "Gramma's comin'!"
+    },
+    {
+      "start": 368.538,
+      "end": 371.872,
+      "text": "ies!\nHere comes Cricky!"
+    },
+    {
+      "start": 371.908,
+      "end": 373.741,
+      "text": "Cricket, stop!"
+    },
+    {
+      "start": 373.776,
+      "end": 374.942,
+      "text": "Help me understand, son."
+    },
+    {
+      "start": 374.977,
+      "end": 377.678,
+      "text": "Why is this so dang\nimportant to you?"
+    },
+    {
+      "start": 377.714,
+      "end": 378.746,
+      "text": "It's just who I am!"
+    },
+    {
+      "start": 378.781,
+      "end": 380.815,
+      "text": "I told these kids\nI'd do a thing,"
+    },
+    {
+      "start": 380.85,
+      "end": 383.951,
+      "text": "and now I gotta\ndo the thing!"
+    },
+    {
+      "start": 383.986,
+      "end": 386.821,
+      "text": "There's no way\nI can talk you outta this?"
+    },
+    {
+      "start": 386.856,
+      "end": 388.756,
+      "text": "No."
+    },
+    {
+      "start": 388.791,
+      "end": 390.925,
+      "text": "Cricket, I don't always\nunderstand you,"
+    },
+    {
+      "start": 390.96,
+      "end": 393.627,
+      "text": "but you're trying to follow\nthrough on a promise"
+    },
+    {
+      "start": 393.663,
+      "end": 394.995,
+      "text": "and that I understand."
+    },
+    {
+      "start": 395.031,
+      "end": 397.932,
+      "text": "Huh?\nDad, what are you doing?"
+    },
+    {
+      "start": 397.967,
+      "end": 399.734,
+      "text": "This is a one-time deal."
+    },
+    {
+      "start": 408.845,
+      "end": 410.544,
+      "text": "Okay, Dad,\nall you gotta do"
+    },
+    {
+      "start": 410.58,
+      "end": 411.779,
+      "text": "is make it to\nthe flagpole and back."
+    },
+    {
+      "start": 411.814,
+      "end": 412.947,
+      "text": "Think you can do it?"
+    },
+    {
+      "start": 412.982,
+      "end": 414.815,
+      "text": "Heh. Heh-heh-heh."
+    },
+    {
+      "start": 414.851,
+      "end": 415.85,
+      "text": "Maybe."
+    },
+    {
+      "start": 415.885,
+      "end": 417.685,
+      "text": "This is for Cricket Green!"
+    },
+    {
+      "start": 417.72,
+      "end": 418.853,
+      "text": "Yaaah!"
+    },
+    {
+      "start": 418.888,
+      "end": 420.788,
+      "text": "- Go get 'em, Dad!\n- -Whoa!"
+    },
+    {
+      "start": 420.823,
+      "end": 421.789,
+      "text": "Terp, terp."
+    },
+    {
+      "start": 421.824,
+      "end": 423.591,
+      "text": "- Whoa!"
+    },
+    {
+      "start": 426.662,
+      "end": 427.728,
+      "text": "Yeah!"
+    },
+    {
+      "start": 430.6,
+      "end": 432.733,
+      "text": "Huh? Aah!"
+    },
+    {
+      "start": 432.769,
+      "end": 433.734,
+      "text": "I'm doing it!"
+    },
+    {
+      "start": 433.77,
+      "end": 434.935,
+      "text": "Okay girl, we're here!"
+    },
+    {
+      "start": 434.971,
+      "end": 436.804,
+      "text": "Everyone said a\ntwo-hundred-pound dog"
+    },
+    {
+      "start": 436.839,
+      "end": 438.806,
+      "text": "was too much pup\nfor a little guy like me,"
+    },
+    {
+      "start": 438.841,
+      "end": 440.775,
+      "text": "but I sure showed--\nHnng--aaahh!"
+    },
+    {
+      "start": 440.81,
+      "end": 442.943,
+      "text": "Whoa, no!"
+    },
+    {
+      "start": 442.979,
+      "end": 444.645,
+      "text": "Uhhh..."
+    },
+    {
+      "start": 448.718,
+      "end": 449.784,
+      "text": "He's not gonna make it."
+    },
+    {
+      "start": 449.819,
+      "end": 451.919,
+      "text": "He's my dad.\nHe'll make it."
+    },
+    {
+      "start": 451.954,
+      "end": 454.688,
+      "text": "I'm not gonna make it.\nI'm not gonna make it!"
+    },
+    {
+      "start": 457.66,
+      "end": 459.794,
+      "text": "I made it?\nI actually made it!"
+    },
+    {
+      "start": 462.031,
+      "end": 463.798,
+      "text": "They've gone mad\nwith meat fever!"
+    },
+    {
+      "start": 463.833,
+      "end": 464.932,
+      "text": "Run!"
+    },
+    {
+      "start": 467.804,
+      "end": 469.804,
+      "text": "Whoa! Mrs. Green?"
+    },
+    {
+      "start": 469.839,
+      "end": 470.971,
+      "text": "You're here to save me?"
+    },
+    {
+      "start": 471.007,
+      "end": 472.907,
+      "text": "Nope!\nI'm taking pity on you."
+    },
+    {
+      "start": 472.942,
+      "end": 475.643,
+      "text": "Time to learn how to bounce."
+    },
+    {
+      "start": 475.678,
+      "end": 477.611,
+      "text": "-What?\n-Now, c'mon, creamed corn!"
+    },
+    {
+      "start": 477.647,
+      "end": 478.612,
+      "text": "Okay--whoaaa!"
+    },
+    {
+      "start": 478.648,
+      "end": 479.947,
+      "text": "Lead with your feet!"
+    },
+    {
+      "start": 479.982,
+      "end": 481.849,
+      "text": "You gotta time your jumps...\nlike this!"
+    },
+    {
+      "start": 481.884,
+      "end": 483.617,
+      "text": "Yeah, okay!"
+    },
+    {
+      "start": 483.653,
+      "end": 485.519,
+      "text": "Follow my lead!"
+    },
+    {
+      "start": 485.555,
+      "end": 486.854,
+      "text": "Uhhh wahhh!"
+    },
+    {
+      "start": 486.889,
+      "end": 488.622,
+      "text": "Aaah! Hmphh!"
+    },
+    {
+      "start": 488.658,
+      "end": 491.859,
+      "text": "-Geez, kid, you okay?\n-Yeah, this is great."
+    },
+    {
+      "start": 491.894,
+      "end": 494.662,
+      "text": "Well, I'm impressed.\nYou're resilient."
+    },
+    {
+      "start": 494.697,
+      "end": 495.763,
+      "text": "I respect that."
+    },
+    {
+      "start": 495.798,
+      "end": 498.532,
+      "text": "Now, there's one\nlast thing I wanna do,"
+    },
+    {
+      "start": 498.568,
+      "end": 500.701,
+      "text": "but I can't do it\nwithout a buddy!"
+    },
+    {
+      "start": 500.736,
+      "end": 501.969,
+      "text": "A jumping buddy?"
+    },
+    {
+      "start": 502.004,
+      "end": 506.54,
+      "text": "- Hee-hee, whee!\n- -Death from above!"
+    },
+    {
+      "start": 506.576,
+      "end": 509.777,
+      "text": "Ahhh!"
+    },
+    {
+      "start": 509.812,
+      "end": 512.646,
+      "text": "Oh my gosh,\nthat was so awesome!"
+    },
+    {
+      "start": 512.682,
+      "end": 513.948,
+      "text": "Can we go again?!"
+    },
+    {
+      "start": 513.983,
+      "end": 515.983,
+      "text": "Uh... no,\nlet's get outta here."
+    },
+    {
+      "start": 516.018,
+      "end": 517.585,
+      "text": "Quick."
+    },
+    {
+      "start": 517.62,
+      "end": 518.953,
+      "text": "Y'know, Remy,\nI think I finally get"
+    },
+    {
+      "start": 518.988,
+      "end": 520.654,
+      "text": "why Cricket likes you."
+    },
+    {
+      "start": 520.69,
+      "end": 522.69,
+      "text": "You're pretty fun\nto hang out with."
+    },
+    {
+      "start": 522.725,
+      "end": 524.892,
+      "text": "When you're with a Green\nyou're in for a wild time!"
+    },
+    {
+      "start": 524.927,
+      "end": 526.627,
+      "text": "Ma! Remy! Run!"
+    },
+    {
+      "start": 526.662,
+      "end": 528.863,
+      "text": "- Run for your lives!"
+    },
+    {
+      "start": 528.898,
+      "end": 530.731,
+      "text": "Too wild!\nToo wild!"
+    },
+    {
+      "start": 532.635,
+      "end": 534.735,
+      "text": "No, Ms. Cho,\nyou can't leave yet."
+    },
+    {
+      "start": 534.77,
+      "end": 536.67,
+      "text": "I deserve to be\nemployee of the month."
+    },
+    {
+      "start": 536.706,
+      "end": 537.805,
+      "text": "Please hear me out."
+    },
+    {
+      "start": 537.84,
+      "end": 539.006,
+      "text": "Attention, everybody!"
+    },
+    {
+      "start": 539.041,
+      "end": 540.841,
+      "text": "My name is Cricket Green!"
+    },
+    {
+      "start": 540.877,
+      "end": 544.712,
+      "text": "And I don't think\nabout the consequences\nof my actions!"
+    },
+    {
+      "start": 544.747,
+      "end": 546.48,
+      "text": "AHHHHH!!!"
+    },
+    {
+      "start": 546.515,
+      "end": 547.915,
+      "text": "I don't care\nabout health codes"
+    },
+    {
+      "start": 547.95,
+      "end": 550.784,
+      "text": "or personal space!"
+    },
+    {
+      "start": 550.82,
+      "end": 552.72,
+      "text": "-Aw, come on.\n-What the heck?"
+    },
+    {
+      "start": 552.755,
+      "end": 554.555,
+      "text": "And I like to dance!"
+    },
+    {
+      "start": 557.727,
+      "end": 559.727,
+      "text": "Rrrrnngghhh."
+    },
+    {
+      "start": 559.762,
+      "end": 560.794,
+      "text": "Ta-da!"
+    },
+    {
+      "start": 560.83,
+      "end": 562.963,
+      "text": "This is not what Big Coffee\nstands for."
+    },
+    {
+      "start": 562.999,
+      "end": 565.633,
+      "text": "Apologies for\nthe disturbance, everyone!"
+    },
+    {
+      "start": 565.668,
+      "end": 567.835,
+      "text": "If your food or beverage\nwas tampered with,"
+    },
+    {
+      "start": 567.87,
+      "end": 569.77,
+      "text": "we will happily replace it!"
+    },
+    {
+      "start": 569.805,
+      "end": 571.872,
+      "text": "Hrng?\nHrmmm..."
+    },
+    {
+      "start": 573.843,
+      "end": 576.51,
+      "text": "Ah, it's good to be back."
+    },
+    {
+      "start": 576.545,
+      "end": 577.845,
+      "text": "But I don't get it, Tilly.\nYou had it all!"
+    },
+    {
+      "start": 577.88,
+      "end": 579.647,
+      "text": "Why'd you give it up?"
+    },
+    {
+      "start": 579.682,
+      "end": 582.85,
+      "text": "I realized Cricket's job\nisn't to be a good employee."
+    },
+    {
+      "start": 582.885,
+      "end": 585.586,
+      "text": "It's to make you\nlook better by comparison!"
+    },
+    {
+      "start": 585.621,
+      "end": 587.988,
+      "text": "Huh, that's kind of\na harsh thing to learn\nabout yourself,"
+    },
+    {
+      "start": 588.024,
+      "end": 590.791,
+      "text": "but I guess I appreciate\nCricket a little more."
+    },
+    {
+      "start": 590.826,
+      "end": 593.894,
+      "text": "-Then my job here is done.\n-No it's not."
+    },
+    {
+      "start": 593.93,
+      "end": 596.563,
+      "text": "You still have three hours\nleft on your shift."
+    },
+    {
+      "start": 596.599,
+      "end": 598.632,
+      "text": "This is what Cricket\nwould've wanted."
+    },
+    {
+      "start": 598.668,
+      "end": 599.934,
+      "text": "Aah!"
+    },
+    {
+      "start": 607.91,
+      "end": 610.744,
+      "text": "We're surrounded!"
+    },
+    {
+      "start": 612.648,
+      "end": 614.715,
+      "text": "Phoenix!\nShe's here to save us!"
+    },
+    {
+      "start": 629.999,
+      "end": 631.865,
+      "text": "Yay! Phoenix!"
+    },
+    {
+      "start": 631.901,
+      "end": 633.934,
+      "text": "Mis-ter Green!\nMis-ter Green!"
+    },
+    {
+      "start": 633.97,
+      "end": 635.736,
+      "text": "I filmed the whole thing!"
+    },
+    {
+      "start": 635.771,
+      "end": 636.904,
+      "text": "Oooh!\nIt's got ten thousand likes!"
+    },
+    {
+      "start": 636.939,
+      "end": 638.639,
+      "text": "It's a gif!\nIt's a meme!"
+    },
+    {
+      "start": 638.674,
+      "end": 640.04,
+      "text": "The internet loves it!\nOh wait, they hate it."
+    },
+    {
+      "start": 640.076,
+      "end": 641.709,
+      "text": "It's over.\nBut I still like it!"
+    },
+    {
+      "start": 641.744,
+      "end": 643.043,
+      "text": "You did pretty good\non that run, Dad."
+    },
+    {
+      "start": 643.079,
+      "end": 645.646,
+      "text": "Thanks, son. It was\nactually kind of a rush."
+    },
+    {
+      "start": 645.681,
+      "end": 646.88,
+      "text": "Hoo!"
+    },
+    {
+      "start": 646.916,
+      "end": 648.949,
+      "text": "I think I understand you a\nlittle better now, Cricket!"
+    },
+    {
+      "start": 648.985,
+      "end": 649.95,
+      "text": "We all do!"
+    },
+    {
+      "start": 649.986,
+      "end": 651.919,
+      "text": "A little too well\nif you ask me."
+    },
+    {
+      "start": 651.954,
+      "end": 653.921,
+      "text": "Ha-ha.\nThanks, family."
+    },
+    {
+      "start": 653.956,
+      "end": 655.956,
+      "text": "You're all\nreal good eggs."
+    },
+    {
+      "start": 655.992,
+      "end": 657.624,
+      "text": "Achoo!"
+    }
+  ],
+  "ending_song": []
+}

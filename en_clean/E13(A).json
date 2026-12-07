@@ -1,0 +1,1356 @@
+{
+  "tag": "E13(A)",
+  "mp4": "/run/media/vkrgnwn/New Volume/Film/TV Series/Non-Subtitle/Big City Greens/E13(A) - Family Legacy.mp4",
+  "duration": 660.203,
+  "type": 1,
+  "opening_theme": [
+    {
+      "start": 1.2,
+      "end": 4.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "<i>♪ One, two, three, four! ♪</i>"
+    },
+    {
+      "start": 15.15,
+      "end": 19.0,
+      "text": "<i>♪ La la la la,\nla la la la ♪</i>"
+    },
+    {
+      "start": 22.3,
+      "end": 25.3,
+      "text": "<i>♪ La la la la ♪</i>"
+    },
+    {
+      "start": 25.35,
+      "end": 28.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    }
+  ],
+  "body_cues": [
+    {
+      "start": 31.0,
+      "end": 32.466,
+      "text": "Look, Cricket,\nI drew you holding"
+    },
+    {
+      "start": 32.502,
+      "end": 33.701,
+      "text": "that snake you caught earlier."
+    },
+    {
+      "start": 33.736,
+      "end": 35.636,
+      "text": "Ooh!\nCheck out my picture of you."
+    },
+    {
+      "start": 35.671,
+      "end": 37.505,
+      "text": "I drew you\nas a fire-breathing dragon."
+    },
+    {
+      "start": 37.54,
+      "end": 39.74,
+      "text": "But I messed up that foot,\nso I gave you a rollerblade."
+    },
+    {
+      "start": 39.775,
+      "end": 42.376,
+      "text": "It is like a mirror\nof my soul."
+    },
+    {
+      "start": 42.411,
+      "end": 43.444,
+      "text": "[woman]\nOh, my goodness!"
+    },
+    {
+      "start": 43.479,
+      "end": 44.812,
+      "text": "Are you seeing this place,\nDawn?"
+    },
+    {
+      "start": 44.847,
+      "end": 46.48,
+      "text": "I sure am, Don."
+    },
+    {
+      "start": 46.516,
+      "end": 48.516,
+      "text": "We could bulldoze\nthis old haunted house"
+    },
+    {
+      "start": 48.551,
+      "end": 50.518,
+      "text": "and put in\na new hot-yoga studio!"
+    },
+    {
+      "start": 50.553,
+      "end": 53.854,
+      "text": "-That serves frozen yogurt?\n-[both] Hot yogurt studio!"
+    },
+    {
+      "start": 53.89,
+      "end": 58.526,
+      "text": "Trespassers, be gone!\nThe next one will be a grenade!"
+    },
+    {
+      "start": 58.561,
+      "end": 59.793,
+      "text": "Who do you think you are?"
+    },
+    {
+      "start": 59.829,
+      "end": 61.495,
+      "text": "We're Don and Dawn,"
+    },
+    {
+      "start": 61.531,
+      "end": 63.497,
+      "text": "the hottest real estate agents\nin Big City."
+    },
+    {
+      "start": 63.533,
+      "end": 65.799,
+      "text": "You might have heard of us."
+    },
+    {
+      "start": 65.835,
+      "end": 68.435,
+      "text": "Realtors, huh?\nWell, I ain't sellin'!"
+    },
+    {
+      "start": 68.471,
+      "end": 71.405,
+      "text": "-Don, table form.\n-Sure thing, Dawn. [whirs]"
+    },
+    {
+      "start": 71.44,
+      "end": 73.741,
+      "text": "I think you'll find our offer\nis more than generous."
+    },
+    {
+      "start": 73.776,
+      "end": 75.643,
+      "text": "Look it over\nand give us a call."
+    },
+    {
+      "start": 75.678,
+      "end": 77.645,
+      "text": "-We'll be waiting!\n-[both chuckle]"
+    },
+    {
+      "start": 77.68,
+      "end": 80.581,
+      "text": "Nice try.\nNo one swindles Alice Green!"
+    },
+    {
+      "start": 82.752,
+      "end": 84.618,
+      "text": "Hot mama,\nthat's a lot of pistachios."
+    },
+    {
+      "start": 84.654,
+      "end": 86.487,
+      "text": "With this kinda money\nI could afford luxuries"
+    },
+    {
+      "start": 86.522,
+      "end": 87.821,
+      "text": "previously unattainable."
+    },
+    {
+      "start": 87.857,
+      "end": 91.358,
+      "text": "Whee! [laughs] Yay!"
+    },
+    {
+      "start": 91.394,
+      "end": 93.827,
+      "text": "Cricket Green,\ntrampoline owner."
+    },
+    {
+      "start": 93.863,
+      "end": 96.597,
+      "text": "I can't believe you'd turn down\nthat offer, Gramma."
+    },
+    {
+      "start": 96.632,
+      "end": 98.399,
+      "text": "You must hate money."
+    },
+    {
+      "start": 98.434,
+      "end": 100.701,
+      "text": "Oh, no, honey,\nyour Gramma loves money."
+    },
+    {
+      "start": 100.736,
+      "end": 102.603,
+      "text": "But that offer\nis chicken scratch"
+    },
+    {
+      "start": 102.638,
+      "end": 104.738,
+      "text": "compared to\nthe Green Family Treasure!"
+    },
+    {
+      "start": 104.774,
+      "end": 106.407,
+      "text": "-[cash register rings]\n-Treasure?"
+    },
+    {
+      "start": 106.442,
+      "end": 108.509,
+      "text": "[grunts, coughs]"
+    },
+    {
+      "start": 108.544,
+      "end": 110.811,
+      "text": "Ahem! You were saying\nsomething about treasure?"
+    },
+    {
+      "start": 110.846,
+      "end": 112.846,
+      "text": "Hmm,\nI suppose I can trust you."
+    },
+    {
+      "start": 112.882,
+      "end": 114.848,
+      "text": "The Green Family Treasure"
+    },
+    {
+      "start": 114.884,
+      "end": 116.784,
+      "text": "is buried somewhere\non this land."
+    },
+    {
+      "start": 116.819,
+      "end": 118.786,
+      "text": "And it's worth ten times\nas much"
+    },
+    {
+      "start": 118.821,
+      "end": 120.788,
+      "text": "as those flim-flammers\nwere offering!"
+    },
+    {
+      "start": 120.823,
+      "end": 123.557,
+      "text": "Ten times!?! We gotta find\nthat treasure right now!"
+    },
+    {
+      "start": 123.593,
+      "end": 126.627,
+      "text": "Heh,\nif only it were that easy."
+    },
+    {
+      "start": 126.662,
+      "end": 129.73,
+      "text": "Its secret location\nhas eluded me for years."
+    },
+    {
+      "start": 129.765,
+      "end": 132.666,
+      "text": "And all I've had to go on\nis this clue."
+    },
+    {
+      "start": 132.702,
+      "end": 134.468,
+      "text": "[both] Whoa."
+    },
+    {
+      "start": 134.503,
+      "end": 136.437,
+      "text": "Papa left me this clue\nyears ago,"
+    },
+    {
+      "start": 136.472,
+      "end": 139.607,
+      "text": "but he wrote it in a riddle,\nand I'm no good at riddles."
+    },
+    {
+      "start": 139.642,
+      "end": 141.742,
+      "text": "If you got something to say,\nsay it to me straight!"
+    },
+    {
+      "start": 141.777,
+      "end": 143.644,
+      "text": "Oh, I love riddles."
+    },
+    {
+      "start": 143.679,
+      "end": 145.613,
+      "text": "Some of my best dreams\nhave been riddles."
+    },
+    {
+      "start": 145.648,
+      "end": 147.681,
+      "text": "I can't wake up\ntill I solve them."
+    },
+    {
+      "start": 147.717,
+      "end": 149.65,
+      "text": "Now let's see\nwhat we're working with here."
+    },
+    {
+      "start": 149.685,
+      "end": 152.419,
+      "text": "\"To find the treasure,\nanswer each clue."
+    },
+    {
+      "start": 152.455,
+      "end": 154.555,
+      "text": "But train yourself\nto see things anew.\""
+    },
+    {
+      "start": 154.59,
+      "end": 157.391,
+      "text": "\"Start at the porch.\nBe in step with time.\""
+    },
+    {
+      "start": 157.426,
+      "end": 160.361,
+      "text": "\"Use Bixby's hands\nto find the next rhyme.\""
+    },
+    {
+      "start": 160.396,
+      "end": 162.396,
+      "text": "-Bixby?\n-Who's that, Gramma?"
+    },
+    {
+      "start": 162.431,
+      "end": 164.798,
+      "text": "Bixby and his father Jerome\nwere the first Greens"
+    },
+    {
+      "start": 164.834,
+      "end": 167.368,
+      "text": "to ever settle this land."
+    },
+    {
+      "start": 167.403,
+      "end": 168.502,
+      "text": "This is it, Bixby,"
+    },
+    {
+      "start": 168.537,
+      "end": 170.638,
+      "text": "the future site\nof the Green Family Farm."
+    },
+    {
+      "start": 170.673,
+      "end": 172.573,
+      "text": "Once the train station's\nfinished,"
+    },
+    {
+      "start": 172.608,
+      "end": 174.375,
+      "text": "passengers will come\nfrom all over"
+    },
+    {
+      "start": 174.41,
+      "end": 176.51,
+      "text": "-to buy our fruits and veggies.\n-Sounds good, father."
+    },
+    {
+      "start": 176.545,
+      "end": 178.412,
+      "text": "And, look, I already made\na new friend."
+    },
+    {
+      "start": 178.447,
+      "end": 181.315,
+      "text": "-Bixby!\n-[Alice]<i> And so after months</i>"
+    },
+    {
+      "start": 181.35,
+      "end": 184.385,
+      "text": "<i> and a few more cougar scares,</i>\n<i> The Green Family Farm</i>"
+    },
+    {
+      "start": 184.42,
+      "end": 186.62,
+      "text": "<i> was officially</i>\n<i> open for business!</i>"
+    },
+    {
+      "start": 186.656,
+      "end": 189.556,
+      "text": "<i> But that business</i>\n<i> would never come.</i>"
+    },
+    {
+      "start": 189.592,
+      "end": 191.725,
+      "text": "<i> The 9:00 AM train</i>\n<i> that was supposed</i>"
+    },
+    {
+      "start": 191.761,
+      "end": 194.328,
+      "text": "<i> thundered past</i>\n<i> without a second thought!</i>"
+    },
+    {
+      "start": 194.363,
+      "end": 196.563,
+      "text": "<i> Turns out the railroad company</i>\n<i> decided to move</i>"
+    },
+    {
+      "start": 196.599,
+      "end": 198.732,
+      "text": "<i> the stop</i>\n<i> to the next town over.</i>"
+    },
+    {
+      "start": 198.768,
+      "end": 201.335,
+      "text": "Darn that railroad!\n[grunts]"
+    },
+    {
+      "start": 201.37,
+      "end": 203.604,
+      "text": "Bixby! Throw your hat down\nin disapproval!"
+    },
+    {
+      "start": 203.639,
+      "end": 204.738,
+      "text": "-[grunts]\n-[sighs]"
+    },
+    {
+      "start": 204.774,
+      "end": 206.507,
+      "text": "We don't get any business,"
+    },
+    {
+      "start": 206.542,
+      "end": 208.409,
+      "text": "we're gonna have to sell\nthe farm"
+    },
+    {
+      "start": 208.444,
+      "end": 210.644,
+      "text": "Sell the farm?\nI can't let that happen."
+    },
+    {
+      "start": 210.68,
+      "end": 213.514,
+      "text": "-But how?\n-[horse neighs]"
+    },
+    {
+      "start": 213.549,
+      "end": 216.784,
+      "text": "That's it. Thanks, girl.\nYou gave me the perfect idea."
+    },
+    {
+      "start": 216.819,
+      "end": 218.485,
+      "text": "[screams]"
+    },
+    {
+      "start": 218.521,
+      "end": 221.722,
+      "text": "<i> The next day,</i>\n<i>Bixby set his plan into motion.</i>"
+    },
+    {
+      "start": 221.757,
+      "end": 224.825,
+      "text": "-[train whistle blows]\n-9:00 AM, right on time."
+    },
+    {
+      "start": 224.86,
+      "end": 227.594,
+      "text": "I am so hungry,\nI could eat a horse."
+    },
+    {
+      "start": 227.63,
+      "end": 229.697,
+      "text": "-Oh, ho! How convenient!\n-Howdy, folks."
+    },
+    {
+      "start": 229.732,
+      "end": 232.433,
+      "text": "Care to buy some fresh fruit\nfrom the Green Family Farm?"
+    },
+    {
+      "start": 232.468,
+      "end": 235.536,
+      "text": "Oh ho! Even better!\nI'll take the entire bushel."
+    },
+    {
+      "start": 235.571,
+      "end": 237.671,
+      "text": "Here you go, mister, and don't\nforget to tell your friends."
+    },
+    {
+      "start": 237.707,
+      "end": 240.441,
+      "text": "<i> The family farm was saved!</i>"
+    },
+    {
+      "start": 240.476,
+      "end": 242.343,
+      "text": "[both laugh]"
+    },
+    {
+      "start": 242.378,
+      "end": 244.578,
+      "text": "Cool story, Gramma, but how does\nthat help us find the treasure?"
+    },
+    {
+      "start": 244.613,
+      "end": 246.413,
+      "text": "The riddle says to start\non the porch"
+    },
+    {
+      "start": 246.449,
+      "end": 249.383,
+      "text": "and be \"in step with time,\"\nwhatever that means."
+    },
+    {
+      "start": 249.418,
+      "end": 251.318,
+      "text": "Hmm. [gasps]"
+    },
+    {
+      "start": 251.354,
+      "end": 253.754,
+      "text": "Bixby's train arrived\nat 9:00 AM."
+    },
+    {
+      "start": 253.789,
+      "end": 256.724,
+      "text": "What if Bixby's hands\nare a map?"
+    },
+    {
+      "start": 256.759,
+      "end": 260.461,
+      "text": "Cricket, start at the porch\nand walk 12 steps forward."
+    },
+    {
+      "start": 260.496,
+      "end": 261.729,
+      "text": "Woo! I'm bein' useful!"
+    },
+    {
+      "start": 261.764,
+      "end": 263.564,
+      "text": "What are you on about, girl?"
+    },
+    {
+      "start": 263.599,
+      "end": 265.699,
+      "text": "Nine, ten, 11, 12."
+    },
+    {
+      "start": 265.735,
+      "end": 267.768,
+      "text": "-Now nine steps left.\n-You got it!"
+    },
+    {
+      "start": 267.803,
+      "end": 270.471,
+      "text": "Seven, eight, ni-- huh? Hey!"
+    },
+    {
+      "start": 270.506,
+      "end": 271.805,
+      "text": "This big dumb rock's\nin the way of nine."
+    },
+    {
+      "start": 271.841,
+      "end": 274.575,
+      "text": "Gotta... [grunts]\nmove it... [grunts]"
+    },
+    {
+      "start": 274.61,
+      "end": 276.41,
+      "text": "Hmm."
+    },
+    {
+      "start": 276.445,
+      "end": 278.412,
+      "text": "Psh, ain't nothin'\nunder that rock."
+    },
+    {
+      "start": 278.447,
+      "end": 280.681,
+      "text": "You're right, Gramma.\nThe clue's written<i> on</i> the rock."
+    },
+    {
+      "start": 280.716,
+      "end": 281.782,
+      "text": "What, really?"
+    },
+    {
+      "start": 281.817,
+      "end": 286.453,
+      "text": "\"To save the farm,\nMetrona had to fly."
+    },
+    {
+      "start": 286.489,
+      "end": 287.821,
+      "text": "Tilly. Could you read\na little faster please?"
+    },
+    {
+      "start": 287.857,
+      "end": 290.824,
+      "text": "\"Her clue is a breeze\npulling her through the sky.\""
+    },
+    {
+      "start": 290.86,
+      "end": 293.827,
+      "text": "My gracious, I can't believe\nyou found the next clue!"
+    },
+    {
+      "start": 293.863,
+      "end": 295.796,
+      "text": "You kids are smarter\nthan you look."
+    },
+    {
+      "start": 295.831,
+      "end": 297.664,
+      "text": "What do you think it means,\nGramma?"
+    },
+    {
+      "start": 297.7,
+      "end": 299.6,
+      "text": "[muffled]\nYeah! Who's Metrona?"
+    },
+    {
+      "start": 299.635,
+      "end": 301.502,
+      "text": "Ah, Aunt Metrona,"
+    },
+    {
+      "start": 301.537,
+      "end": 303.704,
+      "text": "the first Green\nto conquer the sky."
+    },
+    {
+      "start": 303.739,
+      "end": 305.539,
+      "text": "<i> She was a stunt pilot.</i>"
+    },
+    {
+      "start": 305.574,
+      "end": 308.409,
+      "text": "<i> She spent most of her days</i>\n<i> with her head in the clouds,</i>"
+    },
+    {
+      "start": 308.444,
+      "end": 311.311,
+      "text": "<i> much to the worry</i>\n<i>of her father, Archibald Green.</i>"
+    },
+    {
+      "start": 311.347,
+      "end": 314.581,
+      "text": "[groans, sighs]\nWow. Great flying, Metrona."
+    },
+    {
+      "start": 314.617,
+      "end": 316.316,
+      "text": "This plane can really move."
+    },
+    {
+      "start": 316.352,
+      "end": 318.786,
+      "text": "Although, I wish you hadn't torn\ndown half the farm to build it."
+    },
+    {
+      "start": 318.821,
+      "end": 320.521,
+      "text": "That was my favorite barrel."
+    },
+    {
+      "start": 322.591,
+      "end": 326.393,
+      "text": "Sorry, Papa,\nbut the sky was callin'."
+    },
+    {
+      "start": 326.429,
+      "end": 328.796,
+      "text": "Besides, you can't do\nbarrel rolls without a barrel."
+    },
+    {
+      "start": 328.831,
+      "end": 330.731,
+      "text": "[chuckles] You got me there."
+    },
+    {
+      "start": 330.766,
+      "end": 332.699,
+      "text": "[both laugh]"
+    },
+    {
+      "start": 332.735,
+      "end": 336.437,
+      "text": "<i> But dark times lay ahead</i>\n<i> for Archibald and Metrona.</i>"
+    },
+    {
+      "start": 336.472,
+      "end": 339.473,
+      "text": "<i> In the blink of an eye,</i>\n<i> a huge swarm of aphids</i>"
+    },
+    {
+      "start": 339.508,
+      "end": 342.543,
+      "text": "<i>-started feasting on the farm! </i>\n-[all screeching]"
+    },
+    {
+      "start": 342.578,
+      "end": 345.546,
+      "text": "If this keeps up I'll have\nno choice but to sell the farm."
+    },
+    {
+      "start": 345.581,
+      "end": 347.614,
+      "text": "<i> Metrona knew</i>\n<i> she had to do something.</i>"
+    },
+    {
+      "start": 347.65,
+      "end": 350.417,
+      "text": "Why, aphids? Why?!"
+    },
+    {
+      "start": 350.453,
+      "end": 352.386,
+      "text": "[coughs]"
+    },
+    {
+      "start": 352.421,
+      "end": 353.754,
+      "text": "<i> She also knew that ladybugs</i>"
+    },
+    {
+      "start": 353.789,
+      "end": 355.756,
+      "text": "<i> were an aphid's</i>\n<i> natural predator.</i>"
+    },
+    {
+      "start": 355.791,
+      "end": 358.659,
+      "text": "<i> So she gathered up a whole</i>\n<i> bunch of those little critters</i>"
+    },
+    {
+      "start": 358.694,
+      "end": 360.694,
+      "text": "<i> and took to the sky!</i>"
+    },
+    {
+      "start": 360.729,
+      "end": 363.697,
+      "text": "<i> Once she was high enough,</i>\n<i> she released the ladybugs.</i>"
+    },
+    {
+      "start": 363.732,
+      "end": 366.567,
+      "text": "<i> And they rained down</i>\n<i> on the entire farm...</i>"
+    },
+    {
+      "start": 366.602,
+      "end": 368.735,
+      "text": "[thud, roar]"
+    },
+    {
+      "start": 368.771,
+      "end": 371.538,
+      "text": "<i>...eating every aphid in sight.</i>"
+    },
+    {
+      "start": 371.574,
+      "end": 373.373,
+      "text": "[roars]"
+    },
+    {
+      "start": 373.409,
+      "end": 375.509,
+      "text": "Aww, they're so cute."
+    },
+    {
+      "start": 375.544,
+      "end": 377.478,
+      "text": "<i> And once again,</i>\n<i> the farm was saved</i>"
+    },
+    {
+      "start": 377.513,
+      "end": 380.681,
+      "text": "by the whip-smart ingenuity\nof a young Green."
+    },
+    {
+      "start": 380.716,
+      "end": 384.351,
+      "text": "-Wait, you're saying we have\nour very own airplane?\n-Well, we did."
+    },
+    {
+      "start": 384.386,
+      "end": 386.553,
+      "text": "What's left of it is buried\nunder the cafe now."
+    },
+    {
+      "start": 386.589,
+      "end": 388.589,
+      "text": "Then that's where\nthe next clue must be."
+    },
+    {
+      "start": 388.624,
+      "end": 391.592,
+      "text": "Let's go dig it up!\nOh, wait, Gloria will be there."
+    },
+    {
+      "start": 391.627,
+      "end": 395.596,
+      "text": "Hmm, this will require\na certain degree of delicacy."
+    },
+    {
+      "start": 395.631,
+      "end": 398.432,
+      "text": "The Greens are here\nto take back what's ours!"
+    },
+    {
+      "start": 398.467,
+      "end": 400.334,
+      "text": "No! No!\nI saw you guys coming."
+    },
+    {
+      "start": 400.369,
+      "end": 402.536,
+      "text": "So I called the cops,\nand they're on their way now."
+    },
+    {
+      "start": 402.571,
+      "end": 403.704,
+      "text": "Aah! Scramble, scramble!"
+    },
+    {
+      "start": 403.739,
+      "end": 406.373,
+      "text": "Okay, new plan--\nwe disguise ourselves"
+    },
+    {
+      "start": 406.408,
+      "end": 408.475,
+      "text": "-as giant pigeons and--\n-Forget it, Cricket."
+    },
+    {
+      "start": 408.511,
+      "end": 410.744,
+      "text": "That airplane's long gone,\nand so is the clue."
+    },
+    {
+      "start": 410.779,
+      "end": 413.747,
+      "text": "I always thought I'd find\nthat treasure one day."
+    },
+    {
+      "start": 413.782,
+      "end": 416.65,
+      "text": "But now I know it's impossible."
+    },
+    {
+      "start": 416.685,
+      "end": 418.619,
+      "text": "Aw, come on, Gramma,\nwe're so close to the treasure,"
+    },
+    {
+      "start": 418.654,
+      "end": 420.32,
+      "text": "I can almost taste it."
+    },
+    {
+      "start": 420.356,
+      "end": 421.555,
+      "text": "I mean, it tastes really bad,\nbut when you got"
+    },
+    {
+      "start": 421.59,
+      "end": 424.558,
+      "text": "-a mouth full of gold--\n-Oh, my goodness goblins."
+    },
+    {
+      "start": 424.593,
+      "end": 426.56,
+      "text": "We don't need to find\nMetrona's plane."
+    },
+    {
+      "start": 426.595,
+      "end": 430.297,
+      "text": "We just need her propeller,\nand it's right in front of us."
+    },
+    {
+      "start": 430.332,
+      "end": 432.366,
+      "text": "Tilly, you're a genius.\nI'm on it."
+    },
+    {
+      "start": 432.401,
+      "end": 434.701,
+      "text": "[grunts] Hey, there's something\nwritten on the back!"
+    },
+    {
+      "start": 434.737,
+      "end": 436.503,
+      "text": "Gramma, listen to this!"
+    },
+    {
+      "start": 436.539,
+      "end": 438.539,
+      "text": "What?\nAre you messing with me, boy?"
+    },
+    {
+      "start": 438.574,
+      "end": 441.441,
+      "text": "\"The farm was dry.\nI wanted to sell."
+    },
+    {
+      "start": 441.477,
+      "end": 444.311,
+      "text": "Our family treasure\nis in a place"
+    },
+    {
+      "start": 444.346,
+      "end": 445.746,
+      "text": "Alice knows well.\""
+    },
+    {
+      "start": 445.781,
+      "end": 448.482,
+      "text": "[echoes]\n<i> Well. Well. Well.</i>"
+    },
+    {
+      "start": 448.517,
+      "end": 451.618,
+      "text": "Papa, why aren't any\nof my apple seeds growing?"
+    },
+    {
+      "start": 451.654,
+      "end": 453.72,
+      "text": "Nothing can grow\nin this drought, Alice."
+    },
+    {
+      "start": 453.756,
+      "end": 456.623,
+      "text": "It hasn't rained in months.\nThe farm's all dried up."
+    },
+    {
+      "start": 456.659,
+      "end": 458.392,
+      "text": "So what are we gonna do?"
+    },
+    {
+      "start": 458.427,
+      "end": 460.594,
+      "text": "The same thing men\nin this family have done"
+    },
+    {
+      "start": 460.629,
+      "end": 464.531,
+      "text": "for generations--\ntry to sell the farm!"
+    },
+    {
+      "start": 464.567,
+      "end": 466.333,
+      "text": "[grunts]"
+    },
+    {
+      "start": 466.368,
+      "end": 468.535,
+      "text": "[grunting]"
+    },
+    {
+      "start": 468.571,
+      "end": 470.771,
+      "text": "There's gotta be water here\nsomewhere."
+    },
+    {
+      "start": 470.806,
+      "end": 472.573,
+      "text": "Alice! It's time to go."
+    },
+    {
+      "start": 472.608,
+      "end": 475.642,
+      "text": "Once I sign these papers,\nthey're gonna start demolishing."
+    },
+    {
+      "start": 475.678,
+      "end": 477.744,
+      "text": "[Alice] I don't care!\nI'm not goin'!"
+    },
+    {
+      "start": 477.78,
+      "end": 481.481,
+      "text": "C'mon, Alice, there's\nnothing left for us here."
+    },
+    {
+      "start": 481.517,
+      "end": 483.483,
+      "text": "-[grunting]\n-Come on now."
+    },
+    {
+      "start": 483.519,
+      "end": 484.685,
+      "text": "No! No!"
+    },
+    {
+      "start": 486.722,
+      "end": 488.655,
+      "text": "One of my apple seeds\nsprouted."
+    },
+    {
+      "start": 488.691,
+      "end": 490.757,
+      "text": "There... must be... water!"
+    },
+    {
+      "start": 490.793,
+      "end": 493.327,
+      "text": "Huh? Alice.\nCome back here!"
+    },
+    {
+      "start": 495.531,
+      "end": 497.564,
+      "text": "Alice! [pants]"
+    },
+    {
+      "start": 499.702,
+      "end": 501.501,
+      "text": "Come on, come on."
+    },
+    {
+      "start": 506.675,
+      "end": 509.543,
+      "text": "Sweet corned beans. Water!"
+    },
+    {
+      "start": 509.578,
+      "end": 512.746,
+      "text": "Alice! Oh, Alice, you did it!\nYou saved the farm!"
+    },
+    {
+      "start": 512.781,
+      "end": 515.716,
+      "text": "Course I did. I'm Alice Green.\nWhat'd you expect?"
+    },
+    {
+      "start": 515.751,
+      "end": 518.619,
+      "text": "Over there is where\nwe'll put our new well."
+    },
+    {
+      "start": 518.654,
+      "end": 520.621,
+      "text": "[echoes]\n<i> Well. Well. Well.</i>"
+    },
+    {
+      "start": 520.656,
+      "end": 522.489,
+      "text": "Sweet corned beans."
+    },
+    {
+      "start": 522.524,
+      "end": 524.658,
+      "text": "Kids, I know where\nthe treasure is!"
+    },
+    {
+      "start": 524.693,
+      "end": 526.593,
+      "text": "-Kids?\n-Oh, hey, Gramma."
+    },
+    {
+      "start": 526.629,
+      "end": 528.595,
+      "text": "You were staring into space\nfor like 10 minutes."
+    },
+    {
+      "start": 528.631,
+      "end": 530.364,
+      "text": "So we went inside\nto get a snack."
+    },
+    {
+      "start": 530.399,
+      "end": 531.798,
+      "text": "Tilly, Gramma solved\nthe last riddle!"
+    },
+    {
+      "start": 531.834,
+      "end": 533.433,
+      "text": "[Tilly]\n'Kay, I'm comin'!"
+    },
+    {
+      "start": 533.469,
+      "end": 535.369,
+      "text": "[Alice]\nThis has gotta be the spot."
+    },
+    {
+      "start": 535.404,
+      "end": 538.338,
+      "text": "Leave it to Papa to bury\nthe treasure near the old well,"
+    },
+    {
+      "start": 538.374,
+      "end": 540.307,
+      "text": "right next to my apple tree."
+    },
+    {
+      "start": 540.342,
+      "end": 541.742,
+      "text": "This thing's as old as me."
+    },
+    {
+      "start": 541.777,
+      "end": 544.411,
+      "text": "Wow, a thousand years old."
+    },
+    {
+      "start": 544.446,
+      "end": 546.279,
+      "text": "-[shovel clangs]\n-Whadya find, Gramma?"
+    },
+    {
+      "start": 546.315,
+      "end": 547.681,
+      "text": "It's... a box."
+    },
+    {
+      "start": 547.716,
+      "end": 549.683,
+      "text": "It's a little smaller\nthan I thought."
+    },
+    {
+      "start": 549.718,
+      "end": 551.318,
+      "text": "[both]\nOpen it! Open it!"
+    },
+    {
+      "start": 554.356,
+      "end": 555.589,
+      "text": "This isn't treasure."
+    },
+    {
+      "start": 555.624,
+      "end": 559.626,
+      "text": "This is just a box\nof dusty gewgaws!"
+    },
+    {
+      "start": 559.662,
+      "end": 561.561,
+      "text": "If that's all that's buried\non this land,"
+    },
+    {
+      "start": 561.597,
+      "end": 563.497,
+      "text": "then it ain't worth keepin'!"
+    },
+    {
+      "start": 563.532,
+      "end": 565.766,
+      "text": "Papa played\na good trick on me."
+    },
+    {
+      "start": 565.801,
+      "end": 568.368,
+      "text": "Time to sell this place\nand move on."
+    },
+    {
+      "start": 568.404,
+      "end": 569.603,
+      "text": "[Dawn]\nDid someone say \"sell\"?"
+    },
+    {
+      "start": 569.638,
+      "end": 571.638,
+      "text": "You know,\nour offer still stands."
+    },
+    {
+      "start": 571.674,
+      "end": 573.607,
+      "text": "All right, let's talk."
+    },
+    {
+      "start": 573.642,
+      "end": 576.309,
+      "text": "Oh, my gosh, she's actually\ngonna sell the farm."
+    },
+    {
+      "start": 576.345,
+      "end": 578.612,
+      "text": "What the heck was in that box\nthat made Gramma so mad?"
+    },
+    {
+      "start": 578.647,
+      "end": 580.747,
+      "text": "-Here's the contract.\n-Hmm."
+    },
+    {
+      "start": 580.783,
+      "end": 583.55,
+      "text": "[Tilly] Metrona's goggles.\nBixby's watch."
+    },
+    {
+      "start": 583.585,
+      "end": 584.718,
+      "text": "[Cricket]\nGramma's shovel."
+    },
+    {
+      "start": 584.753,
+      "end": 586.52,
+      "text": "There you go."
+    },
+    {
+      "start": 586.555,
+      "end": 589.423,
+      "text": "-Don't you see, Cricket,\nthis must be--\n-A warning!"
+    },
+    {
+      "start": 589.458,
+      "end": 591.558,
+      "text": "Sign along the dotted line."
+    },
+    {
+      "start": 591.593,
+      "end": 592.693,
+      "text": "Gramma, stop!"
+    },
+    {
+      "start": 592.728,
+      "end": 595.395,
+      "text": "We're here to save the farm!"
+    },
+    {
+      "start": 595.431,
+      "end": 597.364,
+      "text": "Huh?\nWhat are you talking about?"
+    },
+    {
+      "start": 597.399,
+      "end": 599.433,
+      "text": "It's just like\nin your stories, Gramma."
+    },
+    {
+      "start": 599.468,
+      "end": 600.801,
+      "text": "Every generation,\nthe kids have to stop"
+    },
+    {
+      "start": 600.836,
+      "end": 602.769,
+      "text": "the old folks\nfrom giving up on this place."
+    },
+    {
+      "start": 602.805,
+      "end": 605.605,
+      "text": "Yeah, Gramma, the stuff\nin the box isn't the treasure."
+    },
+    {
+      "start": 605.641,
+      "end": 607.441,
+      "text": "The farm is."
+    },
+    {
+      "start": 607.476,
+      "end": 609.676,
+      "text": "Ugh, please,\nthis junky old house?"
+    },
+    {
+      "start": 609.712,
+      "end": 613.346,
+      "text": "It's better off being replaced\nby a spa. For dogs."
+    },
+    {
+      "start": 613.382,
+      "end": 616.55,
+      "text": "So! Back to signing\nthat contract."
+    },
+    {
+      "start": 616.585,
+      "end": 618.685,
+      "text": "No. The kids are right."
+    },
+    {
+      "start": 618.721,
+      "end": 621.488,
+      "text": "This land belongs to the Greens\nnow and forever!"
+    },
+    {
+      "start": 621.523,
+      "end": 623.39,
+      "text": "Which means\nyou're trespassing."
+    },
+    {
+      "start": 623.425,
+      "end": 624.491,
+      "text": "That's right."
+    },
+    {
+      "start": 624.526,
+      "end": 625.759,
+      "text": "-What? Ahh!\n-Ah!"
+    },
+    {
+      "start": 625.794,
+      "end": 627.461,
+      "text": "Don! Defense mode!"
+    },
+    {
+      "start": 627.496,
+      "end": 629.696,
+      "text": "[whirs] You haven't seen\nthe last of-- ow!"
+    },
+    {
+      "start": 629.732,
+      "end": 630.831,
+      "text": "-And stay out!\n-[laughs]"
+    },
+    {
+      "start": 630.866,
+      "end": 633.5,
+      "text": "We did it!\nThe farm is saved!"
+    },
+    {
+      "start": 633.535,
+      "end": 636.636,
+      "text": "Almost. There's still\none last thing we gotta do."
+    },
+    {
+      "start": 636.672,
+      "end": 638.772,
+      "text": "[Cricket]\nWhat do you think, Gramma?"
+    },
+    {
+      "start": 638.807,
+      "end": 640.64,
+      "text": "Looks like treasure to me."
+    },
+    {
+      "start": 643.512,
+      "end": 646.78,
+      "text": "The Green family legacy\nis secure once again."
+    },
+    {
+      "start": 646.815,
+      "end": 649.616,
+      "text": "Hey, You guys looking\nfor the family treasure?"
+    },
+    {
+      "start": 649.651,
+      "end": 650.751,
+      "text": "Mind if I join the hunt?"
+    },
+    {
+      "start": 650.786,
+      "end": 652.419,
+      "text": "Sorry, Dad,\nwe already found it."
+    },
+    {
+      "start": 652.454,
+      "end": 653.553,
+      "text": "And solved all the riddles."
+    },
+    {
+      "start": 653.589,
+      "end": 655.822,
+      "text": "-The treasure was\nthe farm all along.\n-Aw."
+    }
+  ],
+  "ending_song": []
+}

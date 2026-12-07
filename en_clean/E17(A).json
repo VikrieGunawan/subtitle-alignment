@@ -1,0 +1,1551 @@
+{
+  "tag": "E17(A)",
+  "mp4": "/run/media/vkrgnwn/New Volume/Film/TV Series/Non-Subtitle/Big City Greens/E17(A) - Tilly Tour.mp4",
+  "duration": 660.202,
+  "type": 1,
+  "opening_theme": [
+    {
+      "start": 1.2,
+      "end": 4.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "<i>♪ One, two, three, four! ♪</i>"
+    },
+    {
+      "start": 15.15,
+      "end": 19.0,
+      "text": "<i>♪ La la la la,\nla la la la ♪</i>"
+    },
+    {
+      "start": 22.3,
+      "end": 25.3,
+      "text": "<i>♪ La la la la ♪</i>"
+    },
+    {
+      "start": 25.35,
+      "end": 28.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    }
+  ],
+  "body_cues": [
+    {
+      "start": 31.0,
+      "end": 32.502,
+      "text": "[chicken squawks]"
+    },
+    {
+      "start": 34.504,
+      "end": 36.135,
+      "text": "[Gramma humming]"
+    },
+    {
+      "start": 37.967,
+      "end": 39.969,
+      "text": "I'm done decorating my cookies."
+    },
+    {
+      "start": 39.969,
+      "end": 41.431,
+      "text": "Sweet, but dangerous."
+    },
+    {
+      "start": 41.431,
+      "end": 42.852,
+      "text": "Like me!"
+    },
+    {
+      "start": 42.852,
+      "end": 44.554,
+      "text": "How are yours\ncoming along, sweetie?"
+    },
+    {
+      "start": 44.554,
+      "end": 46.936,
+      "text": "One for the cookie,\none for me."
+    },
+    {
+      "start": 46.936,
+      "end": 49.228,
+      "text": "One for the cookie,\none for me."
+    },
+    {
+      "start": 49.228,
+      "end": 51.32,
+      "text": "[Tilly]\nOne for the cookie,\none for me."
+    },
+    {
+      "start": 51.32,
+      "end": 52.562,
+      "text": "-One for the...\n-Tilly!"
+    },
+    {
+      "start": 52.562,
+      "end": 54.944,
+      "text": "Sorry, Gramma!\nI was just finishing up!"
+    },
+    {
+      "start": 54.944,
+      "end": 56.486,
+      "text": "[gulp]\nAhh..."
+    },
+    {
+      "start": 56.486,
+      "end": 59.158,
+      "text": "I present to you--\nthe Statue of Responsibility,"
+    },
+    {
+      "start": 59.158,
+      "end": 60.62,
+      "text": "and Big Bank Tower."
+    },
+    {
+      "start": 60.62,
+      "end": 63.032,
+      "text": "What the heck\nkinda cookies are those?"
+    },
+    {
+      "start": 63.032,
+      "end": 65.625,
+      "text": "They're the most famous\nlandmarks in Big City."
+    },
+    {
+      "start": 65.625,
+      "end": 68.708,
+      "text": "You've lived here forever.\nYou must recognize them!"
+    },
+    {
+      "start": 68.708,
+      "end": 70.67,
+      "text": "I don't need\nto recognize them."
+    },
+    {
+      "start": 70.67,
+      "end": 74.083,
+      "text": "I want nothing to do with\nthis terrible city!"
+    },
+    {
+      "start": 74.083,
+      "end": 75.424,
+      "text": "Gramma, [munches]"
+    },
+    {
+      "start": 75.424,
+      "end": 77.256,
+      "text": "the only thing\nbetter than [munches]"
+    },
+    {
+      "start": 77.256,
+      "end": 78.508,
+      "text": "the cookies in Big City,"
+    },
+    {
+      "start": 78.508,
+      "end": 80.85,
+      "text": "[chomps]"
+    },
+    {
+      "start": 80.85,
+      "end": 82.261,
+      "text": "is Big City itself!"
+    },
+    {
+      "start": 82.261,
+      "end": 83.513,
+      "text": "[gulps] Ahh!"
+    },
+    {
+      "start": 83.513,
+      "end": 85.264,
+      "text": "If you just got out there\nand saw it,"
+    },
+    {
+      "start": 85.264,
+      "end": 86.055,
+      "text": "I know you'd love it."
+    },
+    {
+      "start": 86.055,
+      "end": 87.436,
+      "text": "Blech! No I won't!"
+    },
+    {
+      "start": 87.436,
+      "end": 88.648,
+      "text": "Come on, Gramma!"
+    },
+    {
+      "start": 88.648,
+      "end": 90.399,
+      "text": "I'm taking you\non a Big City Tour!"
+    },
+    {
+      "start": 90.399,
+      "end": 91.4,
+      "text": "Aah!"
+    },
+    {
+      "start": 91.4,
+      "end": 93.062,
+      "text": "[TV]<i> Welcome back to...</i>"
+    },
+    {
+      "start": 93.062,
+      "end": 95.234,
+      "text": "<i> Dogs With Shoes On!</i>"
+    },
+    {
+      "start": 95.234,
+      "end": 98.067,
+      "text": "Ha! Dogs don't wear shoes!\nThey're not people!"
+    },
+    {
+      "start": 98.067,
+      "end": 99.158,
+      "text": "Silly dogs."
+    },
+    {
+      "start": 99.158,
+      "end": 100.99,
+      "text": "[chuckles]\nIt's true what they say."
+    },
+    {
+      "start": 100.99,
+      "end": 102.411,
+      "text": "TV just keeps gettin' better!"
+    },
+    {
+      "start": 102.411,
+      "end": 104.614,
+      "text": "<i> [barking] [whining]</i>"
+    },
+    {
+      "start": 104.614,
+      "end": 107.076,
+      "text": "[sighs] Truly a golden age."
+    },
+    {
+      "start": 107.076,
+      "end": 109.248,
+      "text": "-Big City Tour!\nBig City Tour!\n-Let go of me!"
+    },
+    {
+      "start": 109.248,
+      "end": 110.419,
+      "text": "Hey,\nwhere you guys goin'?"
+    },
+    {
+      "start": 110.419,
+      "end": 112.171,
+      "text": "I'm taking Gramma\ninto the city."
+    },
+    {
+      "start": 112.171,
+      "end": 113.252,
+      "text": "No, you ain't!"
+    },
+    {
+      "start": 113.252,
+      "end": 114.794,
+      "text": "Anyway, don't wait up, bye!"
+    },
+    {
+      "start": 114.794,
+      "end": 116.255,
+      "text": "Bye!"
+    },
+    {
+      "start": 116.255,
+      "end": 117.256,
+      "text": "That's real nice\nof your sister."
+    },
+    {
+      "start": 117.256,
+      "end": 118.507,
+      "text": "Ma could use the fresh air."
+    },
+    {
+      "start": 118.507,
+      "end": 121.09,
+      "text": "Hmm... So, Dad!"
+    },
+    {
+      "start": 121.09,
+      "end": 122.301,
+      "text": "Now that the\nwomen-folk are gone,"
+    },
+    {
+      "start": 122.301,
+      "end": 123.683,
+      "text": "what are the men\ngonna do?"
+    },
+    {
+      "start": 123.683,
+      "end": 127.056,
+      "text": "Oh, I think\nI've got an idea!"
+    },
+    {
+      "start": 127.056,
+      "end": 128.347,
+      "text": "With Gramma out of the house,"
+    },
+    {
+      "start": 128.347,
+      "end": 131.14,
+      "text": "I finally got a chance\nto remodel her old bathroom!"
+    },
+    {
+      "start": 131.14,
+      "end": 132.521,
+      "text": "She's such a grump!"
+    },
+    {
+      "start": 132.521,
+      "end": 134.103,
+      "text": "She'd never\nlet me mess with it!"
+    },
+    {
+      "start": 135.444,
+      "end": 137.446,
+      "text": "Oh, my gravy."
+    },
+    {
+      "start": 137.446,
+      "end": 139.909,
+      "text": "[Bill sighs]\nNo more leaky sinks."
+    },
+    {
+      "start": 139.909,
+      "end": 141.2,
+      "text": "No more rusty water."
+    },
+    {
+      "start": 144.153,
+      "end": 146.656,
+      "text": "Bill Green,\nyou've got your work\ncut out for ya."
+    },
+    {
+      "start": 146.656,
+      "end": 149.749,
+      "text": "Cricket Green, you've also\ngot your work cut out for ya."
+    },
+    {
+      "start": 149.749,
+      "end": 151.04,
+      "text": "Uhh..."
+    },
+    {
+      "start": 151.04,
+      "end": 152.501,
+      "text": "Don't worry, Gramma."
+    },
+    {
+      "start": 152.501,
+      "end": 155.334,
+      "text": "Everyone loves Big City\nonce they've experienced it."
+    },
+    {
+      "start": 155.334,
+      "end": 158.297,
+      "text": "Ugh! I'm experiencing it\nright now. It stinks!"
+    },
+    {
+      "start": 158.297,
+      "end": 160.76,
+      "text": "You might feel different\nafter I show you..."
+    },
+    {
+      "start": 160.76,
+      "end": 163.092,
+      "text": "Our first stop\non the Big City tour,"
+    },
+    {
+      "start": 163.092,
+      "end": 165.344,
+      "text": "The Statue of\nResponsibility."
+    },
+    {
+      "start": 165.344,
+      "end": 167.767,
+      "text": "Meh. It's just like\nany other dumb statue."
+    },
+    {
+      "start": 167.767,
+      "end": 170.059,
+      "text": "The Silverway Bridge!"
+    },
+    {
+      "start": 170.059,
+      "end": 172.141,
+      "text": "It's just like\nany other dumb bridge."
+    },
+    {
+      "start": 172.141,
+      "end": 174.443,
+      "text": "-The Big City\nSymphony Orchestra?\n-[singing]"
+    },
+    {
+      "start": 174.443,
+      "end": 175.735,
+      "text": "They're outta tune!"
+    },
+    {
+      "start": 175.735,
+      "end": 176.946,
+      "text": "-[guitar twang]\n-Hmm!"
+    },
+    {
+      "start": 176.946,
+      "end": 178.487,
+      "text": "[Tilly]<i> Our last stop--</i>"
+    },
+    {
+      "start": 178.487,
+      "end": 180.239,
+      "text": "<i> Big Bank Tower!</i>"
+    },
+    {
+      "start": 180.239,
+      "end": 184.283,
+      "text": "Wow! Everything looks\nso small from up here!"
+    },
+    {
+      "start": 184.283,
+      "end": 186.115,
+      "text": "Sure is windy,\nright, Gramma?"
+    },
+    {
+      "start": 187.617,
+      "end": 190.289,
+      "text": "You seen one small thing,\nyou seen 'em all."
+    },
+    {
+      "start": 190.289,
+      "end": 193.542,
+      "text": "Well, there's more\nto this place than\njust the view."
+    },
+    {
+      "start": 193.542,
+      "end": 196.205,
+      "text": "Did you know that\nThe Big Bank Tower\nwas built--"
+    },
+    {
+      "start": 196.205,
+      "end": 197.757,
+      "text": "I know\nwhen it was built!"
+    },
+    {
+      "start": 197.757,
+      "end": 200.509,
+      "text": "I remember when they\ndestroyed acres of farmland"
+    },
+    {
+      "start": 200.509,
+      "end": 203.052,
+      "text": "to put up this hunk of junk!"
+    },
+    {
+      "start": 203.052,
+      "end": 206.175,
+      "text": "I remember when they put up\nall these hunks of junk!"
+    },
+    {
+      "start": 206.175,
+      "end": 208.557,
+      "text": "[Gramma]<i> I was livin'\nmy idyllic country life,</i>"
+    },
+    {
+      "start": 208.557,
+      "end": 210.179,
+      "text": "<i> when all of the sudden</i>"
+    },
+    {
+      "start": 210.179,
+      "end": 213.142,
+      "text": "<i> the land was infested\nby this horrible city!</i>"
+    },
+    {
+      "start": 213.142,
+      "end": 217.186,
+      "text": "-[cacophony]\n-[Gramma] Nooo!"
+    },
+    {
+      "start": 217.186,
+      "end": 219.398,
+      "text": "I liked this land\nthe way it was,"
+    },
+    {
+      "start": 219.398,
+      "end": 221.36,
+      "text": "before Big City moved in."
+    },
+    {
+      "start": 221.36,
+      "end": 223.733,
+      "text": "These places might\nbe important to other people,"
+    },
+    {
+      "start": 223.733,
+      "end": 225.364,
+      "text": "but they aren't important to me!"
+    },
+    {
+      "start": 227.576,
+      "end": 229.328,
+      "text": "You're right, Gramma."
+    },
+    {
+      "start": 229.328,
+      "end": 230.95,
+      "text": "These places\naren't important,"
+    },
+    {
+      "start": 230.95,
+      "end": 233.292,
+      "text": "but let me show you\nsome places that are!"
+    },
+    {
+      "start": 233.292,
+      "end": 234.413,
+      "text": "-Come on!\n-Gah!"
+    },
+    {
+      "start": 234.413,
+      "end": 236.005,
+      "text": "[Bill]<i> All right, Cricket.</i>"
+    },
+    {
+      "start": 236.005,
+      "end": 237.957,
+      "text": "Now, where\nshould we start."
+    },
+    {
+      "start": 237.957,
+      "end": 239.749,
+      "text": "The shower's\nalways leakin',"
+    },
+    {
+      "start": 239.749,
+      "end": 242.171,
+      "text": "but the plaster\ncould use patchin'."
+    },
+    {
+      "start": 242.171,
+      "end": 243.302,
+      "text": "Well, enough\nchitty-chitty chattin',"
+    },
+    {
+      "start": 243.302,
+      "end": 244.303,
+      "text": "Let's get to work!"
+    },
+    {
+      "start": 244.303,
+      "end": 245.805,
+      "text": "Bye-bye, leaky pipe!"
+    },
+    {
+      "start": 245.805,
+      "end": 246.806,
+      "text": "Cricket, no!"
+    },
+    {
+      "start": 246.806,
+      "end": 248.257,
+      "text": "That's not how you--"
+    },
+    {
+      "start": 248.257,
+      "end": 249.428,
+      "text": "Yah!"
+    },
+    {
+      "start": 249.428,
+      "end": 250.72,
+      "text": "[gurgling]"
+    },
+    {
+      "start": 250.72,
+      "end": 252.261,
+      "text": "Hold on, Boy! I got--"
+    },
+    {
+      "start": 252.261,
+      "end": 253.853,
+      "text": "Whoa! [grunts]"
+    },
+    {
+      "start": 253.853,
+      "end": 255.855,
+      "text": "[gurgling]"
+    },
+    {
+      "start": 255.855,
+      "end": 257.226,
+      "text": "Yah! [grunts]"
+    },
+    {
+      "start": 257.226,
+      "end": 259.108,
+      "text": "You think water\ncan stop me?!"
+    },
+    {
+      "start": 259.108,
+      "end": 260.269,
+      "text": "I'm Cricket Green!"
+    },
+    {
+      "start": 260.269,
+      "end": 262.271,
+      "text": "Master of the elements!"
+    },
+    {
+      "start": 262.271,
+      "end": 265.825,
+      "text": "[grunting]\nI did it!"
+    },
+    {
+      "start": 265.825,
+      "end": 266.906,
+      "text": "[rattling]"
+    },
+    {
+      "start": 266.906,
+      "end": 267.907,
+      "text": "[screaming]"
+    },
+    {
+      "start": 269.448,
+      "end": 271.24,
+      "text": "Oh no! The water's rising!"
+    },
+    {
+      "start": 271.24,
+      "end": 272.281,
+      "text": "What should we do, Dad?"
+    },
+    {
+      "start": 272.281,
+      "end": 274.243,
+      "text": "[gurgling]"
+    },
+    {
+      "start": 274.243,
+      "end": 275.454,
+      "text": "You're a genius!"
+    },
+    {
+      "start": 275.454,
+      "end": 276.916,
+      "text": "We'll<i> eat</i> the water!"
+    },
+    {
+      "start": 276.916,
+      "end": 278.417,
+      "text": "[grunting]"
+    },
+    {
+      "start": 278.417,
+      "end": 280.209,
+      "text": "[muffled] Cricket!"
+    },
+    {
+      "start": 280.209,
+      "end": 281.671,
+      "text": "Tilly, I'm tellin' ya,"
+    },
+    {
+      "start": 281.671,
+      "end": 283.502,
+      "text": "no matter where\nwe go on this tour,"
+    },
+    {
+      "start": 283.502,
+      "end": 285.094,
+      "text": "I ain't gonna like it."
+    },
+    {
+      "start": 285.094,
+      "end": 286.635,
+      "text": "That was the old tour."
+    },
+    {
+      "start": 286.635,
+      "end": 288.678,
+      "text": "Now, we're on\nthe Tilly Tour!"
+    },
+    {
+      "start": 288.678,
+      "end": 290.349,
+      "text": "I'm gonna show you\nall the things"
+    },
+    {
+      "start": 290.349,
+      "end": 292.261,
+      "text": "that are meaningful to me\nin this city."
+    },
+    {
+      "start": 292.261,
+      "end": 294.643,
+      "text": "Our first stop\nis a real humdinger."
+    },
+    {
+      "start": 294.643,
+      "end": 296.645,
+      "text": "[train whistle]"
+    },
+    {
+      "start": 298.267,
+      "end": 299.438,
+      "text": "I hate this!"
+    },
+    {
+      "start": 299.438,
+      "end": 301.861,
+      "text": "It's too dang loud here,\nTilly!"
+    },
+    {
+      "start": 301.861,
+      "end": 305.654,
+      "text": "Exactly!\nThe noise drives people away!"
+    },
+    {
+      "start": 305.654,
+      "end": 307.486,
+      "text": "Makin' it the perfect\nenvironment"
+    },
+    {
+      "start": 307.486,
+      "end": 310.74,
+      "text": "to observe the rarest city\ncreature of all."
+    },
+    {
+      "start": 310.74,
+      "end": 311.741,
+      "text": "[whistles]"
+    },
+    {
+      "start": 311.741,
+      "end": 314.163,
+      "text": "[purring, meows]"
+    },
+    {
+      "start": 314.163,
+      "end": 316.916,
+      "text": "What? Tilly, that's just\nan old alley cat."
+    },
+    {
+      "start": 316.916,
+      "end": 319.628,
+      "text": "-Is that really what\nyou dragged me here to-- oh!\n-[meows, squeaks]"
+    },
+    {
+      "start": 319.628,
+      "end": 320.96,
+      "text": "[Gramma] Oh my!"
+    },
+    {
+      "start": 320.96,
+      "end": 323.332,
+      "text": "Oh! Ohh!"
+    },
+    {
+      "start": 323.332,
+      "end": 325.384,
+      "text": "Tilly! What am I\nlookin' at?!"
+    },
+    {
+      "start": 325.384,
+      "end": 327.546,
+      "text": "This, is a \"cratigeon.\""
+    },
+    {
+      "start": 327.546,
+      "end": 329.178,
+      "text": "She likes peanuts."
+    },
+    {
+      "start": 329.178,
+      "end": 331.14,
+      "text": "[Tilly] Half cat, half rat,"
+    },
+    {
+      "start": 331.14,
+      "end": 334.393,
+      "text": "half pigeon,\nand who knows what else."
+    },
+    {
+      "start": 334.393,
+      "end": 335.474,
+      "text": "[grunting]"
+    },
+    {
+      "start": 335.474,
+      "end": 339.308,
+      "text": "-Aww... it reproduced!\n-Wowie..."
+    },
+    {
+      "start": 339.308,
+      "end": 342.111,
+      "text": "That ain't nothing you'd\never see in farm country."
+    },
+    {
+      "start": 342.111,
+      "end": 343.192,
+      "text": "Yup!"
+    },
+    {
+      "start": 343.192,
+      "end": 344.944,
+      "text": "Only in Big City!"
+    },
+    {
+      "start": 344.944,
+      "end": 347.526,
+      "text": "I bet the boys are sorry\nthey missed this!"
+    },
+    {
+      "start": 347.526,
+      "end": 351.32,
+      "text": "Yeah! They're probably still\non the couch watching TV."
+    },
+    {
+      "start": 354.864,
+      "end": 356.866,
+      "text": "The next stop\non the Tilly Tour"
+    },
+    {
+      "start": 356.866,
+      "end": 359.578,
+      "text": "is my favorite statue\nin the whole city."
+    },
+    {
+      "start": 359.578,
+      "end": 360.96,
+      "text": "Hmm..."
+    },
+    {
+      "start": 360.96,
+      "end": 363.422,
+      "text": "It just looks like\nanother boring statue."
+    },
+    {
+      "start": 363.422,
+      "end": 364.463,
+      "text": "Hold on, Gramma."
+    },
+    {
+      "start": 364.463,
+      "end": 365.464,
+      "text": "Watch this!"
+    },
+    {
+      "start": 370.379,
+      "end": 371.971,
+      "text": "Pretty neat, huh?"
+    },
+    {
+      "start": 371.971,
+      "end": 374.013,
+      "text": "[gasps]\nOh, my goodness gracious!"
+    },
+    {
+      "start": 374.013,
+      "end": 375.014,
+      "text": "He moves!"
+    },
+    {
+      "start": 375.014,
+      "end": 376.185,
+      "text": "Tilly, did you see that?!"
+    },
+    {
+      "start": 376.185,
+      "end": 377.186,
+      "text": "Oh, pay attention!"
+    },
+    {
+      "start": 379.648,
+      "end": 381.39,
+      "text": "Aw, he stopped!"
+    },
+    {
+      "start": 381.39,
+      "end": 382.351,
+      "text": "Sorry, Gramma."
+    },
+    {
+      "start": 382.351,
+      "end": 384.393,
+      "text": "That's all one\nquarter can buy."
+    },
+    {
+      "start": 384.393,
+      "end": 385.444,
+      "text": "One quarter?"
+    },
+    {
+      "start": 385.444,
+      "end": 387.066,
+      "text": "Leave it to me, Tilly!"
+    },
+    {
+      "start": 389.278,
+      "end": 390.609,
+      "text": "Ha! Wowie!"
+    },
+    {
+      "start": 390.609,
+      "end": 392.491,
+      "text": "We're gonna be here\nfor a while."
+    },
+    {
+      "start": 392.491,
+      "end": 394.994,
+      "text": "-Now, dance, corporal, dance!\n-[moans]"
+    },
+    {
+      "start": 394.994,
+      "end": 397.496,
+      "text": "[grunting]"
+    },
+    {
+      "start": 399.748,
+      "end": 401.58,
+      "text": "-[gasps, coughs]\n-[gasps]"
+    },
+    {
+      "start": 401.58,
+      "end": 403.622,
+      "text": "Cricket,\nthis might be it for us."
+    },
+    {
+      "start": 403.622,
+      "end": 405.464,
+      "text": "Before we go,\nI have to tell you somethin'."
+    },
+    {
+      "start": 405.464,
+      "end": 407.716,
+      "text": "[gasps] When you were a baby,\nI gave you soda once!"
+    },
+    {
+      "start": 407.716,
+      "end": 409.418,
+      "text": "I've got somethin'\nto say, too, Dad!"
+    },
+    {
+      "start": 409.418,
+      "end": 410.509,
+      "text": "I'm sorry,\nI never told you,"
+    },
+    {
+      "start": 410.509,
+      "end": 411.801,
+      "text": "but I was the one\nwho broke your--"
+    },
+    {
+      "start": 411.801,
+      "end": 413.012,
+      "text": "[gurgles]"
+    },
+    {
+      "start": 417.226,
+      "end": 418.227,
+      "text": "You broke what now?"
+    },
+    {
+      "start": 418.227,
+      "end": 419.228,
+      "text": "Nope. Moment's gone."
+    },
+    {
+      "start": 419.228,
+      "end": 420.229,
+      "text": "Maybe next time, Dad."
+    },
+    {
+      "start": 420.229,
+      "end": 422.811,
+      "text": "[clock chiming]"
+    },
+    {
+      "start": 422.811,
+      "end": 424.894,
+      "text": "Oh no!\nIs it four already?!"
+    },
+    {
+      "start": 424.894,
+      "end": 426.485,
+      "text": "The bathroom\nis in shambles!"
+    },
+    {
+      "start": 426.485,
+      "end": 428.607,
+      "text": "Gramma's be back at five\nfor her night bath!"
+    },
+    {
+      "start": 428.607,
+      "end": 430.819,
+      "text": "She's gonna kill us\nwhen she sees this mess!"
+    },
+    {
+      "start": 430.819,
+      "end": 432.701,
+      "text": "She wouldn't even let me\nfix the bathroom!"
+    },
+    {
+      "start": 432.701,
+      "end": 434.864,
+      "text": "What's she gonna say when\nshe sees we destroyed it?!"
+    },
+    {
+      "start": 434.864,
+      "end": 437.246,
+      "text": "Dad! Get a hold of yourself!\nWe got an hour."
+    },
+    {
+      "start": 437.246,
+      "end": 439.999,
+      "text": "What can't two Greens\nand a toolbox do in an hour?"
+    },
+    {
+      "start": 439.999,
+      "end": 441.45,
+      "text": "Cricket,\nthere's a lot of things"
+    },
+    {
+      "start": 441.45,
+      "end": 443.042,
+      "text": "we can't do in an hour!\n[yelps]"
+    },
+    {
+      "start": 443.042,
+      "end": 444.333,
+      "text": "That's because\nyou're thinkin'."
+    },
+    {
+      "start": 444.333,
+      "end": 445.544,
+      "text": "We don't have\ntime to think!"
+    },
+    {
+      "start": 445.544,
+      "end": 448.047,
+      "text": "With my youthful energy\nand your girthy power,"
+    },
+    {
+      "start": 448.047,
+      "end": 449.338,
+      "text": "we can do anything!"
+    },
+    {
+      "start": 449.338,
+      "end": 450.92,
+      "text": "Now, move!\nMove! Move!"
+    },
+    {
+      "start": 450.92,
+      "end": 451.921,
+      "text": "You're right!"
+    },
+    {
+      "start": 451.921,
+      "end": 453.422,
+      "text": "Let's fix\nthis bathroom!"
+    },
+    {
+      "start": 453.422,
+      "end": 454.843,
+      "text": "[both screaming]"
+    },
+    {
+      "start": 454.843,
+      "end": 456.345,
+      "text": "You know, Tilly,"
+    },
+    {
+      "start": 456.345,
+      "end": 458.347,
+      "text": "maybe I didn't give\nthis city enough credit."
+    },
+    {
+      "start": 458.347,
+      "end": 460.559,
+      "text": "I've seen some pretty\namazing things today."
+    },
+    {
+      "start": 460.559,
+      "end": 462.061,
+      "text": "Well, hold on\nto your hat,"
+    },
+    {
+      "start": 462.061,
+      "end": 464.643,
+      "text": "because I've saved\nthe best for last!"
+    },
+    {
+      "start": 464.643,
+      "end": 466.475,
+      "text": "Ooh, a hotel."
+    },
+    {
+      "start": 466.475,
+      "end": 467.526,
+      "text": "Wait, what?"
+    },
+    {
+      "start": 467.526,
+      "end": 469.778,
+      "text": "Tilly,\nwhere the heck are we?"
+    },
+    {
+      "start": 469.778,
+      "end": 472.691,
+      "text": "<i> This</i> is your favorite stop\non the Tilly Tour?"
+    },
+    {
+      "start": 472.691,
+      "end": 474.403,
+      "text": "Over here, Gramma!"
+    },
+    {
+      "start": 477.076,
+      "end": 478.077,
+      "text": "Huh?"
+    },
+    {
+      "start": 479.118,
+      "end": 480.329,
+      "text": "[Tilly] Behold!"
+    },
+    {
+      "start": 480.329,
+      "end": 482.871,
+      "text": "The hotel's inner workings!"
+    },
+    {
+      "start": 482.871,
+      "end": 484.703,
+      "text": "What in the world?"
+    },
+    {
+      "start": 484.703,
+      "end": 487.626,
+      "text": "Tilly-ball!"
+    },
+    {
+      "start": 487.626,
+      "end": 492.461,
+      "text": "It's like floating on a hot,\n800-thread-count cloud."
+    },
+    {
+      "start": 492.461,
+      "end": 494.303,
+      "text": "[grunts]"
+    },
+    {
+      "start": 494.303,
+      "end": 496.505,
+      "text": "Ooo!"
+    },
+    {
+      "start": 496.505,
+      "end": 497.967,
+      "text": "Yeah, Gramma."
+    },
+    {
+      "start": 497.967,
+      "end": 501.51,
+      "text": "Let the weight\nof the world\nmelt off ya."
+    },
+    {
+      "start": 501.51,
+      "end": 503.642,
+      "text": "This is incredible."
+    },
+    {
+      "start": 503.642,
+      "end": 506.185,
+      "text": "I've never felt this relaxed."
+    },
+    {
+      "start": 506.185,
+      "end": 509.108,
+      "text": "Well, if you think\n<i> this</i> is good,"
+    },
+    {
+      "start": 509.108,
+      "end": 511.32,
+      "text": "wait till you see\nwhat's next."
+    },
+    {
+      "start": 511.32,
+      "end": 513.322,
+      "text": "[rock music playing]"
+    },
+    {
+      "start": 521.7,
+      "end": 524.623,
+      "text": "-Yeah! [laughing]\n-[giggling]"
+    },
+    {
+      "start": 524.623,
+      "end": 526.956,
+      "text": "[both laughing]"
+    },
+    {
+      "start": 526.956,
+      "end": 528.747,
+      "text": "[both] Watch out!"
+    },
+    {
+      "start": 528.747,
+      "end": 529.748,
+      "text": "[Gramma] Aah!"
+    },
+    {
+      "start": 529.748,
+      "end": 531.63,
+      "text": "[both groaning]"
+    },
+    {
+      "start": 531.63,
+      "end": 533.632,
+      "text": "Hey! You aren't\nsupposed to be in here!"
+    },
+    {
+      "start": 533.632,
+      "end": 535.384,
+      "text": "You two are\nin big trouble!"
+    },
+    {
+      "start": 535.384,
+      "end": 536.545,
+      "text": "Come on, Tilly!"
+    },
+    {
+      "start": 536.545,
+      "end": 537.716,
+      "text": "Hey! Get back here!"
+    },
+    {
+      "start": 537.716,
+      "end": 540.599,
+      "text": "Gramma, maybe we should\nturn ourselves in."
+    },
+    {
+      "start": 540.599,
+      "end": 542.551,
+      "text": "Just when it's\ngetting good? Ha!"
+    },
+    {
+      "start": 542.551,
+      "end": 544.643,
+      "text": "-[Tilly whimpering]\n-Come on! This way!"
+    },
+    {
+      "start": 544.643,
+      "end": 546.355,
+      "text": "[grunting]"
+    },
+    {
+      "start": 547.686,
+      "end": 549.398,
+      "text": "Excuse me!\nDid you see a little girl"
+    },
+    {
+      "start": 549.398,
+      "end": 551.52,
+      "text": "and an old woman\nrun past here?"
+    },
+    {
+      "start": 551.52,
+      "end": 552.521,
+      "text": "Thanks!"
+    },
+    {
+      "start": 552.521,
+      "end": 554.483,
+      "text": "Wait..."
+    },
+    {
+      "start": 554.483,
+      "end": 556.235,
+      "text": "Ah-ha! Oh!"
+    },
+    {
+      "start": 556.235,
+      "end": 558.067,
+      "text": "[clears throat]\nI'm so sorry."
+    },
+    {
+      "start": 558.067,
+      "end": 560.369,
+      "text": "Hurry, Tilly.\nWe can escape\nout this window."
+    },
+    {
+      "start": 560.369,
+      "end": 563.242,
+      "text": "Stop! I'm not letting you\nget away so easy!"
+    },
+    {
+      "start": 563.242,
+      "end": 564.373,
+      "text": "[grunts]"
+    },
+    {
+      "start": 564.373,
+      "end": 566.875,
+      "text": "[both scream, grunt]"
+    },
+    {
+      "start": 566.875,
+      "end": 567.997,
+      "text": "[both gasp]"
+    },
+    {
+      "start": 567.997,
+      "end": 568.998,
+      "text": "Dead end!"
+    },
+    {
+      "start": 568.998,
+      "end": 572.081,
+      "text": "I'm invoking Hotel Law!"
+    },
+    {
+      "start": 572.081,
+      "end": 573.632,
+      "text": "You're under arrest!"
+    },
+    {
+      "start": 573.632,
+      "end": 576.385,
+      "text": "Ha! In your dreams!\nYah!"
+    },
+    {
+      "start": 576.385,
+      "end": 578.177,
+      "text": "We're bustin' outta here!"
+    },
+    {
+      "start": 578.177,
+      "end": 579.638,
+      "text": "-Whoo-hoo!\n-I will not rest"
+    },
+    {
+      "start": 579.638,
+      "end": 581.35,
+      "text": "until I bring you\nto justice!"
+    },
+    {
+      "start": 581.35,
+      "end": 583.262,
+      "text": "Ooh!\nIt's my lunch break."
+    },
+    {
+      "start": 583.262,
+      "end": 585.594,
+      "text": "[both laughing]"
+    },
+    {
+      "start": 585.594,
+      "end": 588.017,
+      "text": "Oh! We really\ngave her the slip, huh?"
+    },
+    {
+      "start": 588.017,
+      "end": 590.019,
+      "text": "I am untouchable."
+    },
+    {
+      "start": 590.019,
+      "end": 591.77,
+      "text": "Tilly, thank you\nfor showin'"
+    },
+    {
+      "start": 591.77,
+      "end": 593.983,
+      "text": "your old gramma\na good time\nin the city."
+    },
+    {
+      "start": 593.983,
+      "end": 595.524,
+      "text": "But I still don't get it."
+    },
+    {
+      "start": 595.524,
+      "end": 596.986,
+      "text": "Why are you doin'\nall this for me?"
+    },
+    {
+      "start": 596.986,
+      "end": 599.698,
+      "text": "Because, Gramma, if you just\ngive the city a chance,"
+    },
+    {
+      "start": 599.698,
+      "end": 602.031,
+      "text": "you'll see that\nthere's so much to love!"
+    },
+    {
+      "start": 602.031,
+      "end": 605.534,
+      "text": "-[cat hissing]\n-[police siren]"
+    },
+    {
+      "start": 605.534,
+      "end": 606.785,
+      "text": "I hate to admit it,"
+    },
+    {
+      "start": 606.785,
+      "end": 608.707,
+      "text": "but I couldn't have done\nany of this stuff"
+    },
+    {
+      "start": 608.707,
+      "end": 610.209,
+      "text": "without you\nshowing me the way."
+    },
+    {
+      "start": 610.209,
+      "end": 612.751,
+      "text": "I'm just happy to help."
+    },
+    {
+      "start": 612.751,
+      "end": 614.623,
+      "text": "Now, let's\nget outta here."
+    },
+    {
+      "start": 614.623,
+      "end": 616.675,
+      "text": "Gramma needs\nher night bath."
+    },
+    {
+      "start": 616.675,
+      "end": 618.047,
+      "text": "[grunting]"
+    },
+    {
+      "start": 618.047,
+      "end": 619.718,
+      "text": "[grunting]"
+    },
+    {
+      "start": 619.718,
+      "end": 622.391,
+      "text": "-[grunts]\n-[grunting]"
+    },
+    {
+      "start": 622.391,
+      "end": 624.263,
+      "text": "[both] Phew!"
+    },
+    {
+      "start": 624.263,
+      "end": 625.804,
+      "text": "I can't believe it!"
+    },
+    {
+      "start": 625.804,
+      "end": 626.555,
+      "text": "Yeah, it looks..."
+    },
+    {
+      "start": 628.597,
+      "end": 630.599,
+      "text": "...exactly the same\nas before. Hmm."
+    },
+    {
+      "start": 630.599,
+      "end": 632.441,
+      "text": "Well, it might not be\nany better,"
+    },
+    {
+      "start": 632.441,
+      "end": 633.692,
+      "text": "but at least\nit's not any worse!"
+    },
+    {
+      "start": 633.692,
+      "end": 636.355,
+      "text": "[clock chiming]"
+    },
+    {
+      "start": 636.355,
+      "end": 637.646,
+      "text": "-[gasps] Gramma!\n-[gasps] Ma!"
+    },
+    {
+      "start": 637.646,
+      "end": 640.149,
+      "text": "Hey, lazy bones!\nWe're home!"
+    },
+    {
+      "start": 642.031,
+      "end": 643.782,
+      "text": "Oh, uh, [chuckles]\nhey, Ma!"
+    },
+    {
+      "start": 643.782,
+      "end": 645.154,
+      "text": "How'd you, uh,"
+    },
+    {
+      "start": 645.154,
+      "end": 646.615,
+      "text": "how'd your\nBig City tour go?"
+    },
+    {
+      "start": 646.615,
+      "end": 647.826,
+      "text": "[grunts, chomps]"
+    },
+    {
+      "start": 647.826,
+      "end": 648.827,
+      "text": "[giggles]"
+    },
+    {
+      "start": 648.827,
+      "end": 651.29,
+      "text": "The tour went\njust dandy."
+    },
+    {
+      "start": 651.29,
+      "end": 653.662,
+      "text": "Tilly's got me on a kick\nof tryin' new things."
+    },
+    {
+      "start": 653.662,
+      "end": 654.663,
+      "text": "So you know what?"
+    },
+    {
+      "start": 654.663,
+      "end": 656.835,
+      "text": "After I take my night bath,"
+    },
+    {
+      "start": 656.835,
+      "end": 659.838,
+      "text": "I'll finally let you\nrenovate the bathroom."
+    },
+    {
+      "start": 659.838,
+      "end": 660.759,
+      "text": "How's that sound?"
+    },
+    {
+      "start": 660.759,
+      "end": 662.091,
+      "text": "-Huh?!\n-[spits]"
+    }
+  ],
+  "ending_song": []
+}
