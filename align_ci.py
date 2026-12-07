@@ -334,10 +334,20 @@ def align_episode(ep_data: dict, asr_data: dict, rms_db: np.ndarray):
     return full_cues, stats
 
 
+BATCHES = {
+    "b1": ["E1(A)", "E1(B)", "E2(A)", "E2(B)"],
+    "b2": ["E3(A)", "E3(B)", "E4(A)", "E4(B)"],
+    "b3": ["E5(A)", "E5(B)", "E6(A)", "E6(B)"],
+    "b4": ["E7(A)", "E7(B)", "E8(A)", "E8(B)"],
+    "b5": ["E9(A)", "E9(B)", "E10(A)", "E10(B)"],
+}
+
+
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--tags", nargs="+", required=True)
+    p.add_argument("--batch", choices=sorted(BATCHES.keys()), required=True)
     args = p.parse_args()
+    tags = BATCHES[args.batch]
 
     os.makedirs("asr_cache", exist_ok=True)
     os.makedirs("en_aligned", exist_ok=True)
@@ -346,7 +356,7 @@ def main():
     model = WhisperModel("small.en", device="cpu", compute_type="int8", cpu_threads=4)
     print(f"Loaded small.en in {time.time()-t0:.1f}s", flush=True)
 
-    for tag in args.tags:
+    for tag in tags:
         ep_data = json.load(open(os.path.join("en_clean", f"{tag}.json"), encoding="utf-8"))
         ogg_path = os.path.join("audio", f"{tag}.ogg")
         t1 = time.time()
