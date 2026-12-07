@@ -18,6 +18,7 @@ jobs:
           python-version: "3.11"
       - name: Install dependencies
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install --no-cache-dir faster-whisper numpy
       - name: Run alignment batch
         run: |
