@@ -1,0 +1,1391 @@
+{
+  "tag": "E4(A)",
+  "mp4": "/run/media/vkrgnwn/New Volume/Film/TV Series/Non-Subtitle/Big City Greens/E4(A) - Cricketsitter.mp4",
+  "duration": 660.202,
+  "type": 1,
+  "opening_theme": [
+    {
+      "start": 1.2,
+      "end": 4.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "<i>♪ One, two, three, four! ♪</i>"
+    },
+    {
+      "start": 15.15,
+      "end": 19.0,
+      "text": "<i>♪ La la la la,\nla la la la ♪</i>"
+    },
+    {
+      "start": 22.3,
+      "end": 25.3,
+      "text": "<i>♪ La la la la ♪</i>"
+    },
+    {
+      "start": 25.35,
+      "end": 28.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    }
+  ],
+  "body_cues": [
+    {
+      "start": 31.0,
+      "end": 32.8,
+      "text": "You're going\nto the doctor"
+    },
+    {
+      "start": 32.835,
+      "end": 34.635,
+      "text": "for a checkup,\nand that's that!"
+    },
+    {
+      "start": 34.67,
+      "end": 35.936,
+      "text": "I ain't goin'!"
+    },
+    {
+      "start": 35.971,
+      "end": 38.672,
+      "text": "I don't need\nsome snake-oil salesman"
+    },
+    {
+      "start": 38.707,
+      "end": 43.01,
+      "text": "rubbing cream on me\nand giving me funny pills!"
+    },
+    {
+      "start": 43.045,
+      "end": 45.679,
+      "text": "No, Ma, that's not\nwhat doctors are like today."
+    },
+    {
+      "start": 45.714,
+      "end": 48.749,
+      "text": "They're nice! You'll even\nget a lollypop. It's fun!"
+    },
+    {
+      "start": 48.784,
+      "end": 50.984,
+      "text": "And that's when they\nstick you with the leeches!"
+    },
+    {
+      "start": 51.02,
+      "end": 54.655,
+      "text": "No sirree, there'll be\nno doctors today!"
+    },
+    {
+      "start": 54.69,
+      "end": 57.09,
+      "text": "Not over my healthy body!"
+    },
+    {
+      "start": 57.126,
+      "end": 59.793,
+      "text": "--But, Gramma,\nif you're so healthy,"
+    },
+    {
+      "start": 59.829,
+      "end": 61.862,
+      "text": "why do you groan\nwhen you stand up?"
+    },
+    {
+      "start": 61.897,
+      "end": 64.865,
+      "text": "I ain't groaning,\nI'm growling!"
+    },
+    {
+      "start": 64.9,
+      "end": 67.734,
+      "text": "--Well, off to the doctor's!"
+    },
+    {
+      "start": 69.038,
+      "end": 70.771,
+      "text": "Oh, right,\nmy two kids!"
+    },
+    {
+      "start": 70.806,
+      "end": 72.606,
+      "text": "Can't leave 'em\nat home alone."
+    },
+    {
+      "start": 72.641,
+      "end": 73.907,
+      "text": "I guess I gotta\ncall a sitter."
+    },
+    {
+      "start": 73.943,
+      "end": 75.742,
+      "text": "Aw, Dad, you don't\nneed a sitter."
+    },
+    {
+      "start": 75.778,
+      "end": 77.077,
+      "text": "We can be\nour own babysitter!"
+    },
+    {
+      "start": 77.112,
+      "end": 78.846,
+      "text": "You can trust us.\nOoh, aah."
+    },
+    {
+      "start": 78.881,
+      "end": 81.014,
+      "text": "Forgot I had a bunch\nof rusty nails in my pocket."
+    },
+    {
+      "start": 81.05,
+      "end": 83.817,
+      "text": "- Uh, Tilly.\n-Yes, Papa?"
+    },
+    {
+      "start": 83.853,
+      "end": 86.086,
+      "text": "Watch Cricket and make sure\nnothing bad happens."
+    },
+    {
+      "start": 86.121,
+      "end": 88.055,
+      "text": "I need you to be\nthe big sister today."
+    },
+    {
+      "start": 88.09,
+      "end": 89.69,
+      "text": "I'm counting on you, honey."
+    },
+    {
+      "start": 89.725,
+      "end": 90.991,
+      "text": "--What? Aw!"
+    },
+    {
+      "start": 91.026,
+      "end": 92.759,
+      "text": "Of course\nyou'd pick Tilly."
+    },
+    {
+      "start": 92.795,
+      "end": 94.828,
+      "text": "Always doing\nwhat she's told, meh meh meh."
+    },
+    {
+      "start": 94.864,
+      "end": 96.897,
+      "text": "You will not be\ndisappointed, Papa."
+    },
+    {
+      "start": 96.932,
+      "end": 100.1,
+      "text": "I promise I'll be the best\nbabysitter there ever was!"
+    },
+    {
+      "start": 100.135,
+      "end": 103.07,
+      "text": "I can't imagine\nyou letting me down."
+    },
+    {
+      "start": 103.105,
+      "end": 104.938,
+      "text": "--All right, be good."
+    },
+    {
+      "start": 104.974,
+      "end": 107.741,
+      "text": "Please be good.\nJust please."
+    },
+    {
+      "start": 107.776,
+      "end": 110.878,
+      "text": "Bye, Papa!\nDon't you worry about nothin'."
+    },
+    {
+      "start": 112.948,
+      "end": 114.081,
+      "text": "Hello, sister."
+    },
+    {
+      "start": 114.116,
+      "end": 115.749,
+      "text": "Hello, Cricket."
+    },
+    {
+      "start": 115.784,
+      "end": 118.018,
+      "text": "Are you ready to have\na nice quiet time?"
+    },
+    {
+      "start": 118.053,
+      "end": 119.019,
+      "text": "I am not!"
+    },
+    {
+      "start": 119.054,
+      "end": 120.921,
+      "text": "With Dad and Gramma\nout of the house,"
+    },
+    {
+      "start": 120.956,
+      "end": 122.89,
+      "text": "it's the perfect time\nfor me to scratch"
+    },
+    {
+      "start": 122.925,
+      "end": 125.859,
+      "text": "a few items\noff my bucket list!"
+    },
+    {
+      "start": 125.895,
+      "end": 128.061,
+      "text": "Bucket list? I guess\nit's never too soon"
+    },
+    {
+      "start": 128.097,
+      "end": 130.063,
+      "text": "to start preparing\nfor your passing."
+    },
+    {
+      "start": 130.099,
+      "end": 131.899,
+      "text": "What? No, Tilly, that's dark."
+    },
+    {
+      "start": 131.934,
+      "end": 134.902,
+      "text": "It's a list of everything\nyou can do in or with a bucket."
+    },
+    {
+      "start": 134.937,
+      "end": 138.071,
+      "text": "Bucket skateboarding.\nBucket boxing."
+    },
+    {
+      "start": 138.107,
+      "end": 140.741,
+      "text": "Bucket fireworks\nexplosion extravaganza?"
+    },
+    {
+      "start": 140.776,
+      "end": 142.709,
+      "text": "I don't know\nabout this, Cricket."
+    },
+    {
+      "start": 142.745,
+      "end": 144.912,
+      "text": "I wouldn't want\nto break Papa's trust."
+    },
+    {
+      "start": 144.947,
+      "end": 145.913,
+      "text": "Cricket?"
+    },
+    {
+      "start": 147.783,
+      "end": 150.05,
+      "text": "Don't you think this list\nis a bit reckless?"
+    },
+    {
+      "start": 150.085,
+      "end": 151.652,
+      "text": "Of course it's reckless!"
+    },
+    {
+      "start": 151.687,
+      "end": 152.953,
+      "text": "Why do you think\nwe're doing it now?"
+    },
+    {
+      "start": 152.988,
+      "end": 154.922,
+      "text": "If Dad were here,\nhe'd never let us play"
+    },
+    {
+      "start": 154.957,
+      "end": 157.724,
+      "text": "something like\nbucket-head bowling!"
+    },
+    {
+      "start": 157.76,
+      "end": 161.061,
+      "text": "Uh, this seems like\nthe opposite of what Papa--"
+    },
+    {
+      "start": 163.699,
+      "end": 166.033,
+      "text": "This does not bode well\nfor my babysitting career."
+    },
+    {
+      "start": 166.068,
+      "end": 167.734,
+      "text": "Whee!"
+    },
+    {
+      "start": 167.77,
+      "end": 170.704,
+      "text": "Cricket! I must respectfully\nrequest that you stop!"
+    },
+    {
+      "start": 170.739,
+      "end": 171.939,
+      "text": "--Cricket!"
+    },
+    {
+      "start": 171.974,
+      "end": 174.074,
+      "text": "Can't hear ya\n'cause I'm not listening!"
+    },
+    {
+      "start": 174.109,
+      "end": 176.81,
+      "text": "Aah! Wah!"
+    },
+    {
+      "start": 177.913,
+      "end": 178.979,
+      "text": "Whoa."
+    },
+    {
+      "start": 179.014,
+      "end": 181.048,
+      "text": "Cricket, I am putting\nmy foot down."
+    },
+    {
+      "start": 181.083,
+      "end": 183.016,
+      "text": "You gotta listen to me!"
+    },
+    {
+      "start": 183.052,
+      "end": 185.752,
+      "text": "If stuff's all messed up\nwhen Papa gets back,"
+    },
+    {
+      "start": 185.788,
+      "end": 188.689,
+      "text": "he won't see me\nas the responsible\nyoung woman I am!"
+    },
+    {
+      "start": 188.724,
+      "end": 189.823,
+      "text": "Wait, where'd you go?"
+    },
+    {
+      "start": 189.858,
+      "end": 190.857,
+      "text": "Can't hear ya!"
+    },
+    {
+      "start": 190.893,
+      "end": 193.86,
+      "text": "Doing number 14\non the list."
+    },
+    {
+      "start": 193.896,
+      "end": 195.062,
+      "text": "- Wah!"
+    },
+    {
+      "start": 195.097,
+      "end": 198.632,
+      "text": "Oh, Cricket! I gotta get him\nto listen to me."
+    },
+    {
+      "start": 198.667,
+      "end": 199.866,
+      "text": "What should I do, Saxon?"
+    },
+    {
+      "start": 199.902,
+      "end": 201.802,
+      "text": "If I can't get\na handle on Cricket,"
+    },
+    {
+      "start": 201.837,
+      "end": 204.604,
+      "text": "I'm gonna let Papa down.\nHe'll never trust me again!"
+    },
+    {
+      "start": 204.64,
+      "end": 205.939,
+      "text": "I'll get..."
+    },
+    {
+      "start": 205.975,
+      "end": 207.741,
+      "text": "the disappointed face."
+    },
+    {
+      "start": 207.776,
+      "end": 208.809,
+      "text": "Yeah, that's the one."
+    },
+    {
+      "start": 208.844,
+      "end": 209.977,
+      "text": "Oh, it's uncanny."
+    },
+    {
+      "start": 210.012,
+      "end": 212.779,
+      "text": "But how do I get\nCricket to listen?"
+    },
+    {
+      "start": 212.815,
+      "end": 215.749,
+      "text": "- Scare him!\n-Scare him? Explain."
+    },
+    {
+      "start": 215.784,
+      "end": 217.084,
+      "text": "Remember when the cat"
+    },
+    {
+      "start": 217.119,
+      "end": 218.885,
+      "text": "got himself stuck\nin the dishwasher?"
+    },
+    {
+      "start": 218.921,
+      "end": 220.921,
+      "text": "He sure learned\nhis lesson!"
+    },
+    {
+      "start": 220.956,
+      "end": 223.991,
+      "text": "Nothing scares Dirtbag\nmore than a dirty dish."
+    },
+    {
+      "start": 226.862,
+      "end": 231.665,
+      "text": "I see. I gotta make him\nscared of his bucket list."
+    },
+    {
+      "start": 231.7,
+      "end": 234.968,
+      "text": "Bucket windmill ride,\nall right!"
+    },
+    {
+      "start": 235.004,
+      "end": 237.037,
+      "text": "Aw. Come on,\nyou dang wind."
+    },
+    {
+      "start": 237.072,
+      "end": 238.872,
+      "text": "Propel me to fun!"
+    },
+    {
+      "start": 240.876,
+      "end": 242.709,
+      "text": "Ah, I'm tired."
+    },
+    {
+      "start": 242.745,
+      "end": 243.91,
+      "text": "All right, Miss Brenda,"
+    },
+    {
+      "start": 243.946,
+      "end": 245.912,
+      "text": "we're gonna give Cricket\na little spook,"
+    },
+    {
+      "start": 245.948,
+      "end": 247.748,
+      "text": "just enough\nto get him to listen."
+    },
+    {
+      "start": 247.783,
+      "end": 250.65,
+      "text": "Forgive me."
+    },
+    {
+      "start": 252.921,
+      "end": 256.957,
+      "text": "I think I feel\na breeze start-- aah!"
+    },
+    {
+      "start": 256.992,
+      "end": 259.059,
+      "text": "See, Cricket,\nif you'd have listened to me,"
+    },
+    {
+      "start": 259.094,
+      "end": 261.061,
+      "text": "you would not be spinning\nin terror!"
+    },
+    {
+      "start": 270.973,
+      "end": 272.672,
+      "text": "Cricket!"
+    },
+    {
+      "start": 272.708,
+      "end": 273.974,
+      "text": "Oh, Cricket!\nOh, my gosh!"
+    },
+    {
+      "start": 274.009,
+      "end": 276.009,
+      "text": "Talk to me, Cricket!\nAre you okay?"
+    },
+    {
+      "start": 276.045,
+      "end": 279.079,
+      "text": "Eh, I'm okay.\nI'm all right."
+    },
+    {
+      "start": 279.114,
+      "end": 281.615,
+      "text": "Mm! I'm fine!"
+    },
+    {
+      "start": 281.65,
+      "end": 282.883,
+      "text": "Huh? Oh, that's funny."
+    },
+    {
+      "start": 282.918,
+      "end": 284.851,
+      "text": "I meant to raise\nboth my arms."
+    },
+    {
+      "start": 284.887,
+      "end": 285.986,
+      "text": "Aah!"
+    },
+    {
+      "start": 286.021,
+      "end": 287.02,
+      "text": "Your arm!"
+    },
+    {
+      "start": 287.056,
+      "end": 288.955,
+      "text": "I know earlier\nI said I was fine,"
+    },
+    {
+      "start": 288.991,
+      "end": 291.091,
+      "text": "but I think I am\nvery much not fine!"
+    },
+    {
+      "start": 291.126,
+      "end": 292.692,
+      "text": "I'm so sorry, Cricket."
+    },
+    {
+      "start": 292.728,
+      "end": 294.628,
+      "text": "No. I'm the one\nwho's sorry."
+    },
+    {
+      "start": 294.663,
+      "end": 295.962,
+      "text": "I should've listened to you."
+    },
+    {
+      "start": 295.998,
+      "end": 297.898,
+      "text": "You were right all along."
+    },
+    {
+      "start": 297.933,
+      "end": 301.868,
+      "text": "You were so right,\nit's almost like... you knew."
+    },
+    {
+      "start": 301.904,
+      "end": 303.87,
+      "text": "--You knew that I need help!"
+    },
+    {
+      "start": 303.906,
+      "end": 305.705,
+      "text": "Listenin' is not\nmy strong suit,"
+    },
+    {
+      "start": 305.741,
+      "end": 308.008,
+      "text": "so from now on I'm gonna\nlisten to whatever you say!"
+    },
+    {
+      "start": 308.043,
+      "end": 309.576,
+      "text": "It don't matter."
+    },
+    {
+      "start": 309.611,
+      "end": 310.944,
+      "text": "When Papa finds out\nyou're hurt,"
+    },
+    {
+      "start": 310.979,
+      "end": 312.846,
+      "text": "I'm gonna be\nin so much trouble!"
+    },
+    {
+      "start": 312.881,
+      "end": 314.047,
+      "text": "No. I'll be in trouble."
+    },
+    {
+      "start": 314.083,
+      "end": 316.616,
+      "text": "I'll tell Dad that this\nwas not your fault."
+    },
+    {
+      "start": 316.652,
+      "end": 318.919,
+      "text": "Yeah? I mean, no."
+    },
+    {
+      "start": 318.954,
+      "end": 320.954,
+      "text": "I'm gonna get us\nboth out of this mess..."
+    },
+    {
+      "start": 320.989,
+      "end": 323.59,
+      "text": "regardless\nof whose fault it is."
+    },
+    {
+      "start": 323.625,
+      "end": 325.058,
+      "text": "I don't deserve you."
+    },
+    {
+      "start": 325.094,
+      "end": 327.594,
+      "text": "Eh... um..."
+    },
+    {
+      "start": 328.997,
+      "end": 331.898,
+      "text": "There! That's about as good\nas a doctor could do."
+    },
+    {
+      "start": 331.934,
+      "end": 333.867,
+      "text": "Papa will never know."
+    },
+    {
+      "start": 333.902,
+      "end": 335.802,
+      "text": "Wow! Pretty sturdy\nfor a mud cast."
+    },
+    {
+      "start": 335.838,
+      "end": 339.906,
+      "text": "I think everything's\ngonna be A-okay!"
+    },
+    {
+      "start": 342.044,
+      "end": 343.81,
+      "text": "Okay, this isn't working."
+    },
+    {
+      "start": 343.846,
+      "end": 346.613,
+      "text": "Maybe we need to take you\nto a real doctor."
+    },
+    {
+      "start": 346.648,
+      "end": 348.014,
+      "text": "But that's where Dad\nand Gramma are!"
+    },
+    {
+      "start": 348.05,
+      "end": 349.783,
+      "text": "I'll get\nin trouble for sure."
+    },
+    {
+      "start": 349.818,
+      "end": 351.618,
+      "text": "Hmm... No!"
+    },
+    {
+      "start": 351.653,
+      "end": 355.055,
+      "text": "We won't get in trouble\nif they can't recognize us."
+    },
+    {
+      "start": 355.09,
+      "end": 358.859,
+      "text": "I've never seen\nanything like this before."
+    },
+    {
+      "start": 358.894,
+      "end": 362.762,
+      "text": "For a woman of your age,\nwhy, you're as fit as a fiddle!"
+    },
+    {
+      "start": 362.798,
+      "end": 364.931,
+      "text": "What? I mean,\nthat's good news, I guess."
+    },
+    {
+      "start": 364.967,
+      "end": 366.933,
+      "text": "Hah! Told you\nI was healthy."
+    },
+    {
+      "start": 366.969,
+      "end": 369.769,
+      "text": "Truly remarkable!\nDo you mind if I--"
+    },
+    {
+      "start": 369.805,
+      "end": 371.805,
+      "text": "--Amazing."
+    },
+    {
+      "start": 371.84,
+      "end": 372.939,
+      "text": "What's your secret?"
+    },
+    {
+      "start": 372.975,
+      "end": 375.675,
+      "text": "My secret's minding\nmy own business!"
+    },
+    {
+      "start": 375.711,
+      "end": 379.045,
+      "text": "Fair enough! I'm not worried\nabout you at all!"
+    },
+    {
+      "start": 379.081,
+      "end": 381.715,
+      "text": "However, you, sir..."
+    },
+    {
+      "start": 381.75,
+      "end": 383.783,
+      "text": "- Me?\n-Yes, you!"
+    },
+    {
+      "start": 383.819,
+      "end": 385.852,
+      "text": "I'm much more worried\nabout you."
+    },
+    {
+      "start": 385.888,
+      "end": 387.921,
+      "text": "Signs of little sleep,"
+    },
+    {
+      "start": 387.956,
+      "end": 390.023,
+      "text": "overworked,\nclearly stressed."
+    },
+    {
+      "start": 390.058,
+      "end": 392.726,
+      "text": "I'm afraid we're going to have\nto run some tests right away."
+    },
+    {
+      "start": 392.794,
+      "end": 393.727,
+      "text": "Ha-ha!"
+    },
+    {
+      "start": 396.932,
+      "end": 398.865,
+      "text": "Eh, are you sure this'll work?"
+    },
+    {
+      "start": 398.901,
+      "end": 400.834,
+      "text": "I thought you said\nyou'd listen to me."
+    },
+    {
+      "start": 400.869,
+      "end": 401.902,
+      "text": "Now, stick to the plan!"
+    },
+    {
+      "start": 401.937,
+      "end": 403.87,
+      "text": "There's a 45-minute wait."
+    },
+    {
+      "start": 403.906,
+      "end": 406.84,
+      "text": "This brave soldier\nwill be dead in 45 minutes!"
+    },
+    {
+      "start": 406.875,
+      "end": 409.042,
+      "text": "His wounds\nneed attention now!"
+    },
+    {
+      "start": 409.077,
+      "end": 410.71,
+      "text": "- What happened?\n-Uh..."
+    },
+    {
+      "start": 410.746,
+      "end": 412.779,
+      "text": "- He's real hurt. See?"
+    },
+    {
+      "start": 412.814,
+      "end": 414.881,
+      "text": "We're losing him!"
+    },
+    {
+      "start": 414.917,
+      "end": 416.683,
+      "text": "Oh, my.\nRight this way, please."
+    },
+    {
+      "start": 418.787,
+      "end": 420.086,
+      "text": "How's your zinc intake?"
+    },
+    {
+      "start": 420.122,
+      "end": 422.556,
+      "text": "I... five zincs a day?"
+    },
+    {
+      "start": 422.591,
+      "end": 423.69,
+      "text": "Don't lie to me."
+    },
+    {
+      "start": 423.725,
+      "end": 425.625,
+      "text": "Eh, no! Cricket, move!"
+    },
+    {
+      "start": 425.661,
+      "end": 426.793,
+      "text": "- Aah!\n-Huh?"
+    },
+    {
+      "start": 428.73,
+      "end": 430.564,
+      "text": "Hmm."
+    },
+    {
+      "start": 433.635,
+      "end": 434.968,
+      "text": "Thank you for your service."
+    },
+    {
+      "start": 435.037,
+      "end": 437.704,
+      "text": "Eyesight deteriorating."
+    },
+    {
+      "start": 437.739,
+      "end": 440.707,
+      "text": "The doctor\nwill see you now!"
+    },
+    {
+      "start": 440.742,
+      "end": 443.043,
+      "text": "Wow. You just keep doing\nfavor after favor for me."
+    },
+    {
+      "start": 443.078,
+      "end": 444.678,
+      "text": "Right this way, please."
+    },
+    {
+      "start": 444.713,
+      "end": 446.846,
+      "text": "I'll never forget this day!"
+    },
+    {
+      "start": 449.851,
+      "end": 450.884,
+      "text": "Cheese!"
+    },
+    {
+      "start": 450.919,
+      "end": 452.586,
+      "text": "When's the camera flash?"
+    },
+    {
+      "start": 452.621,
+      "end": 454.955,
+      "text": "Yup, that's definitely\na dislocated shoulder."
+    },
+    {
+      "start": 454.99,
+      "end": 457.057,
+      "text": "Oh, no!\nThat sounds serious!"
+    },
+    {
+      "start": 457.092,
+      "end": 459.025,
+      "text": "Aw, relax,\nit's no big deal."
+    },
+    {
+      "start": 459.061,
+      "end": 461.761,
+      "text": "We just need\nto pop your shoulder\nback into place,"
+    },
+    {
+      "start": 461.797,
+      "end": 463.029,
+      "text": "and you'll be\njust fine."
+    },
+    {
+      "start": 463.065,
+      "end": 465.699,
+      "text": "<i> Hear that, Tilly?</i>\n<i> I'm gonna be A-okay!</i>"
+    },
+    {
+      "start": 465.734,
+      "end": 466.9,
+      "text": "Oh, thank goodness!"
+    },
+    {
+      "start": 466.935,
+      "end": 468.868,
+      "text": "So he's not gonna die!"
+    },
+    {
+      "start": 468.904,
+      "end": 471.004,
+      "text": "<i> He must've taken</i>\n<i> a pretty hard hit.</i>"
+    },
+    {
+      "start": 471.039,
+      "end": 472.839,
+      "text": "<i> -What happened? </i>\n-Huh?"
+    },
+    {
+      "start": 472.874,
+      "end": 474.908,
+      "text": "Well, I guess\nI can tell you,"
+    },
+    {
+      "start": 474.943,
+      "end": 478.712,
+      "text": "but this is one\nof those doctor-patient\nconfidentiality type things."
+    },
+    {
+      "start": 478.747,
+      "end": 480.847,
+      "text": "So, I was supposed\nto look after Cricket,"
+    },
+    {
+      "start": 480.882,
+      "end": 482.849,
+      "text": "but he kept\ndoing crazy stuff."
+    },
+    {
+      "start": 482.884,
+      "end": 484.651,
+      "text": "So I had to scare him\na little bit,"
+    },
+    {
+      "start": 484.686,
+      "end": 486.686,
+      "text": "but instead he got hurt\nand it's all my fault,"
+    },
+    {
+      "start": 486.722,
+      "end": 488.855,
+      "text": "and I'm so overwhelmed\nthat I might fall asleep."
+    },
+    {
+      "start": 489.891,
+      "end": 490.991,
+      "text": "What? Wake up!"
+    },
+    {
+      "start": 491.026,
+      "end": 493.693,
+      "text": "Oh! Wow, it makes me\nfeel so much better"
+    },
+    {
+      "start": 493.729,
+      "end": 494.928,
+      "text": "to get that off my chest."
+    },
+    {
+      "start": 494.963,
+      "end": 496.63,
+      "text": "<i> -What? </i>\n-Cricket?"
+    },
+    {
+      "start": 496.665,
+      "end": 497.998,
+      "text": "- <i> -No! No, no, no!</i>"
+    },
+    {
+      "start": 498.033,
+      "end": 499.866,
+      "text": "<i> You weren't supposed</i>\n<i> to hear that!</i>"
+    },
+    {
+      "start": 499.901,
+      "end": 501.635,
+      "text": "I thought you were\nlooking after me,"
+    },
+    {
+      "start": 501.67,
+      "end": 503.57,
+      "text": "but you were only\nlooking after yourself!"
+    },
+    {
+      "start": 503.605,
+      "end": 505.605,
+      "text": "Shame on you!"
+    },
+    {
+      "start": 505.641,
+      "end": 506.773,
+      "text": "<i>Oh, that hurt real bad,</i>"
+    },
+    {
+      "start": 506.808,
+      "end": 508.608,
+      "text": "<i>but it was worth it</i>\n<i>to make a point!</i>"
+    },
+    {
+      "start": 508.644,
+      "end": 510.01,
+      "text": "Hey! You need to give\nthat arm some rest."
+    },
+    {
+      "start": 510.045,
+      "end": 512.612,
+      "text": "- Don't you want it to heal?\n<i> -Are you kidding me?</i>"
+    },
+    {
+      "start": 512.648,
+      "end": 514.848,
+      "text": "This here's my evidence!"
+    },
+    {
+      "start": 514.883,
+      "end": 515.949,
+      "text": "<i> -Dad! </i>\n-Cricket, no!"
+    },
+    {
+      "start": 515.984,
+      "end": 518.018,
+      "text": "- Get back here!\n-Dad! Dad! Dad!"
+    },
+    {
+      "start": 518.053,
+      "end": 519.919,
+      "text": "You'll never guess\nwhat Tilly did!"
+    },
+    {
+      "start": 519.955,
+      "end": 522.022,
+      "text": "No, Papa,\ndon't listen to him!"
+    },
+    {
+      "start": 522.057,
+      "end": 523.623,
+      "text": "Huh?"
+    },
+    {
+      "start": 523.659,
+      "end": 525.959,
+      "text": "- Dad?\n-Does my eye look funny?"
+    },
+    {
+      "start": 525.994,
+      "end": 527.093,
+      "text": "Uh, not Dad."
+    },
+    {
+      "start": 527.129,
+      "end": 528.828,
+      "text": "Dad?"
+    },
+    {
+      "start": 528.864,
+      "end": 530.83,
+      "text": "Uh, we're\non our lunch break!"
+    },
+    {
+      "start": 530.866,
+      "end": 532.599,
+      "text": "Not Dad."
+    },
+    {
+      "start": 532.634,
+      "end": 533.667,
+      "text": "Dad?"
+    },
+    {
+      "start": 533.702,
+      "end": 534.968,
+      "text": "Hello.\nWhoopsie!"
+    },
+    {
+      "start": 535.003,
+      "end": 536.036,
+      "text": "Not Dad."
+    },
+    {
+      "start": 536.071,
+      "end": 537.737,
+      "text": "Dad! Dad!"
+    },
+    {
+      "start": 537.773,
+      "end": 538.905,
+      "text": "There you are!"
+    },
+    {
+      "start": 538.94,
+      "end": 540.84,
+      "text": "Dad! Tilly broke me!\nTilly broke me!"
+    },
+    {
+      "start": 540.876,
+      "end": 542.942,
+      "text": "- Cricket!!!\n-Aah!"
+    },
+    {
+      "start": 544.579,
+      "end": 546.78,
+      "text": "Haven't you\nhurt me enough?"
+    },
+    {
+      "start": 546.815,
+      "end": 547.881,
+      "text": "Cricket, no!"
+    },
+    {
+      "start": 547.916,
+      "end": 549.949,
+      "text": "Just wait till Dad\nhears about this!"
+    },
+    {
+      "start": 549.985,
+      "end": 551.551,
+      "text": "Huh?"
+    },
+    {
+      "start": 552.954,
+      "end": 554.821,
+      "text": "Fixed? Aw."
+    },
+    {
+      "start": 554.856,
+      "end": 557.791,
+      "text": "Dad will never believe me\nwithout proof."
+    },
+    {
+      "start": 557.826,
+      "end": 560.727,
+      "text": "You mean you're\nnot gonna tell Papa?"
+    },
+    {
+      "start": 560.762,
+      "end": 562.762,
+      "text": "Tell him what,\nthat perfect little Tilly"
+    },
+    {
+      "start": 562.798,
+      "end": 565.699,
+      "text": "turned my arm into a noodle\nand conspired to hide it?"
+    },
+    {
+      "start": 565.734,
+      "end": 568.735,
+      "text": "Yeah, right. No way\nhe'll believe me now."
+    },
+    {
+      "start": 568.77,
+      "end": 571.871,
+      "text": "Congratulations, sister,\nyour reputation is safe."
+    },
+    {
+      "start": 576.678,
+      "end": 579.713,
+      "text": "Papa, I gotta\ntell you something."
+    },
+    {
+      "start": 579.748,
+      "end": 582.816,
+      "text": "Cricket got hurt,\nand it's all my fault."
+    },
+    {
+      "start": 582.851,
+      "end": 584.751,
+      "text": "I wanted to impress\nyou so badly"
+    },
+    {
+      "start": 584.786,
+      "end": 586.753,
+      "text": "that I put my brother\nin danger,"
+    },
+    {
+      "start": 586.788,
+      "end": 588.755,
+      "text": "and nothing's worth that."
+    },
+    {
+      "start": 588.79,
+      "end": 590.59,
+      "text": "I'm no babysitter."
+    },
+    {
+      "start": 590.625,
+      "end": 592.025,
+      "text": "I'm a baby-breaker,"
+    },
+    {
+      "start": 592.06,
+      "end": 594.728,
+      "text": "so give me\nthe sterndest, harshest,"
+    },
+    {
+      "start": 594.763,
+      "end": 596.663,
+      "text": "most disappointed\nface you got,"
+    },
+    {
+      "start": 596.698,
+      "end": 598.064,
+      "text": "'cause I deserve it!"
+    },
+    {
+      "start": 598.1,
+      "end": 600.767,
+      "text": "Papa?"
+    },
+    {
+      "start": 603.805,
+      "end": 605.605,
+      "text": "Papa, oh, my gosh!\nHe's dead!"
+    },
+    {
+      "start": 605.64,
+      "end": 606.673,
+      "text": "The truth killed him!"
+    },
+    {
+      "start": 606.708,
+      "end": 607.941,
+      "text": "Oh, no, he's not dead."
+    },
+    {
+      "start": 607.976,
+      "end": 610.076,
+      "text": "He just passed out\nat the first sight of a needle."
+    },
+    {
+      "start": 610.112,
+      "end": 611.811,
+      "text": "He let out\nquite the scream."
+    },
+    {
+      "start": 611.847,
+      "end": 612.912,
+      "text": "What did he say?"
+    },
+    {
+      "start": 612.948,
+      "end": 614.647,
+      "text": "\"Mummy, mummy, save me."
+    },
+    {
+      "start": 614.683,
+      "end": 616.082,
+      "text": "I'm a big baby.\" Hmm."
+    },
+    {
+      "start": 616.118,
+      "end": 617.684,
+      "text": "Well, any-hoonahs,"
+    },
+    {
+      "start": 617.719,
+      "end": 618.985,
+      "text": "I need you\nin Room Four stat."
+    },
+    {
+      "start": 619.02,
+      "end": 621.788,
+      "text": "One word--\nhemorrhoids."
+    },
+    {
+      "start": 623.125,
+      "end": 624.758,
+      "text": "Whew! That was close."
+    },
+    {
+      "start": 624.793,
+      "end": 626.693,
+      "text": "Tilly, I can't believe\nyou were gonna take"
+    },
+    {
+      "start": 626.728,
+      "end": 627.927,
+      "text": "the blame\nfor both of us."
+    },
+    {
+      "start": 627.963,
+      "end": 629.996,
+      "text": "I gotta say, you ain't\na great babysitter..."
+    },
+    {
+      "start": 630.031,
+      "end": 631.898,
+      "text": "- Aw...\n-But you're a great sister."
+    },
+    {
+      "start": 631.933,
+      "end": 632.932,
+      "text": "Aw!"
+    },
+    {
+      "start": 632.968,
+      "end": 634.834,
+      "text": "Well, at least\nyou got a lollypop."
+    },
+    {
+      "start": 634.87,
+      "end": 636.636,
+      "text": "They were out\nof lollypops!"
+    },
+    {
+      "start": 636.671,
+      "end": 638.104,
+      "text": "My, you big baby."
+    },
+    {
+      "start": 638.14,
+      "end": 640.807,
+      "text": "Dad and Gramma!\nHow are we gonna\nbeat 'em home?"
+    },
+    {
+      "start": 640.842,
+      "end": 642.041,
+      "text": "--Huh?"
+    },
+    {
+      "start": 642.077,
+      "end": 644.811,
+      "text": "Miss Brenda!"
+    },
+    {
+      "start": 644.846,
+      "end": 648.948,
+      "text": "Hmm. Wanna check one more thing\noff your bucket list?"
+    },
+    {
+      "start": 650.719,
+      "end": 653.72,
+      "text": "- Whoo! Yeah!"
+    }
+  ],
+  "ending_song": []
+}

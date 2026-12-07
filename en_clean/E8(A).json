@@ -1,0 +1,1071 @@
+{
+  "tag": "E8(A)",
+  "mp4": "/run/media/vkrgnwn/New Volume/Film/TV Series/Non-Subtitle/Big City Greens/E8(A) - Welcome Home.mp4",
+  "duration": 659.754,
+  "type": 1,
+  "opening_theme": [
+    {
+      "start": 1.2,
+      "end": 4.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "<i>♪ One, two, three, four! ♪</i>"
+    },
+    {
+      "start": 15.15,
+      "end": 19.0,
+      "text": "<i>♪ La la la la,\nla la la la ♪</i>"
+    },
+    {
+      "start": 22.3,
+      "end": 25.3,
+      "text": "<i>♪ La la la la ♪</i>"
+    },
+    {
+      "start": 25.35,
+      "end": 28.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    }
+  ],
+  "body_cues": [
+    {
+      "start": 31.0,
+      "end": 33.201,
+      "text": "<i>♪ Movin' to Gramma's house,\noh, movin' to Gramma's house ♪</i>"
+    },
+    {
+      "start": 38.007,
+      "end": 39.841,
+      "text": "Bug flew in my mouth."
+    },
+    {
+      "start": 39.876,
+      "end": 43.044,
+      "text": "Oh, man, I am\nsuper excited\nabout the city."
+    },
+    {
+      "start": 43.079,
+      "end": 45.012,
+      "text": "Livin' in the country\nwas great and all,"
+    },
+    {
+      "start": 45.048,
+      "end": 46.948,
+      "text": "but I was\na big fish\nin a little pond."
+    },
+    {
+      "start": 46.983,
+      "end": 48.249,
+      "text": "I'm ready for\na bigger pond."
+    },
+    {
+      "start": 48.284,
+      "end": 50.885,
+      "text": "It'll be great\nto see Gramma again."
+    },
+    {
+      "start": 50.92,
+      "end": 53.254,
+      "text": "\"It'll be great\nto see you, too, Tilly,"
+    },
+    {
+      "start": 53.289,
+      "end": 55.89,
+      "text": "and give you\nlots of chocolates.\""
+    },
+    {
+      "start": 55.925,
+      "end": 58.059,
+      "text": "I know things have been tough\nsince losin' the farm,"
+    },
+    {
+      "start": 58.094,
+      "end": 60.928,
+      "text": "but livin' in the city will\nbe a fresh start for us."
+    },
+    {
+      "start": 60.964,
+      "end": 63.898,
+      "text": "It'll be great.\nIn fact, it's gotta be great."
+    },
+    {
+      "start": 63.933,
+      "end": 66.767,
+      "text": "If this doesn't work out,\nI don't know where we'll end up."
+    },
+    {
+      "start": 66.803,
+      "end": 68.069,
+      "text": "- Papa.\n- Thanks, sweetie."
+    },
+    {
+      "start": 69.806,
+      "end": 71.105,
+      "text": "Dad, don't worry about it."
+    },
+    {
+      "start": 71.14,
+      "end": 72.94,
+      "text": "I know a lot\nabout the city."
+    },
+    {
+      "start": 72.976,
+      "end": 75.042,
+      "text": "In fact, you might\ncall me an expert."
+    },
+    {
+      "start": 75.078,
+      "end": 77.044,
+      "text": "Cricket Green,\ncity expert."
+    },
+    {
+      "start": 77.08,
+      "end": 79.08,
+      "text": "But you've never\nbeen to the city."
+    },
+    {
+      "start": 79.115,
+      "end": 80.815,
+      "text": "I flipped through\na book once."
+    },
+    {
+      "start": 80.85,
+      "end": 82.116,
+      "text": "Did I miss our exit?"
+    },
+    {
+      "start": 82.151,
+      "end": 84.819,
+      "text": "Kids, help Dad out.\nHelp Dad out!"
+    },
+    {
+      "start": 84.854,
+      "end": 87.889,
+      "text": "Dad, there it is.\nPull over here, Dad.\nI'll help."
+    },
+    {
+      "start": 87.924,
+      "end": 89.09,
+      "text": "Cricket, get your\nhands off the wheel."
+    },
+    {
+      "start": 93.263,
+      "end": 96.23,
+      "text": "Boy, thing sure are\ndifferent around here\nsince I was a boy."
+    },
+    {
+      "start": 96.266,
+      "end": 99.8,
+      "text": "This area used to be\nall rollin' farmland."
+    },
+    {
+      "start": 99.836,
+      "end": 101.903,
+      "text": "Yes, sir, this is\nthe place for me."
+    },
+    {
+      "start": 101.938,
+      "end": 103.237,
+      "text": "Wow!"
+    },
+    {
+      "start": 105.808,
+      "end": 107.808,
+      "text": "It's more beautiful\nthan I thought."
+    },
+    {
+      "start": 107.844,
+      "end": 109.21,
+      "text": "Dad, Dad, we gotta\npull over."
+    },
+    {
+      "start": 109.245,
+      "end": 111.112,
+      "text": "There's so much\nhappenin' around here."
+    },
+    {
+      "start": 111.147,
+      "end": 112.947,
+      "text": "No, Cricket,\nI'd rather not."
+    },
+    {
+      "start": 112.982,
+      "end": 114.248,
+      "text": "Drivin' around here\nis freakin' me out."
+    },
+    {
+      "start": 114.284,
+      "end": 116.884,
+      "text": "I'm doin' my best, pal!"
+    },
+    {
+      "start": 116.92,
+      "end": 119.02,
+      "text": "Look at that thing.\nOh, missed it."
+    },
+    {
+      "start": 119.055,
+      "end": 121.055,
+      "text": "Oh, that's cool.\nAw, missed it."
+    },
+    {
+      "start": 121.09,
+      "end": 123.791,
+      "text": "Come on, Dad, can't we\nget out for just\na little bit?"
+    },
+    {
+      "start": 123.826,
+      "end": 124.959,
+      "text": "I can show you two around."
+    },
+    {
+      "start": 124.994,
+      "end": 126.727,
+      "text": "Boy, let me concentrate."
+    },
+    {
+      "start": 131.768,
+      "end": 134.001,
+      "text": "I'll sure feel a lot better\nonce we get to Gramma's house."
+    },
+    {
+      "start": 134.037,
+      "end": 136.07,
+      "text": "- Huh?\n- Hey, Dad."
+    },
+    {
+      "start": 136.105,
+      "end": 139.84,
+      "text": "Cricket, why can't you\nbe good like your sister? Huh?"
+    },
+    {
+      "start": 139.876,
+      "end": 142.743,
+      "text": "- Hi.\n- Dad, you've gotta\ncome check this out."
+    },
+    {
+      "start": 142.779,
+      "end": 144.745,
+      "text": "All right, fine."
+    },
+    {
+      "start": 144.781,
+      "end": 146.948,
+      "text": "\"No parking except\non weekdays."
+    },
+    {
+      "start": 146.983,
+      "end": 151.052,
+      "text": "Holidays and Sundays\nin between the hours...\""
+    },
+    {
+      "start": 151.087,
+      "end": 152.853,
+      "text": "It don't make no sense."
+    },
+    {
+      "start": 152.889,
+      "end": 155.022,
+      "text": "Let's see.\nMm-hm, mm-hmm.\nLooks good."
+    },
+    {
+      "start": 155.058,
+      "end": 157.024,
+      "text": "- Come on, Dad,\nhurry up.\n- Well, okay."
+    },
+    {
+      "start": 157.06,
+      "end": 159.026,
+      "text": "This ain't nothin'\nlike back home, Dad."
+    },
+    {
+      "start": 159.062,
+      "end": 160.962,
+      "text": "Look around ya."
+    },
+    {
+      "start": 160.997,
+      "end": 163.03,
+      "text": "Welcome to Big City!"
+    },
+    {
+      "start": 163.066,
+      "end": 165.066,
+      "text": "- Neato!\n- Yay!"
+    },
+    {
+      "start": 165.101,
+      "end": 166.934,
+      "text": "Oh, boy."
+    },
+    {
+      "start": 166.97,
+      "end": 169.87,
+      "text": "- Sure is impressive."
+    },
+    {
+      "start": 169.906,
+      "end": 172.039,
+      "text": "Well, whoop-whoop\nto you, too."
+    },
+    {
+      "start": 172.075,
+      "end": 174.175,
+      "text": "Are these really free?"
+    },
+    {
+      "start": 174.21,
+      "end": 176.877,
+      "text": "Yeah, man. I've had,\nlike, 11 of these today.\nWhoo!"
+    },
+    {
+      "start": 176.913,
+      "end": 178.212,
+      "text": "Look, Dad,\nfree sody pops."
+    },
+    {
+      "start": 178.247,
+      "end": 180.815,
+      "text": "Compliments of that\nvery radical dude."
+    },
+    {
+      "start": 182.852,
+      "end": 184.752,
+      "text": "Ooh-whee, Tilly,\nover there."
+    },
+    {
+      "start": 184.821,
+      "end": 187.855,
+      "text": "Look, a noble\ncity bird."
+    },
+    {
+      "start": 187.89,
+      "end": 189.89,
+      "text": "I wonder what\nhe's thinkin'."
+    },
+    {
+      "start": 189.926,
+      "end": 192.193,
+      "text": "Here, city bird,\nhave some crumbs."
+    },
+    {
+      "start": 194.864,
+      "end": 196.998,
+      "text": "Huh. Ah!\nMove, move, move, move!"
+    },
+    {
+      "start": 198.234,
+      "end": 200.835,
+      "text": "I'm not so sure\nabout this."
+    },
+    {
+      "start": 200.87,
+      "end": 202.036,
+      "text": "Ah, what are\nyou talkin' about?"
+    },
+    {
+      "start": 202.071,
+      "end": 203.804,
+      "text": "It's not so bad."
+    },
+    {
+      "start": 203.84,
+      "end": 205.206,
+      "text": "Why, with an expert\nlike me by your side,"
+    },
+    {
+      "start": 205.241,
+      "end": 207.174,
+      "text": "we'll be able to handle\nthis city, no problem."
+    },
+    {
+      "start": 209.245,
+      "end": 212.847,
+      "text": "Our truck!\nNo, no, no, no!"
+    },
+    {
+      "start": 212.882,
+      "end": 216.083,
+      "text": "Excuse me, sir.\nI think there's\nbeen a little mistake here."
+    },
+    {
+      "start": 216.119,
+      "end": 218.085,
+      "text": "Come back!"
+    },
+    {
+      "start": 218.121,
+      "end": 220.087,
+      "text": "- Ho...\n- Ly...\n- Moley."
+    },
+    {
+      "start": 220.123,
+      "end": 222.156,
+      "text": "My map was in that car."
+    },
+    {
+      "start": 222.191,
+      "end": 224.225,
+      "text": "I don't know how to get to\nyour gramma's house without it."
+    },
+    {
+      "start": 224.26,
+      "end": 227.128,
+      "text": "What the heck are we\nsupposed to do now?!"
+    },
+    {
+      "start": 227.163,
+      "end": 228.229,
+      "text": "Be calm,\nPapa."
+    },
+    {
+      "start": 228.264,
+      "end": 230.765,
+      "text": "Tilly's right.\nBe calm, Papa."
+    },
+    {
+      "start": 230.8,
+      "end": 232.767,
+      "text": "This is nothing more\nthan a minor setback."
+    },
+    {
+      "start": 232.802,
+      "end": 235.87,
+      "text": "Cities are full of\noptions and possibilities"
+    },
+    {
+      "start": 235.905,
+      "end": 238.072,
+      "text": "I'm sure we can find our way\nto Gramma's house."
+    },
+    {
+      "start": 238.107,
+      "end": 239.94,
+      "text": "How big can Big City be?"
+    },
+    {
+      "start": 243.079,
+      "end": 245.713,
+      "text": "Ew. Just felt a chill\ngo down my spine."
+    },
+    {
+      "start": 245.748,
+      "end": 247.114,
+      "text": "Come on,\nGramma's house..."
+    },
+    {
+      "start": 247.15,
+      "end": 249.016,
+      "text": "Gramma's house,\nGramma's house.\n- Oh, boy."
+    },
+    {
+      "start": 249.052,
+      "end": 252.019,
+      "text": "If we can't drive,\nwe'll just start walkin'."
+    },
+    {
+      "start": 252.055,
+      "end": 253.854,
+      "text": "Easy squeezy."
+    },
+    {
+      "start": 253.89,
+      "end": 255.189,
+      "text": "Whoa, coulda died."
+    },
+    {
+      "start": 255.224,
+      "end": 256.857,
+      "text": "Hey, look,\na little ghost man."
+    },
+    {
+      "start": 256.893,
+      "end": 258.159,
+      "text": "Ghost means go."
+    },
+    {
+      "start": 260.897,
+      "end": 262.129,
+      "text": "Ah... ah."
+    },
+    {
+      "start": 262.165,
+      "end": 263.898,
+      "text": "Ah..."
+    },
+    {
+      "start": 263.933,
+      "end": 265.733,
+      "text": "Whee!"
+    },
+    {
+      "start": 265.768,
+      "end": 268.169,
+      "text": "Oh, gosh, my personal space.\nMy personal space!"
+    },
+    {
+      "start": 270.807,
+      "end": 272.006,
+      "text": "- Move it!\n- Watch it!"
+    },
+    {
+      "start": 272.041,
+      "end": 273.941,
+      "text": "Get outta the road!"
+    },
+    {
+      "start": 275.211,
+      "end": 276.944,
+      "text": "Taxi. Taxi!"
+    },
+    {
+      "start": 276.979,
+      "end": 280.014,
+      "text": "- Where to?\n- Anywhere away from Kyle."
+    },
+    {
+      "start": 280.049,
+      "end": 281.916,
+      "text": "Let's get in\none of those."
+    },
+    {
+      "start": 281.951,
+      "end": 284.085,
+      "text": "Come on, Papa.\nJust wave your\nhand in the air."
+    },
+    {
+      "start": 284.12,
+      "end": 287.988,
+      "text": "Tilly, you know how\nI feel about parading\nmy finger around in public."
+    },
+    {
+      "start": 288.024,
+      "end": 290.891,
+      "text": "That hay baler took\nthe best part of me."
+    },
+    {
+      "start": 290.927,
+      "end": 293.16,
+      "text": "I got this, Dad.\nThe yellow cars are\nthe hardest to catch."
+    },
+    {
+      "start": 293.196,
+      "end": 294.895,
+      "text": "So leave it to me."
+    },
+    {
+      "start": 294.931,
+      "end": 297.765,
+      "text": "- Taxi!!\n-<i> Sacre bleu!</i>"
+    },
+    {
+      "start": 299.135,
+      "end": 301.102,
+      "text": "They don't stop\nfor nothin'."
+    },
+    {
+      "start": 301.137,
+      "end": 304.972,
+      "text": "Hey, guys, I found a feller\nwho's offerin' us all a ride."
+    },
+    {
+      "start": 305.007,
+      "end": 307.041,
+      "text": "Come on and hop in\nmy creepy van."
+    },
+    {
+      "start": 307.076,
+      "end": 308.142,
+      "text": "Whoa, whoa, no."
+    },
+    {
+      "start": 308.177,
+      "end": 310.845,
+      "text": "No. Thank you\nvery much, sir."
+    },
+    {
+      "start": 310.88,
+      "end": 313.08,
+      "text": "Eh, probably a good decision."
+    },
+    {
+      "start": 313.116,
+      "end": 315.182,
+      "text": "What now,\nMr. City Expert?"
+    },
+    {
+      "start": 315.218,
+      "end": 317.051,
+      "text": "Well, let's see.\nHmm."
+    },
+    {
+      "start": 317.086,
+      "end": 321.021,
+      "text": "Aha. I know a secret way\npeople in the city get around."
+    },
+    {
+      "start": 322.191,
+      "end": 325.025,
+      "text": "Nope. Never mind.\nFollow me."
+    },
+    {
+      "start": 342.912,
+      "end": 345.179,
+      "text": "Gramma's house,\nGramma's house."
+    },
+    {
+      "start": 345.214,
+      "end": 346.914,
+      "text": "Gramma's house."
+    },
+    {
+      "start": 346.949,
+      "end": 348.916,
+      "text": "Cricket, would you\njust stop?"
+    },
+    {
+      "start": 350.052,
+      "end": 351.051,
+      "text": "Please be water."
+    },
+    {
+      "start": 355.024,
+      "end": 356.824,
+      "text": "That's it.\nWe'll take"
+    },
+    {
+      "start": 356.859,
+      "end": 358.893,
+      "text": "the best form of\npublic transportation available."
+    },
+    {
+      "start": 358.928,
+      "end": 360.06,
+      "text": "The city bus."
+    },
+    {
+      "start": 361.964,
+      "end": 365.032,
+      "text": "Ah, ridin' to Gramma's\nhouse in comfort and safety."
+    },
+    {
+      "start": 367.937,
+      "end": 370.104,
+      "text": "Oh, no. The bus\nis full of weirdos."
+    },
+    {
+      "start": 370.139,
+      "end": 372.173,
+      "text": "We should get\noutta here."
+    },
+    {
+      "start": 372.208,
+      "end": 374.008,
+      "text": "No, it's fine."
+    },
+    {
+      "start": 374.043,
+      "end": 375.943,
+      "text": "Oh, hey, that guy\nlooks friendly."
+    },
+    {
+      "start": 375.978,
+      "end": 377.845,
+      "text": "Just mindin'\nhis own business."
+    },
+    {
+      "start": 380.783,
+      "end": 382.783,
+      "text": "Rats, rats, he's made\nof rats!"
+    },
+    {
+      "start": 386.822,
+      "end": 388.189,
+      "text": "Are you sure\nwe're in the clear?"
+    },
+    {
+      "start": 388.224,
+      "end": 390.124,
+      "text": "Don't worry. Anyone\nsees us, I'll take care of 'em."
+    },
+    {
+      "start": 392.028,
+      "end": 393.827,
+      "text": "Okay, come on,\nlet's go, go, go, go, go."
+    },
+    {
+      "start": 397.133,
+      "end": 399.867,
+      "text": "Ugh, some fresh start."
+    },
+    {
+      "start": 399.902,
+      "end": 402.77,
+      "text": "First we lost the farm,\nthen we lost our truck,"
+    },
+    {
+      "start": 402.805,
+      "end": 405.039,
+      "text": "huh, and now,\nwe're lost."
+    },
+    {
+      "start": 405.074,
+      "end": 407.208,
+      "text": "City ain't no place\nfor us."
+    },
+    {
+      "start": 407.243,
+      "end": 409.81,
+      "text": "We'll just have to\nlive somewhere else."
+    },
+    {
+      "start": 409.845,
+      "end": 411.212,
+      "text": "Maybe\nyou're right, Dad."
+    },
+    {
+      "start": 411.247,
+      "end": 413.147,
+      "text": "I was sure I knew\neverything about the city,"
+    },
+    {
+      "start": 413.182,
+      "end": 415.883,
+      "text": "but it turns out,\nI don't know nothin'."
+    },
+    {
+      "start": 415.918,
+      "end": 418.219,
+      "text": "I thought I could\nhandle a bigger pond."
+    },
+    {
+      "start": 418.254,
+      "end": 420.054,
+      "text": "Well, if we're gonna\nlive on the streets,"
+    },
+    {
+      "start": 420.089,
+      "end": 422.022,
+      "text": "might as well get comfy."
+    },
+    {
+      "start": 422.058,
+      "end": 425.926,
+      "text": "This cardboard box will\nmake a handsome breakfast nook."
+    },
+    {
+      "start": 425.962,
+      "end": 428.996,
+      "text": "Or maybe a rug."
+    },
+    {
+      "start": 429.031,
+      "end": 432.733,
+      "text": "Oh, look, there's another\npoor soul the city's\nworkin' against."
+    },
+    {
+      "start": 434.87,
+      "end": 437.037,
+      "text": "That's the same towin' company\nthat took our truck."
+    },
+    {
+      "start": 437.073,
+      "end": 439.94,
+      "text": "Dad, I made a big mistake."
+    },
+    {
+      "start": 439.976,
+      "end": 442.076,
+      "text": "I've been tryin' to\nshow you how great\nthe city is,"
+    },
+    {
+      "start": 442.111,
+      "end": 444.812,
+      "text": "but I shoulda been\nremindin' you how\ngreat we are."
+    },
+    {
+      "start": 444.847,
+      "end": 446.046,
+      "text": "We're tough."
+    },
+    {
+      "start": 446.082,
+      "end": 447.748,
+      "text": "We're resilient."
+    },
+    {
+      "start": 447.783,
+      "end": 449.75,
+      "text": "We're the gol dang\nGreen family!"
+    },
+    {
+      "start": 449.785,
+      "end": 451.986,
+      "text": "Now we've got a chance here\nto get our truck back,"
+    },
+    {
+      "start": 452.021,
+      "end": 453.754,
+      "text": "and if we can do that,"
+    },
+    {
+      "start": 453.789,
+      "end": 455.155,
+      "text": "then we can surely\nmake it in Big City."
+    },
+    {
+      "start": 455.191,
+      "end": 457.725,
+      "text": "- Come on!\n- Wait, Cricket!"
+    },
+    {
+      "start": 465.801,
+      "end": 467.134,
+      "text": "Is this legal?"
+    },
+    {
+      "start": 467.169,
+      "end": 468.736,
+      "text": "Sh. There it is."
+    },
+    {
+      "start": 470.172,
+      "end": 472.172,
+      "text": "Just as beautiful\nas the day we met."
+    },
+    {
+      "start": 472.208,
+      "end": 474.842,
+      "text": "- Come on, let's go.\n- Cricket, wait."
+    },
+    {
+      "start": 477.013,
+      "end": 478.746,
+      "text": "It's just like we left it."
+    },
+    {
+      "start": 478.781,
+      "end": 480.814,
+      "text": "Ketchup stains and melted\ncrayons and everything."
+    },
+    {
+      "start": 480.85,
+      "end": 483.684,
+      "text": "Okay, okay, don't\nmake so much noise."
+    },
+    {
+      "start": 489.158,
+      "end": 492.926,
+      "text": "Move slowly and quietly."
+    },
+    {
+      "start": 494.797,
+      "end": 495.963,
+      "text": "Never mind. Scatter!"
+    },
+    {
+      "start": 505.975,
+      "end": 507.775,
+      "text": "Whee!"
+    },
+    {
+      "start": 514.016,
+      "end": 516.884,
+      "text": "- Phew!"
+    },
+    {
+      "start": 526.228,
+      "end": 528.962,
+      "text": "I got the keys.\nWhoa!"
+    },
+    {
+      "start": 532.034,
+      "end": 534.034,
+      "text": "Oh, we shoulda never\ncome here."
+    },
+    {
+      "start": 534.07,
+      "end": 535.803,
+      "text": "We don't know anything\nabout the city."
+    },
+    {
+      "start": 537.039,
+      "end": 538.739,
+      "text": "You're wrong, Dad."
+    },
+    {
+      "start": 538.774,
+      "end": 540.808,
+      "text": "There's a lot we may not\nknow about this city,"
+    },
+    {
+      "start": 540.843,
+      "end": 542.943,
+      "text": "but there's a few things\nwe do."
+    },
+    {
+      "start": 545.014,
+      "end": 546.98,
+      "text": "Have some free sody pop."
+    },
+    {
+      "start": 547.016,
+      "end": 548.816,
+      "text": "Compliments of the house."
+    },
+    {
+      "start": 550.82,
+      "end": 553.02,
+      "text": "Now, Tilly,\nrelease the crumbs."
+    },
+    {
+      "start": 557.193,
+      "end": 558.926,
+      "text": "Now's our chance."
+    },
+    {
+      "start": 563.733,
+      "end": 565.165,
+      "text": "Come on, come on, come on!"
+    },
+    {
+      "start": 569.839,
+      "end": 572.005,
+      "text": "- Dad, what\nare you doin'?\n- Go!"
+    },
+    {
+      "start": 572.041,
+      "end": 573.707,
+      "text": "Sorry, I just gotta\nmake this right."
+    },
+    {
+      "start": 573.743,
+      "end": 576.877,
+      "text": "There we go.\nAlways do\nthe right thing, kids."
+    },
+    {
+      "start": 576.912,
+      "end": 579.747,
+      "text": "Dad!"
+    },
+    {
+      "start": 579.782,
+      "end": 581.915,
+      "text": "Heh. Hay baler. Ha!"
+    },
+    {
+      "start": 590.76,
+      "end": 592.993,
+      "text": "Wow!"
+    },
+    {
+      "start": 598.801,
+      "end": 601.935,
+      "text": "Ya know, we did\npretty well back\nthere, didn't we?"
+    },
+    {
+      "start": 601.971,
+      "end": 604.772,
+      "text": "Yeah, we did."
+    },
+    {
+      "start": 604.807,
+      "end": 607.04,
+      "text": "Gramma's house..."
+    },
+    {
+      "start": 607.076,
+      "end": 609.076,
+      "text": "Gramma's house."
+    },
+    {
+      "start": 609.111,
+      "end": 611.745,
+      "text": "Gramma's house,\nGramma's house,"
+    },
+    {
+      "start": 611.781,
+      "end": 612.98,
+      "text": "Gramma's house!"
+    },
+    {
+      "start": 613.015,
+      "end": 616.016,
+      "text": "Gramma's house,\nGramma's house!"
+    },
+    {
+      "start": 621.023,
+      "end": 623.123,
+      "text": "Whoa!"
+    },
+    {
+      "start": 623.159,
+      "end": 625.759,
+      "text": "Well, at least\nthis place\nhasn't changed."
+    },
+    {
+      "start": 628.197,
+      "end": 629.897,
+      "text": "It's just like home."
+    },
+    {
+      "start": 629.932,
+      "end": 632.166,
+      "text": "We get to\nlive here, Papa?"
+    },
+    {
+      "start": 632.201,
+      "end": 634.067,
+      "text": "That's the plan.\nWhat do you think?"
+    },
+    {
+      "start": 634.103,
+      "end": 635.235,
+      "text": "It's perfect."
+    },
+    {
+      "start": 635.271,
+      "end": 637.171,
+      "text": "Hey, Ma, we're here."
+    },
+    {
+      "start": 638.274,
+      "end": 640.24,
+      "text": "Ma? Ma!"
+    },
+    {
+      "start": 643.045,
+      "end": 646.013,
+      "text": "Yah! That'll teach you\nto be late."
+    },
+    {
+      "start": 646.048,
+      "end": 648.081,
+      "text": "I coulda died."
+    },
+    {
+      "start": 648.117,
+      "end": 649.983,
+      "text": "Now give me a hug."
+    },
+    {
+      "start": 650.019,
+      "end": 651.785,
+      "text": "Gramma!"
+    },
+    {
+      "start": 653.289,
+      "end": 655.189,
+      "text": "Real funny, Ma."
+    },
+    {
+      "start": 655.224,
+      "end": 659.827,
+      "text": "Oh, welcome home."
+    }
+  ],
+  "ending_song": []
+}

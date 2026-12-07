@@ -1,0 +1,1381 @@
+{
+  "tag": "E7(A)",
+  "mp4": "/run/media/vkrgnwn/New Volume/Film/TV Series/Non-Subtitle/Big City Greens/E7(A) - Gridlocked.mp4",
+  "duration": 659.755,
+  "type": 1,
+  "opening_theme": [
+    {
+      "start": 1.2,
+      "end": 4.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "<i>♪ One, two, three, four! ♪</i>"
+    },
+    {
+      "start": 15.15,
+      "end": 19.0,
+      "text": "<i>♪ La la la la,\nla la la la ♪</i>"
+    },
+    {
+      "start": 22.3,
+      "end": 25.3,
+      "text": "<i>♪ La la la la ♪</i>"
+    },
+    {
+      "start": 25.35,
+      "end": 28.2,
+      "text": "<i>♪ [whistling] ♪</i>"
+    }
+  ],
+  "body_cues": [
+    {
+      "start": 31.0,
+      "end": 33.301,
+      "text": "Ah, nothin' like a nice walk\nto clear my head."
+    },
+    {
+      "start": 33.336,
+      "end": 35.069,
+      "text": "Maybe not as relaxin'\nas back home,"
+    },
+    {
+      "start": 35.104,
+      "end": 36.971,
+      "text": "but I can just pretend\nI'm in the country."
+    },
+    {
+      "start": 37.006,
+      "end": 38.039,
+      "text": "I got a little nature."
+    },
+    {
+      "start": 38.074,
+      "end": 39.907,
+      "text": "Ahh! Tree."
+    },
+    {
+      "start": 41.077,
+      "end": 43.044,
+      "text": "Yeah, and put pepperoni\non it!"
+    },
+    {
+      "start": 43.079,
+      "end": 45.079,
+      "text": "Slather it in cheese!"
+    },
+    {
+      "start": 45.114,
+      "end": 46.881,
+      "text": "Hey, buddy!\nWanna buy a beard?"
+    },
+    {
+      "start": 46.916,
+      "end": 47.915,
+      "text": "Uh, no, thanks."
+    },
+    {
+      "start": 47.951,
+      "end": 49.216,
+      "text": "Probably a good decision."
+    },
+    {
+      "start": 49.252,
+      "end": 51.352,
+      "text": "Hey! Your electric guitar\nis so loud,"
+    },
+    {
+      "start": 51.387,
+      "end": 54.088,
+      "text": "I can't hear\n<i>my</i> electric guitar!"
+    },
+    {
+      "start": 54.123,
+      "end": 56.023,
+      "text": "- Oh, yeah?!\n-Yeah!"
+    },
+    {
+      "start": 59.128,
+      "end": 60.995,
+      "text": "Yeah! Teenagers!"
+    },
+    {
+      "start": 61.03,
+      "end": 62.029,
+      "text": "Huh?! What?!"
+    },
+    {
+      "start": 66.269,
+      "end": 68.169,
+      "text": "Aah! Aah!"
+    },
+    {
+      "start": 68.204,
+      "end": 69.971,
+      "text": "Aaah!"
+    },
+    {
+      "start": 71.908,
+      "end": 72.907,
+      "text": "Hmm?"
+    },
+    {
+      "start": 75.111,
+      "end": 77.144,
+      "text": "This guy's\ngot the right idea."
+    },
+    {
+      "start": 77.18,
+      "end": 79.313,
+      "text": "Hey, everyone!\nWe're takin' a day trip\nto the country,"
+    },
+    {
+      "start": 79.349,
+      "end": 81.182,
+      "text": "so get in the truck\nright now!"
+    },
+    {
+      "start": 81.217,
+      "end": 82.183,
+      "text": "Yay!"
+    },
+    {
+      "start": 82.218,
+      "end": 83.985,
+      "text": "Shotgun!"
+    },
+    {
+      "start": 84.02,
+      "end": 85.219,
+      "text": "No, Ma, you're not\ngettin' a shotgun."
+    },
+    {
+      "start": 85.254,
+      "end": 87.888,
+      "text": "Fine, but I'm\nsittin' up front."
+    },
+    {
+      "start": 90.927,
+      "end": 92.86,
+      "text": "Ah! Can't wait to get\nback to the country."
+    },
+    {
+      "start": 92.895,
+      "end": 94.895,
+      "text": "Calm and quiet,\nwide open spaces,"
+    },
+    {
+      "start": 94.931,
+      "end": 97.198,
+      "text": "and views as far\nas the eye can see."
+    },
+    {
+      "start": 97.233,
+      "end": 99.266,
+      "text": "Everything this city\ndoesn't have."
+    },
+    {
+      "start": 99.302,
+      "end": 100.868,
+      "text": "Well, we better\nget there soon."
+    },
+    {
+      "start": 100.903,
+      "end": 102.036,
+      "text": "Gettin' jittery!"
+    },
+    {
+      "start": 102.071,
+      "end": 103.27,
+      "text": "Might need to kick\na seat!"
+    },
+    {
+      "start": 104.307,
+      "end": 106.007,
+      "text": "Don't fret, Cricket."
+    },
+    {
+      "start": 106.042,
+      "end": 108.042,
+      "text": "There's plenty of fun\nto be had on the road."
+    },
+    {
+      "start": 108.077,
+      "end": 110.011,
+      "text": "Oh, my!\nDo you see that?"
+    },
+    {
+      "start": 110.046,
+      "end": 113.28,
+      "text": "All these cars have\nhappy little faces\non their butts."
+    },
+    {
+      "start": 113.316,
+      "end": 116.117,
+      "text": "Oh, no!\nExcept for that one!"
+    },
+    {
+      "start": 116.152,
+      "end": 118.953,
+      "text": "It's so dirty,\nit just wants to be clean."
+    },
+    {
+      "start": 118.988,
+      "end": 120.154,
+      "text": "\"Wash me, Tilly!"
+    },
+    {
+      "start": 120.189,
+      "end": 122.99,
+      "text": "You gotta wash me!\""
+    },
+    {
+      "start": 123.026,
+      "end": 125.126,
+      "text": "Oh, if I could."
+    },
+    {
+      "start": 125.161,
+      "end": 126.994,
+      "text": "I know what will\nhelp pass the time."
+    },
+    {
+      "start": 127.03,
+      "end": 128.963,
+      "text": "Some good old-fashioned tunes."
+    },
+    {
+      "start": 128.998,
+      "end": 130.998,
+      "text": "<i> -♪ They see me funkin' ♪ </i>\n-Eh!"
+    },
+    {
+      "start": 131.034,
+      "end": 132.9,
+      "text": "<i> -♪ Fun fun fun ♪ </i>\n-No!"
+    },
+    {
+      "start": 132.935,
+      "end": 134.835,
+      "text": "<i> -♪ Miss Barracuda ♪ </i>\n-No!"
+    },
+    {
+      "start": 134.871,
+      "end": 137.938,
+      "text": "I'm sick of all these\nnew-fangled jumpin' jams!"
+    },
+    {
+      "start": 137.974,
+      "end": 141.175,
+      "text": "I want a song like me--\nand oldie, but a goody."
+    },
+    {
+      "start": 141.21,
+      "end": 144.278,
+      "text": "Ugh! So bored!"
+    },
+    {
+      "start": 144.313,
+      "end": 146.28,
+      "text": "Need entertainment!"
+    },
+    {
+      "start": 147.984,
+      "end": 149.984,
+      "text": "Hey, mister,\nhonk your horn!"
+    },
+    {
+      "start": 150.019,
+      "end": 152.119,
+      "text": "Okay.\nNo harm in that."
+    },
+    {
+      "start": 153.89,
+      "end": 156.29,
+      "text": "Aah! Gee! City drivers\nare so aggressive!"
+    },
+    {
+      "start": 156.325,
+      "end": 159.193,
+      "text": "All right!\nA second truck!"
+    },
+    {
+      "start": 159.228,
+      "end": 161.262,
+      "text": "Gimme some sweet honkage!"
+    },
+    {
+      "start": 163.933,
+      "end": 165.132,
+      "text": "Why isn't he honkin'?"
+    },
+    {
+      "start": 165.168,
+      "end": 167.201,
+      "text": "Come on, buddy,\ngimme that toot toot."
+    },
+    {
+      "start": 169.005,
+      "end": 171.038,
+      "text": "Oh, so that's how it's\ngonna be, huh?"
+    },
+    {
+      "start": 171.074,
+      "end": 173.274,
+      "text": "I'm gonna get a honk outta you\nwhether you like it or not!"
+    },
+    {
+      "start": 173.309,
+      "end": 174.308,
+      "text": "Unh! Unh!"
+    },
+    {
+      "start": 176.345,
+      "end": 178.112,
+      "text": "Honk. That. Horn!"
+    },
+    {
+      "start": 178.147,
+      "end": 179.914,
+      "text": "--Whoa!"
+    },
+    {
+      "start": 179.949,
+      "end": 181.215,
+      "text": "- Aw, great!\n-What's goin' on, Dad?"
+    },
+    {
+      "start": 181.25,
+      "end": 182.283,
+      "text": "Why did we stop?"
+    },
+    {
+      "start": 182.318,
+      "end": 183.951,
+      "text": "Everyone stopped.\nLook!"
+    },
+    {
+      "start": 183.986,
+      "end": 186.02,
+      "text": "It's bumper to bumper\nout there!"
+    },
+    {
+      "start": 186.055,
+      "end": 187.254,
+      "text": "We're totally gridlocked!"
+    },
+    {
+      "start": 187.29,
+      "end": 189.19,
+      "text": "We're like sardines\ncrammed in here!"
+    },
+    {
+      "start": 189.225,
+      "end": 190.891,
+      "text": "These cement walls\nare so high,"
+    },
+    {
+      "start": 190.927,
+      "end": 192.226,
+      "text": "I can barely breathe!"
+    },
+    {
+      "start": 192.261,
+      "end": 194.862,
+      "text": "Hey, Papa,\nI got an idea."
+    },
+    {
+      "start": 194.897,
+      "end": 196.964,
+      "text": "Since we're stopped,\nwhy don't we get\nout of the car?"
+    },
+    {
+      "start": 196.999,
+      "end": 198.966,
+      "text": "We could, you know,\nstretch out legs,"
+    },
+    {
+      "start": 199.001,
+      "end": 200.301,
+      "text": "catch our breath,"
+    },
+    {
+      "start": 200.336,
+      "end": 202.136,
+      "text": "wash a stranger's car."
+    },
+    {
+      "start": 202.171,
+      "end": 204.171,
+      "text": "Uh, not a bad idea, Tilly."
+    },
+    {
+      "start": 204.207,
+      "end": 206.207,
+      "text": "--Ah! Oh, geez."
+    },
+    {
+      "start": 206.242,
+      "end": 208.008,
+      "text": "Okay, no problem."
+    },
+    {
+      "start": 208.044,
+      "end": 210.044,
+      "text": "- Excuse me, Papa!\n-Aah!"
+    },
+    {
+      "start": 210.079,
+      "end": 212.847,
+      "text": "Aah! Mom!"
+    },
+    {
+      "start": 212.882,
+      "end": 215.149,
+      "text": "Sorry, sorry.\nLet me just--"
+    },
+    {
+      "start": 215.184,
+      "end": 217.918,
+      "text": "There we go."
+    },
+    {
+      "start": 217.954,
+      "end": 219.887,
+      "text": "Oh, man, things\nwere just gettin' good."
+    },
+    {
+      "start": 219.922,
+      "end": 221.956,
+      "text": "Now we're stuck here,\nand I'm more bored than ever."
+    },
+    {
+      "start": 221.991,
+      "end": 223.29,
+      "text": "--Huh?"
+    },
+    {
+      "start": 225.328,
+      "end": 227.862,
+      "text": "Oh, my gosh!\nHe's got a hook hand?!"
+    },
+    {
+      "start": 227.897,
+      "end": 229.296,
+      "text": "Aah! He's comin' over here?"
+    },
+    {
+      "start": 229.332,
+      "end": 230.965,
+      "text": "W-w-why's he doin' that?"
+    },
+    {
+      "start": 233.269,
+      "end": 235.169,
+      "text": "Hey, there, little guy."
+    },
+    {
+      "start": 235.204,
+      "end": 239.206,
+      "text": "I'm gonna make you\ninto the happy car\nyou were meant to be."
+    },
+    {
+      "start": 239.242,
+      "end": 240.841,
+      "text": "There we go!"
+    },
+    {
+      "start": 240.877,
+      "end": 242.076,
+      "text": "Aw!"
+    },
+    {
+      "start": 242.111,
+      "end": 245.279,
+      "text": "\"I'm so filthy, Tilly!\nI'm cryin'!"
+    },
+    {
+      "start": 245.314,
+      "end": 248.182,
+      "text": "I'm cryin'\ndirty, muddy tears!\""
+    },
+    {
+      "start": 248.217,
+      "end": 250.885,
+      "text": "Oh, no!\nHe's gettin' even sadder!"
+    },
+    {
+      "start": 250.92,
+      "end": 252.119,
+      "text": "What do I do?"
+    },
+    {
+      "start": 252.155,
+      "end": 254.155,
+      "text": "Whew! Finally!"
+    },
+    {
+      "start": 254.19,
+      "end": 255.823,
+      "text": "A little breathin' room."
+    },
+    {
+      "start": 255.858,
+      "end": 257.124,
+      "text": "Hey! Stretchin' your legs?"
+    },
+    {
+      "start": 257.16,
+      "end": 258.125,
+      "text": "Mind if I join?"
+    },
+    {
+      "start": 258.161,
+      "end": 260.261,
+      "text": "Cool! Highway party!"
+    },
+    {
+      "start": 260.296,
+      "end": 261.929,
+      "text": "I got chips!"
+    },
+    {
+      "start": 261.964,
+      "end": 262.963,
+      "text": "Yeah, sounds great!"
+    },
+    {
+      "start": 264.167,
+      "end": 265.232,
+      "text": "--Aw, yeah!"
+    },
+    {
+      "start": 265.268,
+      "end": 267.067,
+      "text": "Turn up\nthe traffic jams!"
+    },
+    {
+      "start": 267.103,
+      "end": 270.137,
+      "text": "<i> -♪ Everybody join the party ♪</i>\n-Ooh! Hey!"
+    },
+    {
+      "start": 270.173,
+      "end": 274.074,
+      "text": "Ohh! I'm sick of all these cars\nand people and noise!"
+    },
+    {
+      "start": 274.11,
+      "end": 276.076,
+      "text": "Time to find out what's\ncausin' all this traffic"
+    },
+    {
+      "start": 276.112,
+      "end": 277.978,
+      "text": "once and for all!"
+    },
+    {
+      "start": 279.282,
+      "end": 281.248,
+      "text": "Nnh! Why won't he leave?"
+    },
+    {
+      "start": 281.284,
+      "end": 283.15,
+      "text": "What does\nthis guy want from me?"
+    },
+    {
+      "start": 285.221,
+      "end": 288.255,
+      "text": "Aaaaah!"
+    },
+    {
+      "start": 288.291,
+      "end": 291.325,
+      "text": "I wonder if he heard that?"
+    },
+    {
+      "start": 292.895,
+      "end": 293.861,
+      "text": "Aaah!"
+    },
+    {
+      "start": 295.164,
+      "end": 296.897,
+      "text": "Let's see here."
+    },
+    {
+      "start": 296.933,
+      "end": 299.066,
+      "text": "--Ah!"
+    },
+    {
+      "start": 299.101,
+      "end": 301.001,
+      "text": "<i>Welcome back, listeners.</i>"
+    },
+    {
+      "start": 301.037,
+      "end": 302.836,
+      "text": "<i>We're taking</i>\n<i>your song requests,</i>\n<i>so call in now!</i>"
+    },
+    {
+      "start": 302.872,
+      "end": 304.905,
+      "text": "Don't mind if I do."
+    },
+    {
+      "start": 304.941,
+      "end": 306.24,
+      "text": "Hello, caller,\nyou're on the line."
+    },
+    {
+      "start": 306.275,
+      "end": 307.975,
+      "text": "<i> You been playin'</i>\n<i> trash all day!</i>"
+    },
+    {
+      "start": 308.01,
+      "end": 309.977,
+      "text": "<i> You better play</i>\n<i> a song I like,</i>"
+    },
+    {
+      "start": 310.012,
+      "end": 312.146,
+      "text": "<i> or I'm comin' down there</i>\n<i> and causin' a ruckus!</i>"
+    },
+    {
+      "start": 312.181,
+      "end": 313.814,
+      "text": "Is that what you want, boy?"
+    },
+    {
+      "start": 313.849,
+      "end": 315.95,
+      "text": "A ruckus?!\nI ain't above it!"
+    },
+    {
+      "start": 315.985,
+      "end": 318.052,
+      "text": "Whoa-ho! We got\na feisty one here."
+    },
+    {
+      "start": 318.087,
+      "end": 319.887,
+      "text": "Reminds me of my mother."
+    },
+    {
+      "start": 319.922,
+      "end": 321.822,
+      "text": "I could never please\nmy mother."
+    },
+    {
+      "start": 321.857,
+      "end": 323.991,
+      "text": "Which is why I'm gonna\nfind that perfect song\nyou've been craving."
+    },
+    {
+      "start": 324.026,
+      "end": 325.092,
+      "text": "Sound good, Mom?"
+    },
+    {
+      "start": 325.127,
+      "end": 326.827,
+      "text": "Uh-- uh, I mean, ma'am?"
+    },
+    {
+      "start": 326.862,
+      "end": 328.028,
+      "text": "Yeah, whatever,\njust make it snappy."
+    },
+    {
+      "start": 328.064,
+      "end": 329.029,
+      "text": "<i>Okay, Mommy, I love you!</i>"
+    },
+    {
+      "start": 329.065,
+      "end": 331.065,
+      "text": "--Ha!"
+    },
+    {
+      "start": 331.1,
+      "end": 335.869,
+      "text": "These napkins and Papa's\nproof of insurance\naren't workin'."
+    },
+    {
+      "start": 335.905,
+      "end": 337.071,
+      "text": "You're still filthy."
+    },
+    {
+      "start": 338.241,
+      "end": 340.274,
+      "text": "Why isn't anyone\nmoving?!"
+    },
+    {
+      "start": 340.309,
+      "end": 342.209,
+      "text": "Don't they know\nit's lunchtime?!"
+    },
+    {
+      "start": 342.245,
+      "end": 344.845,
+      "text": "Aw, somebody's\na grumpy bear today."
+    },
+    {
+      "start": 344.88,
+      "end": 346.247,
+      "text": "You need to take a walk?"
+    },
+    {
+      "start": 346.282,
+      "end": 347.848,
+      "text": "Yeah."
+    },
+    {
+      "start": 350.953,
+      "end": 353.954,
+      "text": "Oh. That'll do nicely."
+    },
+    {
+      "start": 353.99,
+      "end": 355.956,
+      "text": "<i> Everyone remain calm!</i>"
+    },
+    {
+      "start": 355.992,
+      "end": 358.259,
+      "text": "<i> I just found out</i>\n<i> this megaphone</i>"
+    },
+    {
+      "start": 358.294,
+      "end": 361.161,
+      "text": "<i> can do a robot voice.</i>\n<i> Beep! Boop!</i>"
+    },
+    {
+      "start": 361.197,
+      "end": 363.897,
+      "text": "Excuse me, officer,\nwhat's goin' on here?"
+    },
+    {
+      "start": 363.933,
+      "end": 364.898,
+      "text": "<i> Well-- </i>"
+    },
+    {
+      "start": 364.934,
+      "end": 367.034,
+      "text": "Oh, I'm sorry. Well..."
+    },
+    {
+      "start": 367.069,
+      "end": 368.902,
+      "text": "we have received reports\nthat there is an animal loose"
+    },
+    {
+      "start": 368.971,
+      "end": 370.938,
+      "text": "on the highway!"
+    },
+    {
+      "start": 370.973,
+      "end": 372.806,
+      "text": "It's bad."
+    },
+    {
+      "start": 372.842,
+      "end": 374.275,
+      "text": "So just go back\nto your car and wait."
+    },
+    {
+      "start": 374.31,
+      "end": 377.878,
+      "text": "This whole situation\nwill be over in a matter\nof several hours!"
+    },
+    {
+      "start": 377.913,
+      "end": 379.28,
+      "text": "No!\nPardon me, officer,"
+    },
+    {
+      "start": 379.315,
+      "end": 381.282,
+      "text": "but I'm gonna take care\nof this myself."
+    },
+    {
+      "start": 381.317,
+      "end": 383.15,
+      "text": "Well, okay."
+    },
+    {
+      "start": 383.185,
+      "end": 387.021,
+      "text": "Wow, I've never met\nsuch a brave and stupid man."
+    },
+    {
+      "start": 388.891,
+      "end": 390.057,
+      "text": "Skittish city folk."
+    },
+    {
+      "start": 390.092,
+      "end": 391.992,
+      "text": "Blockin' up\nthe whole dang highway."
+    },
+    {
+      "start": 392.028,
+      "end": 393.994,
+      "text": "Probably just a squirrel\nor some..."
+    },
+    {
+      "start": 394.03,
+      "end": 395.029,
+      "text": "thing."
+    },
+    {
+      "start": 396.999,
+      "end": 400.0,
+      "text": "Well, maybe\na really big squirrel. Eee!"
+    },
+    {
+      "start": 400.036,
+      "end": 401.268,
+      "text": "What was that?"
+    },
+    {
+      "start": 401.304,
+      "end": 403.103,
+      "text": "I know you're out there,"
+    },
+    {
+      "start": 403.139,
+      "end": 405.205,
+      "text": "and I don't care\nhow big a beast you are!"
+    },
+    {
+      "start": 405.241,
+      "end": 407.141,
+      "text": "I'm not lettin' you\nor anything else"
+    },
+    {
+      "start": 407.176,
+      "end": 409.243,
+      "text": "stop me from gettin'\nout of this city!"
+    },
+    {
+      "start": 412.181,
+      "end": 415.149,
+      "text": "Ohh! It's\na majestic young buck!"
+    },
+    {
+      "start": 415.184,
+      "end": 417.985,
+      "text": "What's a gentle creature\nlike you doin' out here?"
+    },
+    {
+      "start": 419.955,
+      "end": 421.955,
+      "text": "What's that little guy up to?"
+    },
+    {
+      "start": 421.991,
+      "end": 423.123,
+      "text": "Is he about to...?"
+    },
+    {
+      "start": 424.827,
+      "end": 426.193,
+      "text": "Yep, he's chargin' at me."
+    },
+    {
+      "start": 426.228,
+      "end": 429.196,
+      "text": "Aaah!"
+    },
+    {
+      "start": 429.231,
+      "end": 431.131,
+      "text": "Aah! Aah! Aaah!"
+    },
+    {
+      "start": 431.167,
+      "end": 432.8,
+      "text": "Hi-yah!"
+    },
+    {
+      "start": 434.17,
+      "end": 436.136,
+      "text": "Hmm! Just gotta stay hidden."
+    },
+    {
+      "start": 436.172,
+      "end": 437.971,
+      "text": "That maniac could be anywhere."
+    },
+    {
+      "start": 439.008,
+      "end": 441.875,
+      "text": "Honk honk!"
+    },
+    {
+      "start": 441.911,
+      "end": 444.178,
+      "text": "He's got my scent!\nAaah!"
+    },
+    {
+      "start": 446.082,
+      "end": 448.148,
+      "text": "Stop followin' me!"
+    },
+    {
+      "start": 448.184,
+      "end": 449.983,
+      "text": "Come here!"
+    },
+    {
+      "start": 450.019,
+      "end": 451.018,
+      "text": "Locked!"
+    },
+    {
+      "start": 451.053,
+      "end": 453.253,
+      "text": "All locked! Aha!"
+    },
+    {
+      "start": 453.289,
+      "end": 454.988,
+      "text": "<i> ♪ Fun fun fun fun ♪</i>"
+    },
+    {
+      "start": 455.024,
+      "end": 456.156,
+      "text": "<i> ♪ Fun fun fun fun ♪</i>"
+    },
+    {
+      "start": 456.192,
+      "end": 457.925,
+      "text": "<i> ♪ Fun fun fun fun ♪</i>"
+    },
+    {
+      "start": 457.96,
+      "end": 459.226,
+      "text": "<i> ♪ Fun fun fun fun ♪</i>"
+    },
+    {
+      "start": 459.261,
+      "end": 461.995,
+      "text": "<i> ♪ Fun fun fun fun</i>\n<i> Fun fun ♪</i>"
+    },
+    {
+      "start": 462.031,
+      "end": 463.23,
+      "text": "Gotta be faster than that"
+    },
+    {
+      "start": 463.265,
+      "end": 464.965,
+      "text": "to catch ol' Cricket Green!\nOof!"
+    },
+    {
+      "start": 465.0,
+      "end": 468.202,
+      "text": "- Huh?"
+    },
+    {
+      "start": 468.237,
+      "end": 470.003,
+      "text": "Aaah!"
+    },
+    {
+      "start": 470.039,
+      "end": 471.071,
+      "text": "Aaah!"
+    },
+    {
+      "start": 471.107,
+      "end": 473.173,
+      "text": "--Aah!"
+    },
+    {
+      "start": 473.209,
+      "end": 474.274,
+      "text": "Geez!"
+    },
+    {
+      "start": 474.31,
+      "end": 475.909,
+      "text": "What's gotten into that thing?"
+    },
+    {
+      "start": 475.945,
+      "end": 476.944,
+      "text": "Huh?"
+    },
+    {
+      "start": 478.814,
+      "end": 480.114,
+      "text": "Aw, poor guy."
+    },
+    {
+      "start": 481.917,
+      "end": 484.251,
+      "text": "Hey, hey, hey,\nit's okay, little guy."
+    },
+    {
+      "start": 484.286,
+      "end": 486.22,
+      "text": "I get what\nyou're goin' through."
+    },
+    {
+      "start": 486.255,
+      "end": 488.155,
+      "text": "Surrounded on all sides,"
+    },
+    {
+      "start": 488.19,
+      "end": 489.99,
+      "text": "no space to run around."
+    },
+    {
+      "start": 490.025,
+      "end": 492.059,
+      "text": "It's enough to drive\na guy crazy."
+    },
+    {
+      "start": 492.094,
+      "end": 493.827,
+      "text": "You know,\nwe're not that different."
+    },
+    {
+      "start": 493.863,
+      "end": 495.996,
+      "text": "We both want to be\nsomewhere else."
+    },
+    {
+      "start": 496.031,
+      "end": 497.931,
+      "text": "But for now,\nwe're right here,"
+    },
+    {
+      "start": 497.967,
+      "end": 499.9,
+      "text": "so let's calm down,"
+    },
+    {
+      "start": 499.935,
+      "end": 501.201,
+      "text": "take a few breaths..."
+    },
+    {
+      "start": 501.237,
+      "end": 504.138,
+      "text": "There we go."
+    },
+    {
+      "start": 504.173,
+      "end": 506.273,
+      "text": "And try to appreciate\nwhere you're at."
+    },
+    {
+      "start": 506.308,
+      "end": 508.909,
+      "text": "Sometimes you might\nsurprise yourself."
+    },
+    {
+      "start": 508.944,
+      "end": 511.211,
+      "text": "<i> -♪ So if things</i>\n<i> are feelin' low ♪ </i>\n-Oh!"
+    },
+    {
+      "start": 511.247,
+      "end": 514.915,
+      "text": "<i> ♪ And your life is all askew ♪</i>"
+    },
+    {
+      "start": 514.95,
+      "end": 517.184,
+      "text": "<i> ♪ Just climb the tallest hill</i>\n<i> you find ♪</i>"
+    },
+    {
+      "start": 517.219,
+      "end": 520.02,
+      "text": "<i> ♪ And change</i>\n<i> your point of view ♪</i>"
+    },
+    {
+      "start": 520.055,
+      "end": 525.025,
+      "text": "<i> ♪ It's true ♪</i>"
+    },
+    {
+      "start": 525.06,
+      "end": 526.226,
+      "text": "Now that's music."
+    },
+    {
+      "start": 526.262,
+      "end": 529.963,
+      "text": "Aaah! Gramma!\nGramma! Aaah!"
+    },
+    {
+      "start": 529.999,
+      "end": 532.266,
+      "text": "Ah! Now, this is relaxing."
+    },
+    {
+      "start": 532.301,
+      "end": 534.268,
+      "text": "I think I even hear\na babblin' brook."
+    },
+    {
+      "start": 536.005,
+      "end": 538.839,
+      "text": "Okay, Mr. Car!\nBath time!"
+    },
+    {
+      "start": 538.874,
+      "end": 542.075,
+      "text": "\"Hooray!\nYou've done it, Tilly!"
+    },
+    {
+      "start": 542.111,
+      "end": 544.077,
+      "text": "I'm finally clean enough to--"
+    },
+    {
+      "start": 544.113,
+      "end": 546.847,
+      "text": "take over the human race!\""
+    },
+    {
+      "start": 546.882,
+      "end": 548.015,
+      "text": "Okay, have fun."
+    },
+    {
+      "start": 548.05,
+      "end": 550.017,
+      "text": "Car washes for everyone!"
+    },
+    {
+      "start": 550.052,
+      "end": 552.152,
+      "text": "- Yeah!\n-Whoo!"
+    },
+    {
+      "start": 554.089,
+      "end": 557.09,
+      "text": "You gonna gut me\n'cause I wanted you to\nhonk your horn?"
+    },
+    {
+      "start": 557.126,
+      "end": 558.258,
+      "text": "Huh?! Well, fine!"
+    },
+    {
+      "start": 558.294,
+      "end": 560.861,
+      "text": "Just make it quick!"
+    },
+    {
+      "start": 560.93,
+      "end": 562.93,
+      "text": "Huh? What are you\ntalkin' about?"
+    },
+    {
+      "start": 562.965,
+      "end": 566.033,
+      "text": "I just wanted to tell you\nthat my horn doesn't work."
+    },
+    {
+      "start": 566.068,
+      "end": 568.101,
+      "text": "- What?\n-Yeah!"
+    },
+    {
+      "start": 568.137,
+      "end": 570.27,
+      "text": "That's why I was takin'\nyou back to my truck,\nto show ya."
+    },
+    {
+      "start": 570.306,
+      "end": 572.139,
+      "text": "Ohh!"
+    },
+    {
+      "start": 572.174,
+      "end": 574.141,
+      "text": "Sorry if I startled you."
+    },
+    {
+      "start": 574.176,
+      "end": 576.043,
+      "text": "I'm not great with people."
+    },
+    {
+      "start": 576.078,
+      "end": 579.279,
+      "text": "Probably because I spend\nmost of my life\nin a tiny box."
+    },
+    {
+      "start": 579.315,
+      "end": 581.114,
+      "text": "Ha ha ha! Pfft!"
+    },
+    {
+      "start": 581.15,
+      "end": 583.016,
+      "text": "Well, that makes sense,\nI guess."
+    },
+    {
+      "start": 583.052,
+      "end": 584.885,
+      "text": "Anyway, thanks\nfor not bein' a murderer."
+    },
+    {
+      "start": 584.92,
+      "end": 586.153,
+      "text": "No problem!"
+    },
+    {
+      "start": 586.188,
+      "end": 589.89,
+      "text": "I guess you can say\nhooks can be deceiving."
+    },
+    {
+      "start": 592.094,
+      "end": 593.894,
+      "text": "Yep! Okay!"
+    },
+    {
+      "start": 593.929,
+      "end": 595.896,
+      "text": "See ya later! Yeesh."
+    },
+    {
+      "start": 599.034,
+      "end": 601.068,
+      "text": "<i> Attention! I have</i>\n<i> an important announcement!</i>"
+    },
+    {
+      "start": 601.103,
+      "end": 602.936,
+      "text": "<i> I found a bag of gorp!</i>"
+    },
+    {
+      "start": 602.972,
+      "end": 604.304,
+      "text": "<i> If you'd like some,</i>\n<i> let me know!</i>"
+    },
+    {
+      "start": 604.34,
+      "end": 606.139,
+      "text": "Huh?"
+    },
+    {
+      "start": 606.175,
+      "end": 608.308,
+      "text": "Hey!\n<i>You tamed the beast!</i>"
+    },
+    {
+      "start": 608.344,
+      "end": 609.843,
+      "text": "Shh!"
+    },
+    {
+      "start": 609.879,
+      "end": 610.878,
+      "text": "Oop!"
+    },
+    {
+      "start": 610.913,
+      "end": 612.045,
+      "text": "<i> Sorry!</i>"
+    },
+    {
+      "start": 612.081,
+      "end": 614.248,
+      "text": "Okay, little guy.\nLet's get you home."
+    },
+    {
+      "start": 614.283,
+      "end": 616.917,
+      "text": "Cricket! Tilly!\nWe're leavin'!"
+    },
+    {
+      "start": 616.952,
+      "end": 618.919,
+      "text": "<i> Okay, everyone,</i>\n<i> problem solved!</i>"
+    },
+    {
+      "start": 618.954,
+      "end": 620.287,
+      "text": "<i> Let's keep it movin'!</i>"
+    },
+    {
+      "start": 623.893,
+      "end": 625.325,
+      "text": "Well, it's been fun."
+    },
+    {
+      "start": 625.361,
+      "end": 627.995,
+      "text": "but it's time\nfor you to go back\nwhere you belong."
+    },
+    {
+      "start": 635.371,
+      "end": 637.037,
+      "text": "All right, gang,\nwe're burnin' daylight."
+    },
+    {
+      "start": 637.072,
+      "end": 638.939,
+      "text": "Time to head home!"
+    },
+    {
+      "start": 638.974,
+      "end": 641.341,
+      "text": "You sure, Dad?\nYou hardly got to spend\nany time in the country."
+    },
+    {
+      "start": 641.377,
+      "end": 644.878,
+      "text": "Nah, I'm good.\nI got what I was lookin' for."
+    },
+    {
+      "start": 644.914,
+      "end": 645.879,
+      "text": "Me, too."
+    },
+    {
+      "start": 645.915,
+      "end": 647.247,
+      "text": "My own personal DJ."
+    },
+    {
+      "start": 647.283,
+      "end": 648.282,
+      "text": "Now play it again!"
+    },
+    {
+      "start": 648.317,
+      "end": 651.018,
+      "text": "<i>Anything for you, Mother.</i>"
+    },
+    {
+      "start": 651.053,
+      "end": 655.155,
+      "text": "<i> -♪ Life depends upon</i>\n<i> your point of view ♪ </i>"
+    },
+    {
+      "start": 655.19,
+      "end": 658.659,
+      "text": "- Aww!"
+    }
+  ],
+  "ending_song": []
+}
